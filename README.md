@@ -1,4 +1,4 @@
-# PromptWorks Agency AGI-G0
+# PromptWorks Agency AGI-G0 Ground Zerro
 
 **Self-similar cognition · 3×3×3 Construct Cube · 24 canonical patterns · 3/6/9 routes · evidence-backed capability transfer.**
 
