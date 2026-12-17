@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-works-agency-agi-g0"
+version = "0.1.0"
+description = "Self-similar 3x3x3 cognitive capability transfer research framework"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+readme = "README.md"
+authors = [{name = "PromptWorks"}]
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "Programming Language :: Python :: 3.11", "Operating System :: OS Independent", "Development Status :: 3 - Alpha"]
+
+[project.scripts]
+pwagig0 = "pwagig0.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

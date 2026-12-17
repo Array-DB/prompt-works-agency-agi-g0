@@ -1,0 +1,89 @@
+# Architecture — Recursive 3×3×3 Cognitive Capability Matrix
+
+## Self-similar geometric invariant
+
+The Construct Cube face has three columns, **Tools / Agents / Pipelines**, and three rows, **Input / Process / Output**. The central 3×3 face cell is `process/agents`, corresponding to G0 in the reference image. Three such faces form an addressable **3×3×3 Cube** of 27 positions, with layers `foundation`, `structural`, `abstract`.
+
+- Full center `G0 = (1,1,1) = structural/process/agents`.
+- Four Rotor corner anchors in structural layer: R1 `(1,0,0)`, R2 `(1,0,2)`, R3 `(1,2,2)`, R4 `(1,2,0)`.
+- Every position may recursively contain a 27-position subcube (bounded depth three). Reuse is structural, not an assertion of emergent intelligence.
+- Neural routes are sequences of axis-adjacent positions via G0; every hop is validated. No graph edge is an authorization grant.
+
+![Construct Cube](assets/construct-cube.webp)
+
+## Effecto Motor
+
+The architecture keeps the four illustrative Rotor experimental phases and three complementary operations pairs:
+
+| Rotor | Experimental purpose | Effecto oppositions |
+|---|---|---|
+| R1 | Discover | Observe ↔ Navigate |
+| R2 | Contrast | Reason ↔ Verify |
+| R3 | Synthesize | Store ↔ Recompose |
+| R4 | Validate | Compare candidate to best predecessor on held-out fixtures |
+
+This is a conceptual mapping. The real runtime stores the phases and pairs as contracts, not gears or physically rotating neural parameters.
+
+![Effecto Motor](assets/effecto-motor.webp)
+
+## The 24 canonical patterns and 3-6-9 law
+
+The exact 24 identifiers from AGI-G0 are retained and divided into three families of eight: `foundation`, `coordination`, `evolution`. Pattern route lengths are restricted to **3, 6, 9** and checked on every composition/compilation path.
+
+Each pattern declares **six operations**. The host supplies executable handlers; the engine refuses to run when any operation is unimplemented. These new strategies are integration definitions, not verbatim copies of the original AGI-G0 patterns or full LLM reasoning algorithms.
+
+## Nine-pass cognition and nine-stage construction
+
+The compiler builds the nine CIR fields: intent, inputs, constraints, operations, dependencies, evidence, outputs, verification, provenance. Dependencies are validated against an explicit topological order; untrusted or inferred hidden reasoning is not recorded.
+
+The Factory requires a source development/validation evidence pair with different declared sources/reviewers, a held-out gain greater than zero and an explicitly supplied host review identity before registering a `reviewed` capability data package. Registration never grants tool authority.
+
+## Evidence-backed transfer contract
+
+`transfer_capability` checks: validated source package, distinct target domain, compatible role, source development/validation references, distinct source dataset/reviewer metadata, fresh and passed target-domain evidence with a distinct reviewer/dataset, host approval, and subset of required tools within the target host's grants. It produces a new version referencing the original source capability as a parent.
+
+This is a **software-level consistency gate**, not cryptographically authenticated human approval or independent attestations.
+
+## Data layout
+
+```text
+                         OBJECTIVE
+                             |
+                 [Construct Cube 3x3x3]
+                             |
+                [Pattern Engine 24 / 369]
+                             |
+          [Rotor 4 phases / Effecto 3 opposing pairs]
+                             |
+              [Talent Discovery / Benchmark]
+                             |
+            [Reasoning Compiler (9 passes)]
+                             |
+         [Cognitive Cube Factory (9 stages)]
+                             |
+       [Source Registry] -- [Evidence Ledger]
+                             |
+           [Neural Capability Graph / G0]
+                             |
+          [Host grant + transfer validation]
+                             |
+          [Target Registry / New Version]
+                             |
+                 [Transfer Evidence]
+```
+
+![Neural Matrix](assets/neural-matrix-map.webp)
+
+![Matrix Algorithm](assets/matrix-algorithm.webp)
+
+![Combined Rotor and Matrix](assets/combined-rotor-matrix.webp)
+
+## Next milestones (not delivered in v0.1.0)
+
+1. Real PromptWorks Agency SDK/Ground Zerro protocol integration with authenticated host identities.
+2. Import and migration of original AGI-G0 knowledge, procedures and pattern spec files, under tests.
+3. Versioned schemas for compatible live agents, skills, tools and pipeline executors.
+4. Independent benchmark suites and reviewed evidence using real tasks and datasets.
+5. Transactional multi-process registries and signed attestations, durable resumability.
+6. Production-grade isolation, resource budgets and policy enforcement for untrusted code.
+7. Interactive Studio visualization of the 27-node matrix, Rotor traces, evidence and lineage.
