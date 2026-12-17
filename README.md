@@ -1,31 +1,74 @@
-# PromptWorks Agency AGI-G0 Ground Zerro
+# AGI-G0 by PromptWorks — Triadic Cognitive Neural Architecture (TCNA)
 
-**Self-similar cognition · 3×3×3 Construct Cube · 24 canonical patterns · 3/6/9 routes · evidence-backed capability transfer.**
+**Ground Zerro · 3–6–9 Cognitive Architecture · 3×3×3 Construct Cube**
+
+**Three interconnected cognitive dimensions · self-similar cognition · 3×3×3 Construct Cube · 24 canonical patterns · 3/6/9 routes · evidence-backed capability transfer.**
 
 > **Status: 0.1.0 experimental integration prototype.** This project demonstrates executable software contracts and **synthetic offline** capability transfer. It is not AGI, autonomous self-improvement, production certification, independent external verification, or proof of general intelligence.
 
 This standalone repository unifies the conceptual architectures of:
 
 - [PromptWorks Agency](https://github.com/Array-DB/prompt-works-agency) — governed agents, tools, skills, capabilities, pipelines, Ground Zerro mission control.
-- [AGI-G0 By PromptWorks](https://github.com/Array-DB/AGI-G0-By-PromptWorks) — 3-6-9 cognitive architecture, reasoning IR, nine-pass compiler, 24 patterns, Cube Factory, Talent Genome and knowledge graph.
+- [AGI-G0 By PromptWorks](https://github.com/Array-DB/AGI-G0-By-PromptWorks) — the 3–6–9 **Triadic Cognitive Neural Architecture (TCNA)**, reasoning IR, nine-pass compiler, 24 patterns, Cube Factory, Talent Genome and knowledge graph.
 
 The initial implementation is original integration code **adapted from the source architecture**, not a wholesale replacement or copy of either upstream runtime. The uploaded Construct Cube, Effecto Motor and neural-matrix artwork appears in `docs/assets/` for design traceability.
 
 ## Table of contents
 
-1. [Architectural invariants](#architectural-invariants)
-2. [Quick start](#quick-start)
-3. [A–E integration](#ae-integration)
-4. [End-to-end transfer](#end-to-end-transfer)
-5. [Node.js Agency integration](#nodejs-agency-integration)
-6. [Repository layout](#repository-layout)
-7. [Validation and limitations](#validation-and-limitations)
-8. [Publishing a separate GitHub repository](#publishing-a-separate-github-repository)
+1. [Triadic Cognitive Neural Architecture (TCNA)](#triadic-cognitive-neural-architecture-tcna)
+2. [Architectural invariants](#architectural-invariants)
+3. [Quick start](#quick-start)
+4. [A–E integration](#ae-integration)
+5. [End-to-end transfer](#end-to-end-transfer)
+6. [Node.js Agency integration](#nodejs-agency-integration)
+7. [Repository layout](#repository-layout)
+8. [Validation and limitations](#validation-and-limitations)
+9. [Publishing a separate GitHub repository](#publishing-a-separate-github-repository)
+
+## Triadic Cognitive Neural Architecture (TCNA)
+
+**Coined by PromptWorks for AGI-G0:** **Triadic Cognitive Neural Architecture (TCNA)** is the project name for its structured **3–6–9 cognitive architecture**. *Triadic* means organized around three interconnected dimensions; *Cognitive* describes the reasoning and capability-processing contracts; *Neural* refers here to a typed network of connected cognitive positions, **not** to biological neurons or trained neural-network weights.
+
+### The 3×3×3 matrix: row → square → cube
+
+TCNA organizes cognition as a three-axis construct: **3 layers × 3 stages × 3 lanes = 27 addressable positions**. Each axis is distinct, and each intersection identifies a position in the capability graph.
+
+| Geometric view | Shape | What it represents |
+|---|---|---|
+| **Row** | 3 positions (3×1) | A line of three positions along one axis; for example, Input → Process → Output at a fixed layer and lane. |
+| **Square** | 9 positions (3×3) | One complete layer or plane combining three stages (Input, Process, Output) with three lanes (Tools, Agents, Pipelines). |
+| **Cube** | 27 positions (3×3×3) | Three interconnected planes, adding the layer axis (0, 1, 2) to form the complete Construct Cube. |
+
+A single 3×3 plane, viewed by stage and lane:
+
+```text
+                       STAGE
+                  Input  Process  Output
+                +-------+-------+-------+
+Tools           |  T/I  |  T/P  |  T/O  |
+                +-------+-------+-------+
+Agents          |  A/I  |  A/P  |  A/O  |
+                +-------+-------+-------+
+Pipelines       |  P/I  |  P/P  |  P/O  |
+                +-------+-------+-------+
+
+3 rows × 3 columns = 9 positions per layer
+3 layers × 9 positions = 27 positions in the cube
+```
+
+The layers are **0, 1, and 2**; the central G0 position lies at **(1,1,1)**, the structural layer / process stage / agents lane. The three-axis topology is spatial and logical: it does not assert that every possible pair of positions is connected. Actual connectivity and routing are defined by the typed graph and matrix contracts.
+
+### How 3–6–9 relates to the cube
+
+The **3** in 3–6–9 corresponds to the system's triadic organization and the allowed three-pattern route; **6** and **9** identify other supported route lengths, not additional spatial dimensions. The architecture admits routes of **exactly 3, 6, or 9 distinct canonical patterns**. Independently, each canonical pattern declares six steps and the compiler and Cube Factory each have nine passes/stages. These are explicit software-design contracts, not evidence that the numbers themselves create intelligence.
+
+**Naming convention:** Use **Triadic Cognitive Neural Architecture (TCNA)** on first mention, **TCNA** thereafter, and **3–6–9 cognitive architecture** as the descriptive legacy term. Keep **Construct Cube**, **G0**, **Rotor**, and existing module identifiers unchanged for compatibility.
 
 ## Architectural invariants
 
 | Contract | Enforced behavior |
 |---|---|
+| TCNA (3–6–9) | Triadic Cognitive Neural Architecture: three interconnected logical dimensions; allowed pattern-route lengths are 3, 6 or 9 |
 | `3×3×3` | 3 layers × 3 stages × 3 lanes = 27 distinct, typed spatial positions |
 | `3×3` Construct Cube | Every plane has Input / Process / Output × Tools / Agents / Pipelines |
 | Self-similarity | Every position can address its own 27-position subcube, bounded to depth 3 |
@@ -39,7 +82,7 @@ The initial implementation is original integration code **adapted from the sourc
 | Transfer | Requires provenance, source evidence, target-domain evidence, role compatibility, host approval and explicit tool grants |
 | Safety | No automatic tool grants, no model-generated code execution, no silent capability promotion |
 
-**Important:** The 3-6-9 rule is a strict, enforceable **composition contract**, not an empirical claim that intelligence requires these numerical dimensions. The 3×3×3 topology represents a structured capability graph and addresses, **not learned neural network weights**.
+**Important:** The 3–6–9 rule is a strict, enforceable **composition contract**, not an empirical claim that intelligence requires these numerical dimensions. The 3×3×3 topology represents a structured capability graph and addresses, **not learned neural network weights**.
 
 ## Quick start
 
