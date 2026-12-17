@@ -187,3 +187,7 @@ Choose `--public` only if you intend to publish the code and design assets publi
 ## Licensing and attribution
 
 Copyright (c) PromptWorks. The original PromptWorks Agency and AGI-G0 repositories use the PromptWorks Dual License v1.0. This integration preserves that license and credits both architecture sources. Third-party dependencies and model licenses remain separate.
+
+### Upstream artifact adapters
+
+The package includes `adapters.py` for read-only normalization of existing `ground-zerro/cube.mjs` and `ground-zerro/rotor.mjs` JSON reports and inspection of AGI-G0 `.agimodule` archives. Every imported artifact remains a **candidate**; it must meet the new evidence/host review contracts before a capability can be activated or transferred. See `docs/ARCHITECTURE.md`.

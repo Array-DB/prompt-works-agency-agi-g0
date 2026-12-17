@@ -19,6 +19,7 @@ from pwagig0.capabilities import (CapabilityPackage, CapabilityRegistry, export_
                                   import_package, transfer_capability)
 from pwagig0.compiler import CognitiveCompiler, PASSES, IR_FIELDS, FACTORY_STAGES
 from pwagig0.bridge import dispatch
+from pwagig0.adapters import ingest_agency_cube, ingest_agency_rotor, inspect_agi_g0_module
 from pwagig0.demo import demo_transfer, DEVELOPMENT, VALIDATION, DEMO_ROUTE
 
 
@@ -226,6 +227,43 @@ class TransferTests(unittest.TestCase):
         self.assertTrue(dispatch({'action':'route','source':[0,0,0],'target':[2,2,2]})['through_g0'])
         with self.assertRaises(ValueError): dispatch({'action':'compose','patterns':list(CANONICAL[:4])})
         with self.assertRaises(ValueError): dispatch({'action':'run-shell'})
+
+
+class UpstreamAdapterTests(unittest.TestCase):
+    def test_import_agency_cube_and_rotor(self):
+        cells = {f'{stage}/{lane}': {'status':'accepted'}
+                 for stage in ('input','process','output') for lane in ('tools','agents','pipelines')}
+        upstream_cube = {'id':'cube-1','objective':'Test','status':'completed',
+                         'automaticPromotion':False,'cells':cells}
+        self.assertEqual(ingest_agency_cube(upstream_cube).kind,'construct-cube')
+        with self.assertRaises(ValueError):
+            ingest_agency_cube({**upstream_cube,'cells':{}})
+        rotor = {'id':'rotor-1','objective':'Context','evidence':{
+            'exact':{'passed':4,'total':6}, 'folded':{'passed':4,'total':6},
+            'combined':{'passed':6,'total':6}}, 'lineage':[]}
+        self.assertEqual(ingest_agency_rotor(rotor).status,'candidate')
+        self.assertFalse(ingest_agency_rotor(rotor).approved)
+
+    def test_inspect_agi_g0_module_without_execution(self):
+        with TemporaryDirectory() as root:
+            path = Path(root)/'original.agimodule'
+            data = {
+                '04-structured-ir.json':{'operations':[{'id':'one'}]},
+                '06-extracted-patterns.json':{'patterns':list(DEMO_ROUTE)},
+                '07-cross-domain-map.json':{'planning':{'transfer_targets':['software']}},
+                '09-cognitive-module.json':{'module_id':'sample-v1','patterns':list(DEMO_ROUTE),
+                                            'provenance':{'source':'example'}},
+            }
+            with zipfile.ZipFile(path,'w') as archive:
+                for name,payload in data.items(): archive.writestr(name,json.dumps(payload))
+            report = inspect_agi_g0_module(path)
+            self.assertEqual(report.kind,'cognitive-module')
+            self.assertFalse(report.summary['execution_authorized'])
+            self.assertFalse(report.approved)
+            data['06-extracted-patterns.json']['patterns'] = list(DEMO_ROUTE[:4])
+            with zipfile.ZipFile(path,'w') as archive:
+                for name,payload in data.items(): archive.writestr(name,json.dumps(payload))
+            with self.assertRaises(ValueError): inspect_agi_g0_module(path)
 
 
 if __name__ == '__main__':

@@ -17,3 +17,5 @@ __all__.extend(["NeuralCapabilityMatrix", "ROTOR_ANCHORS"])
 from .talents import discover_talent, discover_pattern_routes
 from .rotor import assemble_talent_genome, TalentGenome
 __all__.extend(["discover_talent", "discover_pattern_routes", "assemble_talent_genome", "TalentGenome"])
+from .adapters import ingest_agency_cube, ingest_agency_rotor, inspect_agi_g0_module
+__all__.extend(["ingest_agency_cube", "ingest_agency_rotor", "inspect_agi_g0_module"])

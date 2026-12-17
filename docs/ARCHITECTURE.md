@@ -87,3 +87,13 @@ This is a **software-level consistency gate**, not cryptographically authenticat
 5. Transactional multi-process registries and signed attestations, durable resumability.
 6. Production-grade isolation, resource budgets and policy enforcement for untrusted code.
 7. Interactive Studio visualization of the 27-node matrix, Rotor traces, evidence and lineage.
+
+## Upstream artifact adapters
+
+`adapters.py` adds read-only normalization of actual existing upstream output shapes:
+
+- `ingest_agency_cube(...)` — reads completed nine-cell `ground-zerro/cube.mjs` reports.
+- `ingest_agency_rotor(...)` — reads `ground-zerro/rotor.mjs` experiment counts and lineage while marking fixture independence unverified.
+- `inspect_agi_g0_module(...)` — reads the Python AGI-G0 `.agimodule` four required metadata members, verifies 3/6/9 routes and returns **candidate-only** information. It does not import executable code, credentials or permissions.
+
+These adapters make actual upstream artifact compatibility possible without merging runtimes or silently promoting upstream data to trusted capability status. Connecting real missions and independent evaluations remains the next integration milestone.
