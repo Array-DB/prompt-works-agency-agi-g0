@@ -68,6 +68,21 @@ class PatternTests(unittest.TestCase):
         for route_length in (3,6,9):
             self.assertEqual(len(PatternEngine().compose(list(CANONICAL[:route_length]))), route_length)
 
+    def test_every_canonical_pattern_runs_via_explicit_host_handlers(self):
+        engine = PatternEngine()
+        operations = {op for strategy in STRATEGIES.values() for op in strategy}
+        handlers = {op: (lambda state, pattern, op=op: {
+            'operation': op, 'pattern': pattern,
+            'objective': state['objective']}) for op in operations}
+        executed = 0
+        for index in range(0, 24, 3):
+            route = list(CANONICAL[index:index + 3])
+            report = engine.execute(route, {'objective': 'Test all canonical patterns'},
+                                    handlers, lambda _pattern, outputs: len(outputs) == 6)
+            self.assertTrue(report.completed)
+            executed += report.executed_operations
+        self.assertEqual(executed, 24 * 6)
+
     def test_enforce_only_369(self):
         for length in (0,1,2,4,5,7,8,10,24):
             with self.subTest(length=length), self.assertRaises(ValueError):

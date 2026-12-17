@@ -93,14 +93,29 @@ automatically reinstated if the first violation is corrected within
 
 11. DISCLAIMER
 --------------
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
-PURPOSE AND NONINFRINGEMENT.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 
 12. DEFINITIONS
 ---------------
 Software: Source code, documentation, assets, and derivative works.
+Commercial Use: Activity intended to generate commercial advantage.
+Contribution: Code, documentation, tests, or assets intentionally
+submitted to the project.
 
 COMMERCIAL LICENSING
 --------------------
 Contact PromptWorks for commercial licensing.
+
+LICENSE SUMMARY
+---------------
+Personal use                 YES
+Research                     YES
+Education                    YES
+Modify                       YES
+Redistribute                 YES
+Commercial SaaS              NO*
+Enterprise Commercial Use    NO*
+OEM                          NO*
+Paid Consulting              NO*
+
+* Requires a PromptWorks Commercial License.
