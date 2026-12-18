@@ -1,0 +1,28 @@
+name: M17 offline regression
+on:
+  push:
+    branches: [develop/m17-relational-decomposition]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Pinned M16 baseline
+        run: |
+          git worktree add --detach /tmp/m16 f16fb0e092362d74a2a7c7645f864954f4a51824
+          cd /tmp/m16
+          PYTHONPATH=src python -m unittest discover -s tests -q
+      - name: M17 focused tests
+        run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_m17*.py' -v
+      - name: Full regression
+        run: PYTHONPATH=src python -m unittest discover -s tests -q
