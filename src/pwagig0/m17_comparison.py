@@ -7,7 +7,8 @@ from .m17_arc_bridge import admission
 from .cognition.family_benchmark import (_calibration, ACQUISITION_TASKS, ARM_NAMES, _episode, candidate_order, _object_episode, _relational_episode, _graph_episode, _adaptive_episode, Mode, _family_episode, graph_data, _family_record)
 from .m17_decomposition import digest
 from .m17_accounting import account
-from .m17_telemetry import measure
+from .m17_telemetry import measure, peak_rss_bytes
+from .cognition.adaptive_eligibility import Calibration, Arbitration
 from .cognition.family_benchmark import acquire, family_calibration
 from .cognition.cognitive_families import FamilyObservation, source_group
 from .cognition.cross_domain_discovery import MAX_WORK
@@ -43,17 +44,19 @@ def compare(development, locked, *, root):
         raise ValueError("overlapping demonstration group")
     start,cpu=perf_counter_ns(),process_time_ns()
     acquired=acquire(development,root)
-    acquisition_timing={"elapsed_ns":perf_counter_ns()-start,"cpu_ns":process_time_ns()-cpu}
+    acquisition_timing={"elapsed_ns":perf_counter_ns()-start,"cpu_ns":process_time_ns()-cpu,"process_peak_rss_bytes":peak_rss_bytes()}
     bank,families,acquisition,induction,status=acquired
     historical_timing=[]
     old,details=_shared_historical(development,locked,acquired=acquired,telemetry=historical_timing)
     qualified,probes=details['qualified_families'],details['family_calibration']
     observations=tuple(FamilyObservation(p["family_digest"],source_group(next(t.view.demonstrations for t in development if t.view.task_id==p["task_id"])),p["success"]) for p in probes)
+    calibration=Calibration(**details["m15_calibration"])
+    arbitration=Arbitration(**details["m15_arbitration"])
     rows={a:[] for a in ARMS}
     telemetry=[]
     for task in locked:
         task_timing=[]
-        for row in evaluate_native(task.view,budget=MAX_WORK,bank=bank,families=families,observations=observations,telemetry=task_timing):
+        for row in evaluate_native(task.view,budget=MAX_WORK,bank=bank,families=families,observations=observations,telemetry=task_timing,calibration=calibration,arbitration=arbitration):
             rows[row.arm].append({"task_id":task.view.task_id,"solved":score_native(row,task.answers,view=task.view),"result":asdict(row)})
         telemetry.extend(dict(t,task_id=task.view.task_id) for t in task_timing)
     outcomes={a:{r["task_id"]:r["solved"] for r in rr} for a,rr in rows.items()}
