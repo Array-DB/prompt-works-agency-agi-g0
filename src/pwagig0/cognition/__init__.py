@@ -18,3 +18,13 @@ __all__.extend([
     "CapabilityAssignment", "CapabilityContract", "CognitiveConfiguration", "ConfigurationPolicy",
     "ProposalStatus", "RejectionCode", "RotorDynamics", "RotorProposal", "RotorTransform", "TransformKind",
 ])
+
+from .evaluation import (
+    AdapterResult, EvaluationArm, EvaluationDataset, EvaluationPolicy, EvaluationReport,
+    EvaluationTask, EvidenceDrivenEvaluator, Trial, paired_group_interval, summarize,
+)
+
+__all__.extend([
+    "AdapterResult", "EvaluationArm", "EvaluationDataset", "EvaluationPolicy", "EvaluationReport",
+    "EvaluationTask", "EvidenceDrivenEvaluator", "Trial", "paired_group_interval", "summarize",
+])

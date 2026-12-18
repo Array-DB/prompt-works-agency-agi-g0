@@ -27,6 +27,10 @@ The isolated offline `WeightedCapabilityMatrix` creates immutable snapshots with
 
 The M2 `CognitiveConfiguration` embeds an immutable M1 snapshot, declared capability slots, canonical pattern route, fixed task scope and budgets. The experimental `RotorDynamics` proposes geometry, reassignment and recomposition candidates, enforcing declared compatibility and preserving source/lineage. A compatible structure is not an evidence-verified or execution-authorized capability. See [Rotor Dynamics](ROTOR_DYNAMICS.md) and [M2 report](M2_DEVELOPMENT_REPORT.md).
 
+## Evidence-Driven Evaluation (M3 research module)
+
+M3 evaluates reproducible M2 proposals offline with group-disjoint partitions, a finite validation-selected shortlist, held-out comparisons against fixed controls, explicit repeat seeds, accuracy/consistency/work-proxy metrics, paired group intervals, and a canonical review-only evidence report. The initial text fixture does not establish superiority over ordinary software. The existing Effecto Motor and runtime approval contracts remain unchanged. See [evaluation specification](EVIDENCE_EVALUATION.md) and [M3 report](M3_DEVELOPMENT_REPORT.md).
+
 ## Effecto Motor
 
 The architecture keeps the four illustrative Rotor experimental phases and three complementary operations pairs:

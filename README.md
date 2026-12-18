@@ -14,6 +14,10 @@
 
 **M2 Rotor Dynamics:** The isolated research engine composes immutable candidates with explicit geometric, assignment and pattern constraints, seed-bounded exploration, lineage, and rejection records; it never activates candidates.
 
+**M3 Evidence-Driven Evaluation:** The offline Testing-Framework compares bounded M2 proposals with an incumbent and a conventional baseline using group-separated development, validation and held-out tasks. The first synthetic experiment rejected the proposed promotion: the strongest conventional solution matched accuracy at lower counted work. No model or runtime activation.
+
+- [Evidence-Driven Evaluation](docs/EVIDENCE_EVALUATION.md)
+- [M3 development report](docs/M3_DEVELOPMENT_REPORT.md)
 - [Rotor Dynamics](docs/ROTOR_DYNAMICS.md)
 - [M2 development report](docs/M2_DEVELOPMENT_REPORT.md)
 - [Neural Capability Matrix v2](docs/NEURAL_CAPABILITY_MATRIX.md)
