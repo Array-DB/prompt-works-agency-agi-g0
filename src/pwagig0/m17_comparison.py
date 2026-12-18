@@ -30,14 +30,18 @@ def compare(development, locked, *, root):
         raise ValueError("overlapping demonstration group")
     start,cpu=perf_counter_ns(),process_time_ns()
     acquired=acquire(development,root)
+    acquisition_timing={"elapsed_ns":perf_counter_ns()-start,"cpu_ns":process_time_ns()-cpu}
     bank,families,acquisition,induction,status=acquired
     old,details=_shared_historical(development,locked,acquired=acquired)
     qualified,probes=details['qualified_families'],details['family_calibration']
     observations=tuple(FamilyObservation(p["family_digest"],source_group(next(t.view.demonstrations for t in development if t.view.task_id==p["task_id"])),p["success"]) for p in probes)
     rows={a:[] for a in ARMS}
+    telemetry=[]
     for task in locked:
-        for row in evaluate_native(task.view,budget=MAX_WORK,bank=bank,families=families,observations=observations):
+        task_timing=[]
+        for row in evaluate_native(task.view,budget=MAX_WORK,bank=bank,families=families,observations=observations,telemetry=task_timing):
             rows[row.arm].append({"task_id":task.view.task_id,"solved":score_native(row,task.answers),"result":asdict(row)})
+        telemetry.extend(dict(t,task_id=task.view.task_id) for t in task_timing)
     outcomes={a:{r["task_id"]:r["solved"] for r in rr} for a,rr in rows.items()}
     outcomes.update({a:{r["task_id"]:r["solved"] for r in rr if r["split"]=="locked"} for a,rr in old.items()})
     comparisons={a:paired(outcomes["hierarchical_reuse"],v) for a,v in outcomes.items() if a!="hierarchical_reuse"}
@@ -51,6 +55,7 @@ def compare(development, locked, *, root):
     report["standalone_costs"]=account(details,work,warm)
     report["cost_policy"]="Full shared setup charged to each warm arm independently; modeled work only"
     report["evidence_digest"]=digest({k:v for k,v in report.items() if k not in ("elapsed_ns","cpu_ns")})
+    report["physical_telemetry"]={"acquisition":acquisition_timing,"native":telemetry}
     return report
 
 
