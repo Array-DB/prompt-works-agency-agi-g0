@@ -39,6 +39,10 @@ M4 observes explicitly scoped edge transport on development groups, computes bou
 
 M5 joins a frozen M2 pattern route and actual spatial-hop destinations to explicit host-declared prompt capability bindings. A restricted text-only provider receives original inputs and bounded prior answers; direct, conventional, static and candidate workflows share declared limits and record resource traces and review-only comparisons. The concrete live adapter requires explicit opt-in, and development uses a deterministic non-LLM provider only. Rejected M4 weights are not adopted. No runtime permission, model training, or activation changes. See [integration specification](AUGMENTED_LLM_INTEGRATION.md) and [M5 report](M5_DEVELOPMENT_REPORT.md).
 
+## Cognitive Inheritance (M6 research module)
+
+M6 executes a bounded local source recipe search, validates and replays its source evidence, freezes an explicitly reviewed canonical portable artifact, verifies source/target partition separation and exact receiving-host approval, and compares actual target-before/after/direct recipe execution under unchanged primitive grants. A successful research observation can produce immutable next-version lineage, never a production registry write or activation. The synthetic direct control ties acquired performance. See [inheritance specification](COGNITIVE_INHERITANCE.md) and [M6 report](M6_DEVELOPMENT_REPORT.md).
+
 ## Effecto Motor
 
 The architecture keeps the four illustrative Rotor experimental phases and three complementary operations pairs:
@@ -105,6 +109,30 @@ This is a **software-level consistency gate**, not cryptographically authenticat
 ![Matrix Algorithm](assets/matrix-algorithm.webp)
 
 ![Combined Rotor and Matrix](assets/combined-rotor-matrix.webp)
+
+## Recursive Multimodal Cognitive Assemblies (M7 research module)
+
+M7 uses existing recursive cube coordinates for sparse, fixed-depth typed
+text, grayscale-raster and PCM-waveform feature composition. Local logical
+epoch barriers enforce exact producer, task, plan, modality and completion
+constraints. The offline evaluator compares direct flat, shallow and
+recursive arms using identical primitives and group-separated held-out
+tasks; coordination is explicitly charged. This module never executes or
+modifies the production runtime, calls an LLM, updates model weights, or
+grants capability authority. See [specification](RECURSIVE_MULTIMODAL_ASSEMBLIES.md)
+and [M7 report](M7_DEVELOPMENT_REPORT.md).
+
+## Independent Research Validation (M8 research module)
+
+M8 runs M3–M7 through their original public research APIs using local,
+deterministic providers only. A fixed M3 Rotor candidate is evaluated
+against the existing static and direct controls on derived tasks from a
+pinned public-domain tzdb table. Two full executions produce canonical
+evidence hashes; an external verifier can validate exact files and
+recompute the complete benchmark bundle. Original gates and incomparable
+cost units remain separate. No runtime contract changes, real model
+execution, automatic promotion or asserted independent review.
+See [research protocol](RESEARCH_VALIDATION.md) and [M8 report](M8_DEVELOPMENT_REPORT.md).
 
 ## Next milestones (not delivered in v0.1.0)
 

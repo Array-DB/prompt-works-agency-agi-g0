@@ -20,6 +20,18 @@
 
 **M5 Augmented LLM Integration:** Opt-in text-only provider interface, graph-bound prompt composition and a frozen comparison of direct, conventional, static TCNA and M2-recomposed TCNA workflows. The deterministic offline control found equal accuracy with higher prompt overhead; no real API call or LLM improvement has been measured. Live OpenAI Responses API adapter requires explicit host opt-in.
 
+**M6 Cognitive Inheritance:** A development-selected and separately reviewed data-only recipe is replayed, frozen, integrity checked, then evaluated on distinct synthetic target groups under explicitly unchanged primitive grants. The imported recipe supplied the incomplete target composition and matched direct conventional access at 100% accuracy; research-only lineage, not independent validation or activation.
+
+**M7 Recursive Multimodal Cognitive Assemblies:** Bounded, selectively expanded cube-addressed text, grayscale-raster and PCM-waveform features synchronize through typed epoch barriers. The fixed synthetic held-out comparison found equal accuracy (100%) and higher recursive coordination work (1.75× flat); no promotion, real multimodal model or production execution.
+
+**M8 Independent Research Validation:** Offline M3–M7 evidence replay, a pinned public-domain tzdb input corpus with 624 derived tasks, fixed Rotor vs conventional controls, and a hash-bound reproducibility bundle. All eight artifacts replayed exactly; the frozen Rotor tied direct accuracy (100%) at 3× measured field visits. The independent reviewer handoff is documented; genuinely independent validation and architecture superiority remain unestablished.
+
+- [Research Validation and Reproducibility](docs/RESEARCH_VALIDATION.md)
+- [M8 development report](docs/M8_DEVELOPMENT_REPORT.md)
+- [Recursive Multimodal Cognitive Assemblies](docs/RECURSIVE_MULTIMODAL_ASSEMBLIES.md)
+- [M7 development report](docs/M7_DEVELOPMENT_REPORT.md)
+- [Cognitive Inheritance](docs/COGNITIVE_INHERITANCE.md)
+- [M6 development report](docs/M6_DEVELOPMENT_REPORT.md)
 - [Augmented LLM Integration](docs/AUGMENTED_LLM_INTEGRATION.md)
 - [M5 development report](docs/M5_DEVELOPMENT_REPORT.md)
 - [Cognitive Plasticity](docs/COGNITIVE_PLASTICITY.md)
