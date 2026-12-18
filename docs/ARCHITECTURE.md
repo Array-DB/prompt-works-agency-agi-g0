@@ -160,6 +160,19 @@ the query and public contracts. No live provider runs by default and no
 previous runtime is changed. See [M10 architecture](SEMANTIC_CAPABILITIES.md)
 and [M10 report](M10_DEVELOPMENT_REPORT.md).
 
+## Cross-Domain Discovery (M11 research module)
+
+M11 discovers a known typed M9 sequence-reversal recipe and replays its
+admission through an M10 content-addressed snapshot. Target grid-axis
+compatibility checks permit only a ranking prior in a common bounded
+91-plan candidate space. The solver receives original ARC task train
+pairs and test inputs, not test outputs; exact external labels score all
+arms. The original, independently authored ARC subset yielded zero solves
+in every arm, including the wide control; the transfer gate rejects the
+candidate. No previous runtime contract or capability permission changes.
+See [M11 contract](CROSS_DOMAIN_DISCOVERY.md) and
+[M11 report](M11_DEVELOPMENT_REPORT.md).
+
 ## Next milestones (not delivered in v0.1.0)
 
 1. Real PromptWorks Agency SDK/Ground Zerro protocol integration with authenticated host identities.

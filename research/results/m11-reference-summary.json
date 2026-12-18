@@ -1,0 +1,271 @@
+{
+  "schema": "tcna-m11-cross-domain@1",
+  "code_ref": "m11-arc@1",
+  "environment": {
+    "python": "3.12.16",
+    "implementation": "CPython"
+  },
+  "arc_commit": "399030444e0ab0cc8b4e199870fb20b863846f34",
+  "manifest_digest": "67c08c4f9ccee985123fb35455a830c00e1bf344f1581ef52731bd59d2e68030",
+  "case_content_digest": "b8adc475b4e33636f3b29d203e9ad76806ddf19f2e90a9dae3f19be2e26d5b42",
+  "source": {
+    "snapshot_pin": "1ca4a09a4ca0a1c1e926d33ad4d3af62a232ffb17beb383ae0810a710c7e53ab",
+    "candidate_digest": "365b600b4d7d68c7bdfa3891588249dd86d1f139390a3240d2d1862ddee015a6",
+    "record_digest": "92dcddff10f02f6e57bf27d7ca0df7a5fc146fcca6503d944f78786a13ec5278",
+    "demo_digest": "9650e8ae5231a50eb873f5518b75eec2c7f9e8b00d2b8bbefc699e42faeab060",
+    "candidate_attempts": 3,
+    "modeled_source_work": 604
+  },
+  "transfer_proof": {
+    "source_pin": "1ca4a09a4ca0a1c1e926d33ad4d3af62a232ffb17beb383ae0810a710c7e53ab",
+    "record_digest": "92dcddff10f02f6e57bf27d7ca0df7a5fc146fcca6503d944f78786a13ec5278",
+    "target_ops": [
+      "flip-x",
+      "flip-y"
+    ],
+    "compatibility_digest": "226c328a41ba785794f930d09bab658cd1083714bd9509535ebfe19bfcb326b8",
+    "modeled_target_work": 48,
+    "modeled_source_lane_work": 24
+  },
+  "candidate_ceiling": 48,
+  "work_ceiling_per_task": 2000000,
+  "seed": 369,
+  "exploratory_tasks": 12,
+  "locked_tasks": 36,
+  "work_kind": "modeled grid cell visits/writes; source and compatibility work separate; no elapsed time",
+  "provider_calls": 0,
+  "execution_approved": false,
+  "independent_review_completed": false,
+  "superiority_established": false,
+  "paired_locked": {
+    "cold-search": {
+      "transfer_only_solved": 0,
+      "baseline_only_solved": 0,
+      "both_solved": 0,
+      "neither_solved": 36
+    },
+    "random-search": {
+      "transfer_only_solved": 0,
+      "baseline_only_solved": 0,
+      "both_solved": 0,
+      "neither_solved": 36
+    }
+  },
+  "transfer_gate": {
+    "verdict": "rejected",
+    "reason": "zero-external-target-solves",
+    "execution_approved": false
+  },
+  "local_axis_probe": {
+    "cold": {
+      "task_id": "local-axis-probe",
+      "split": "exploratory",
+      "training_digest": "57058dd5bff215ef9c895bbeaac7efba389880a48fa0b20a5506362e749c7c55",
+      "status": "train-fit",
+      "candidate_attempts": 3,
+      "work": 132,
+      "plan": {
+        "ops": [
+          "flip-x"
+        ],
+        "palette": []
+      },
+      "test_pairs": 1,
+      "correct_test_pairs": 1,
+      "solved": true,
+      "abstained": false,
+      "execution_failures": 0,
+      "prediction_digests": [
+        "fa029e6bcdeab6b9a476a29ed7e4dc58bb4d3b4043b37977de16d134e8d1d076"
+      ],
+      "gold_digests": [
+        "fa029e6bcdeab6b9a476a29ed7e4dc58bb4d3b4043b37977de16d134e8d1d076"
+      ],
+      "contains_lifted_axis": true
+    },
+    "transfer": {
+      "task_id": "local-axis-probe",
+      "split": "exploratory",
+      "training_digest": "57058dd5bff215ef9c895bbeaac7efba389880a48fa0b20a5506362e749c7c55",
+      "status": "train-fit",
+      "candidate_attempts": 2,
+      "work": 96,
+      "plan": {
+        "ops": [
+          "flip-x"
+        ],
+        "palette": []
+      },
+      "test_pairs": 1,
+      "correct_test_pairs": 1,
+      "solved": true,
+      "abstained": false,
+      "execution_failures": 0,
+      "prediction_digests": [
+        "fa029e6bcdeab6b9a476a29ed7e4dc58bb4d3b4043b37977de16d134e8d1d076"
+      ],
+      "gold_digests": [
+        "fa029e6bcdeab6b9a476a29ed7e4dc58bb4d3b4043b37977de16d134e8d1d076"
+      ],
+      "contains_lifted_axis": true
+    }
+  },
+  "evidence_digest": "2b18f9302843245a823ec8da37d1f29e79c7e3c6c847ee7e9eae4a6c3c1b374c",
+  "arms": {
+    "direct-palette": {
+      "candidate_ceiling": 1,
+      "metrics": {
+        "exploratory": {
+          "tasks": 12,
+          "test_pairs": 12,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 12,
+          "execution_failures": 0,
+          "candidate_attempts": 12,
+          "modeled_work": 1572,
+          "solved_with_axis": 0
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 37,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 36,
+          "modeled_work": 10338,
+          "solved_with_axis": 0
+        }
+      }
+    },
+    "cold-search": {
+      "candidate_ceiling": 48,
+      "metrics": {
+        "exploratory": {
+          "tasks": 12,
+          "test_pairs": 12,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 12,
+          "execution_failures": 0,
+          "candidate_attempts": 576,
+          "modeled_work": 305900,
+          "solved_with_axis": 0
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 37,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 1728,
+          "modeled_work": 1896988,
+          "solved_with_axis": 0
+        }
+      }
+    },
+    "random-search": {
+      "candidate_ceiling": 48,
+      "metrics": {
+        "exploratory": {
+          "tasks": 12,
+          "test_pairs": 12,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 12,
+          "execution_failures": 0,
+          "candidate_attempts": 576,
+          "modeled_work": 322140,
+          "solved_with_axis": 0
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 37,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 1728,
+          "modeled_work": 1701416,
+          "solved_with_axis": 0
+        }
+      }
+    },
+    "transfer-search": {
+      "candidate_ceiling": 48,
+      "metrics": {
+        "exploratory": {
+          "tasks": 12,
+          "test_pairs": 12,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 12,
+          "execution_failures": 0,
+          "candidate_attempts": 576,
+          "modeled_work": 309454,
+          "solved_with_axis": 0
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 37,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 1728,
+          "modeled_work": 1833148,
+          "solved_with_axis": 0
+        }
+      }
+    },
+    "exhaustive-control": {
+      "candidate_ceiling": 91,
+      "metrics": {
+        "exploratory": {
+          "tasks": 12,
+          "test_pairs": 12,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 12,
+          "execution_failures": 0,
+          "candidate_attempts": 1092,
+          "modeled_work": 631652,
+          "solved_with_axis": 0
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 37,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 3276,
+          "modeled_work": 3370714,
+          "solved_with_axis": 0
+        }
+      }
+    }
+  }
+}
