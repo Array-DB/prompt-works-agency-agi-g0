@@ -78,14 +78,34 @@ def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations
             telemetry.append({"arm":arm,"elapsed_ns":perf_counter_ns()-start,"cpu_ns":process_time_ns()-cpu})
     return tuple(rows)
 
-def score_native(row, answers):
-    if type(row) is not NativeRow or not row.predictions or not Evidence.verify(row.evidence):
+def score_native(row, answers, *, view=None, anchor=None):
+    """Fail closed on invalid evidence. Supply the original view and externally
+    committed anchor when scoring a frozen prediction; legacy callers may omit them.
+    """
+    try:
+        if (type(row) is not NativeRow or not row.predictions
+                or type(row.evidence) is not tuple
+                or any(type(e) is not Evidence for e in row.evidence)
+                or not Evidence.verify(row.evidence)):
+            return False
+        first,last=row.evidence[0],row.evidence[-1]
+        if (first.event!="start" or last.event!="predictions"
+                or first.accepted is not True or last.accepted is not True
+                or row.anchor!=last.hash or (anchor is not None and row.anchor!=anchor)):
+            return False
+        start=json.loads(first.payload)
+        terminal=json.loads(last.payload)
+        if type(start) is not dict or type(terminal) is not dict:
+            return False
+        budget=start.get("budget")
+        if view is not None and (type(view) is not TrainingView
+                or digest(start.get("view"))!=digest(asdict(view))
+                or len(row.predictions)!=len(view.queries)):
+            return False
+        return (row.arm in ARMS and start.get("arm")==row.arm
+                and type(budget) is int and 1<=budget<=MAX_WORK
+                and type(row.work) is int and 0<=row.work<=budget
+                and digest(terminal)==digest({"predictions":row.predictions,"work":row.work})
+                and row.predictions==tuple(answers))
+    except (TypeError, ValueError, AttributeError, IndexError, KeyError, OverflowError):
         return False
-    first,last=row.evidence[0],row.evidence[-1]
-    if first.event!="start" or last.event!="predictions" or not first.accepted or not last.accepted or row.anchor!=last.hash:
-        return False
-    start=json.loads(first.payload)
-    return (row.arm in ARMS and start.get("arm")==row.arm
-            and type(row.work) is int and 0<=row.work<=start.get("budget",-1)
-            and digest(json.loads(last.payload))==digest({"predictions":row.predictions,"work":row.work})
-            and row.predictions==tuple(answers))

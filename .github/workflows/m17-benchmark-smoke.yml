@@ -38,7 +38,9 @@ jobs:
           assert len(report["standalone_costs"])==20
           assert report["gate"]["verdict"]=="rejected"
           assert report["provider_calls"]==0
-          print(json.dumps({"fixture_only":True,"arms":20,"digest":report["evidence_digest"]}))
+          print(json.dumps({"fixture_only":True,"arms":20,"digest":report["evidence_digest"],
+                            "solve_counts":report["solve_counts"],"paired_summary":report["paired_summary"],
+                            "standalone_costs":report["standalone_costs"]},sort_keys=True))
           PY
           PYTHONHASHSEED=0 python /tmp/m17_smoke.py > /tmp/m17-first.json
           PYTHONHASHSEED=1 python /tmp/m17_smoke.py > /tmp/m17-second.json

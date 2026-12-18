@@ -1,5 +1,6 @@
 """Development comparison only. Independent provenance requires external review."""
 from dataclasses import asdict
+from math import comb
 from time import perf_counter_ns, process_time_ns
 from .m17_native_evaluation import evaluate_native, score_native, ARMS
 from .m17_arc_bridge import admission
@@ -18,6 +19,17 @@ def paired(candidate, baseline):
             "baseline_only":sum(baseline[k] and not candidate[k] for k in candidate),
             "both":sum(candidate[k] and baseline[k] for k in candidate),
             "neither":sum(not candidate[k] and not baseline[k] for k in candidate)}
+
+def paired_summary(candidate, baseline):
+    """Matched task counts and exact two-sided McNemar/binomial p-value.
+    Descriptive comparison, not a multiple-testing-corrected promotion decision.
+    """
+    counts=paired(candidate,baseline)
+    wins,losses=counts["candidate_only"],counts["baseline_only"]
+    discordant=wins+losses
+    p=min(1.,2*sum(comb(discordant,k) for k in range(min(wins,losses)+1))/(2**discordant)) if discordant else 1.
+    return dict(counts,tasks=len(candidate),candidate_solved=wins+counts["both"],
+                baseline_solved=losses+counts["both"],net_solves=wins-losses,exact_two_sided_p=p)
 
 def compare(development, locked, *, root):
     development,locked=tuple(development),tuple(locked)
@@ -42,14 +54,15 @@ def compare(development, locked, *, root):
     for task in locked:
         task_timing=[]
         for row in evaluate_native(task.view,budget=MAX_WORK,bank=bank,families=families,observations=observations,telemetry=task_timing):
-            rows[row.arm].append({"task_id":task.view.task_id,"solved":score_native(row,task.answers),"result":asdict(row)})
+            rows[row.arm].append({"task_id":task.view.task_id,"solved":score_native(row,task.answers,view=task.view),"result":asdict(row)})
         telemetry.extend(dict(t,task_id=task.view.task_id) for t in task_timing)
     outcomes={a:{r["task_id"]:r["solved"] for r in rr} for a,rr in rows.items()}
     outcomes.update({a:{r["task_id"]:r["solved"] for r in rr if r["split"]=="locked"} for a,rr in old.items()})
     comparisons={a:paired(outcomes["hierarchical_reuse"],v) for a,v in outcomes.items() if a!="hierarchical_reuse"}
     report={"native":rows,"historical":old,"historical_acquisition":details,"native_acquisition":acquisition,
             "native_induction_work":induction,"native_induction_status":status,"qualification":probes,
-            "qualified":qualified,"paired":comparisons,"gate":admission(),"provider_calls":0,
+            "qualified":qualified,"paired":comparisons,"paired_summary":{a:paired_summary(outcomes["hierarchical_reuse"],v) for a,v in outcomes.items() if a!="hierarchical_reuse"},
+            "solve_counts":{a:{"solved":sum(v.values()),"tasks":len(v)} for a,v in outcomes.items()},"gate":admission(),"provider_calls":0,
             "elapsed_ns":perf_counter_ns()-start,"cpu_ns":process_time_ns()-cpu}
     work={a:sum(r["result"]["work"] for r in rr) for a,rr in rows.items()}
     work.update({a:sum(r["work"] for r in rr if r["split"]=="locked") for a,rr in old.items()})

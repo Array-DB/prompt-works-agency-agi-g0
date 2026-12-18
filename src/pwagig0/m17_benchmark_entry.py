@@ -5,6 +5,7 @@ from hashlib import sha256
 from pathlib import Path
 from .m17_provenance import solver_pin, task_pin, validate_pins
 from .m17_comparison import compare
+from .m17_decomposition import digest
 from .cognition.family_benchmark import PINS
 from .cognition.family_manifest import M16_MANIFEST_SHA256
 from .cognition.object_benchmark import parse_task
@@ -67,6 +68,9 @@ def main():
     report=compare(dev,locked,root=args.repo/"research/data/arc-agi-m16")
     report["solver_pin"]=args.solver_pin
     report["manifest_pin"]=args.manifest_pin
+    report["pinned_evidence_digest"]=digest({
+        "evidence_digest":report["evidence_digest"],"solver_pin":args.solver_pin,
+        "manifest_pin":args.manifest_pin})
     with args.report.open("x",encoding="utf-8") as f:
         json.dump(report,f,sort_keys=True,allow_nan=False)
     return 0
