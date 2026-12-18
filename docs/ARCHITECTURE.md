@@ -11,6 +11,14 @@ The Construct Cube face has three columns, **Tools / Agents / Pipelines**, and t
 
 ![Construct Cube](assets/construct-cube.webp)
 
+## TRINOESIS-369 and mathematical foundations (M0)
+
+The research direction is a post-training cognitive neural graph architecture above fixed foundation models, grounded in the Self-Similar Cognitive Composition Principle: reusable patterns form capabilities, capabilities form agents, agents form cognitive networks, and verified capabilities can be transferred across compatible structures and domains. This is a research proposition, not evidence of AGI.
+
+The pure `pwagig0.transforms` package enumerates signed permutation matrices and central oppositions. A1–A4 identify axial positions separately from the existing four corner R1–R4 anchors. Geometric candidates are not executed or authorized by this package; role-preservation checks explicitly reject incompatible occupied-position mappings. The existing G0 router and Effecto operation contracts are unchanged.
+
+See [Mathematical foundations](MATHEMATICAL_FOUNDATIONS.md), [Development plan](DEVELOPMENT_PLAN.md), and [M0 development report](M0_DEVELOPMENT_REPORT.md). Adaptive edge weights, diagonal runtime routing, learned search, Lazy Eight scheduling and independently measured cognitive benefit are not delivered by M0.
+
 ## Effecto Motor
 
 The architecture keeps the four illustrative Rotor experimental phases and three complementary operations pairs:

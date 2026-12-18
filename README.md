@@ -6,6 +6,15 @@
 
 > **Status: 0.1.0 experimental integration prototype.** This project demonstrates executable software contracts and **synthetic offline** capability transfer. It is not AGI, autonomous self-improvement, production certification, independent external verification, or proof of general intelligence.
 
+**TRINOESIS-369** — *a proposed Triadic Recursive Cognitive Neural Graph Architecture for Adaptive Intelligence*, an adaptive post-training cognitive layer above pretrained foundation models. Cognitive graph weights, learned routing and capability adaptation are research objectives, not validated features of this prototype.
+
+**M0 mathematical foundations:** The isolated `pwagig0.transforms` package defines 48 whole-cube symmetries (24 proper rotations), central opposition, separate axial anchors, and conservative role-preservation checks. The current axis-adjacent runtime and permission contracts remain unchanged.
+
+- [Mathematical foundations](docs/MATHEMATICAL_FOUNDATIONS.md)
+- [Development plan](docs/DEVELOPMENT_PLAN.md)
+- [Master development prompt](docs/MASTER_DEVELOPMENT_PROMPT.md)
+- [M0 development report](docs/M0_DEVELOPMENT_REPORT.md)
+
 This standalone repository unifies the conceptual architectures of:
 
 - [PromptWorks Agency](https://github.com/Array-DB/prompt-works-agency) — governed agents, tools, skills, capabilities, pipelines, Ground Zerro mission control.
