@@ -122,6 +122,18 @@ modifies the production runtime, calls an LLM, updates model weights, or
 grants capability authority. See [specification](RECURSIVE_MULTIMODAL_ASSEMBLIES.md)
 and [M7 report](M7_DEVELOPMENT_REPORT.md).
 
+## Independent Research Validation (M8 research module)
+
+M8 runs M3–M7 through their original public research APIs using local,
+deterministic providers only. A fixed M3 Rotor candidate is evaluated
+against the existing static and direct controls on derived tasks from a
+pinned public-domain tzdb table. Two full executions produce canonical
+evidence hashes; an external verifier can validate exact files and
+recompute the complete benchmark bundle. Original gates and incomparable
+cost units remain separate. No runtime contract changes, real model
+execution, automatic promotion or asserted independent review.
+See [research protocol](RESEARCH_VALIDATION.md) and [M8 report](M8_DEVELOPMENT_REPORT.md).
+
 ## Next milestones (not delivered in v0.1.0)
 
 1. Real PromptWorks Agency SDK/Ground Zerro protocol integration with authenticated host identities.

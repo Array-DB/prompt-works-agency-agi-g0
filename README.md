@@ -24,6 +24,10 @@
 
 **M7 Recursive Multimodal Cognitive Assemblies:** Bounded, selectively expanded cube-addressed text, grayscale-raster and PCM-waveform features synchronize through typed epoch barriers. The fixed synthetic held-out comparison found equal accuracy (100%) and higher recursive coordination work (1.75× flat); no promotion, real multimodal model or production execution.
 
+**M8 Independent Research Validation:** Offline M3–M7 evidence replay, a pinned public-domain tzdb input corpus with 624 derived tasks, fixed Rotor vs conventional controls, and a hash-bound reproducibility bundle. All eight artifacts replayed exactly; the frozen Rotor tied direct accuracy (100%) at 3× measured field visits. The independent reviewer handoff is documented; genuinely independent validation and architecture superiority remain unestablished.
+
+- [Research Validation and Reproducibility](docs/RESEARCH_VALIDATION.md)
+- [M8 development report](docs/M8_DEVELOPMENT_REPORT.md)
 - [Recursive Multimodal Cognitive Assemblies](docs/RECURSIVE_MULTIMODAL_ASSEMBLIES.md)
 - [M7 development report](docs/M7_DEVELOPMENT_REPORT.md)
 - [Cognitive Inheritance](docs/COGNITIVE_INHERITANCE.md)
