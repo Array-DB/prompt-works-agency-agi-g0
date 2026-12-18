@@ -234,3 +234,18 @@ contracts. Controlled composite and reuse fixtures succeed, but all
 fresh held-out promotion gates reject a tie with M13. See
 [M14 specification](COMPOSITIONAL_SKILL_GRAPHS.md) and
 [M14 report](M14_DEVELOPMENT_REPORT.md).
+
+## Adaptive Capability Eligibility (M15 research module)
+
+M15 ranks existing verified graph talents by demonstration-only
+structural fingerprints, preserves semantic invariants during bounded
+final-node parameter adaptation, and replays both source and target
+evidence. Group-support calibration may abstain from adaptation;
+exact task-local negative evidence avoids repeated rejected hypotheses.
+A separately calibrated route policy chooses direct or composed
+discovery under the remaining common budget. The local parameter
+transfer mechanism is verified, but all fresh locked gates rejected
+a tie with M13/M14, including an offline ungated research reference.
+The research selector does not alter existing G0/runtime or live
+provider contracts. See [M15 specification](ADAPTIVE_CAPABILITY_ELIGIBILITY.md)
+and [M15 report](M15_DEVELOPMENT_REPORT.md).

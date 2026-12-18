@@ -113,6 +113,8 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M14 Phase II update:** Typed bounded skill graphs compose M11–M13 templates via linear and fork/join operators; data-only replay-verified talents can be restored and separately re-verified on new task demonstrations. M14 consolidated three distinct development solves; matched direct, composite and frozen-bank arms all tied M13 at 2/36 fresh locked tasks. No external composition/reuse gain; all promotion gates rejected. Next: evidence-conditioned eligibility and search arbitration on new tasks. See [M14 architecture](COMPOSITIONAL_SKILL_GRAPHS.md) and [M14 report](M14_DEVELOPMENT_REPORT.md).
 
+**M15 Phase II update:** Structural fingerprints, bounded parameter transfer with source/target replay, group-support confidence calibration, exact negative evidence and selective direct/composed arbitration. All M15 arms tied M13/M14 at 4/36 fresh locked tasks. Calibration rejected every adapted proposal; the ungated research reference also found no new transfer solves. All gates reject. Final raw-duplicate correction documented. Next: improve task representation and verified source coverage before scaling search. See [M15 architecture](ADAPTIVE_CAPABILITY_ELIGIBILITY.md) and [M15 report](M15_DEVELOPMENT_REPORT.md).
+
 ## Finish-Blueprint
 
 | Milestone | Work and exit criterion |
@@ -132,6 +134,7 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 | M12 Object-centric synthesis | Bounded scene graph, typed selector/action/post-operation composition, fresh external evaluation |
 | M13 Relational induction | Typed parameterized rules, conditional logic, CEGIS vs full fitting, reusable verified fragments and fresh held-out evaluation |
 | M14 Compositional skill graphs | Typed DAGs, bounded cross-family and fork/join synthesis, source-verified talent reuse and fresh eight-arm evaluation |
+| M15 Adaptive eligibility and arbitration | Structural fingerprints, parameter-invariant transfer, held-out development calibration, exact negative evidence, selective search and fresh twelve-arm evaluation |
 
 ### Testing-Framework
 
