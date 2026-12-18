@@ -46,3 +46,15 @@ from .llm_integration import (
 __all__.extend([
     "AugmentedLLMEvaluator", "GraphPromptWorkflow", "PromptCapability", "PromptStage", "ProviderBudget", "TokenRates",
 ])
+
+from .inheritance import (
+    CognitiveInheritance, InheritancePolicy, InheritanceResult, PortableResearchCapability, Primitive,
+    Recipe, ResearchInheritanceRevision, ResearchTargetHost, SourceCorpus, SourceDiscovery, SourceReview,
+    TargetApproval, TaskPartition, discover_source, freeze_source, source_review_scope,
+)
+
+__all__.extend([
+    "CognitiveInheritance", "InheritancePolicy", "InheritanceResult", "PortableResearchCapability", "Primitive",
+    "Recipe", "ResearchInheritanceRevision", "ResearchTargetHost", "SourceCorpus", "SourceDiscovery", "SourceReview",
+    "TargetApproval", "TaskPartition", "discover_source", "freeze_source", "source_review_scope",
+])

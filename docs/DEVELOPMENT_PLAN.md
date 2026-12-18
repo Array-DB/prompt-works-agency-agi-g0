@@ -93,7 +93,9 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M4 update:** Development-only edge probes, bounded empirical graph preference changes, immutable evidence-linked candidate and research genome revisions, held-out comparisons and non-destructive rollback are implemented and locally tested. Synthetic route improvement over the static cube did not beat the conventional empirical-weight control; no promotion or model training. See [M4 report](M4_DEVELOPMENT_REPORT.md) and [Cognitive Plasticity](COGNITIVE_PLASTICITY.md).
 
-**M5 update:** Restricted opt-in text provider interface and OpenAI Responses API adapter, graph-bound three-stage prompt orchestration, frozen model-only analogue/conventional/TCNA comparisons and budget/evidence accounting implemented and locally tested. Offline reference provider matched accuracy at lower overhead; live model and real cost/latency validation remain outstanding. No rejected M4 proposal adopted. See [M5 report](M5_DEVELOPMENT_REPORT.md) and [Augmented LLM Integration](AUGMENTED_LLM_INTEGRATION.md). M6 is next.
+**M5 update:** Restricted opt-in text provider interface and OpenAI Responses API adapter, graph-bound three-stage prompt orchestration, frozen model-only analogue/conventional/TCNA comparisons and budget/evidence accounting implemented and locally tested. Offline reference provider matched accuracy at lower overhead; live model and real cost/latency validation remain outstanding. No rejected M4 proposal adopted. See [M5 report](M5_DEVELOPMENT_REPORT.md) and [Augmented LLM Integration](AUGMENTED_LLM_INTEGRATION.md).
+
+**M6 update:** Source-only recipe exploration and validation, exact review/replay, portable data-only artifact, target approval and compatibility, disjoint synthetic target partitions, actual before/after/direct primitive execution and research-only lineage are implemented and locally tested. Synthetic target composition acquired with direct-control parity, not algorithmic superiority or independently verified transfer. See [M6 report](M6_DEVELOPMENT_REPORT.md) and [Cognitive Inheritance](COGNITIVE_INHERITANCE.md). M7 is next.
 
 ## Finish-Blueprint
 

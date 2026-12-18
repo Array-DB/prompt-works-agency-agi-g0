@@ -39,6 +39,10 @@ M4 observes explicitly scoped edge transport on development groups, computes bou
 
 M5 joins a frozen M2 pattern route and actual spatial-hop destinations to explicit host-declared prompt capability bindings. A restricted text-only provider receives original inputs and bounded prior answers; direct, conventional, static and candidate workflows share declared limits and record resource traces and review-only comparisons. The concrete live adapter requires explicit opt-in, and development uses a deterministic non-LLM provider only. Rejected M4 weights are not adopted. No runtime permission, model training, or activation changes. See [integration specification](AUGMENTED_LLM_INTEGRATION.md) and [M5 report](M5_DEVELOPMENT_REPORT.md).
 
+## Cognitive Inheritance (M6 research module)
+
+M6 executes a bounded local source recipe search, validates and replays its source evidence, freezes an explicitly reviewed canonical portable artifact, verifies source/target partition separation and exact receiving-host approval, and compares actual target-before/after/direct recipe execution under unchanged primitive grants. A successful research observation can produce immutable next-version lineage, never a production registry write or activation. The synthetic direct control ties acquired performance. See [inheritance specification](COGNITIVE_INHERITANCE.md) and [M6 report](M6_DEVELOPMENT_REPORT.md).
+
 ## Effecto Motor
 
 The architecture keeps the four illustrative Rotor experimental phases and three complementary operations pairs:

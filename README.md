@@ -20,6 +20,10 @@
 
 **M5 Augmented LLM Integration:** Opt-in text-only provider interface, graph-bound prompt composition and a frozen comparison of direct, conventional, static TCNA and M2-recomposed TCNA workflows. The deterministic offline control found equal accuracy with higher prompt overhead; no real API call or LLM improvement has been measured. Live OpenAI Responses API adapter requires explicit host opt-in.
 
+**M6 Cognitive Inheritance:** A development-selected and separately reviewed data-only recipe is replayed, frozen, integrity checked, then evaluated on distinct synthetic target groups under explicitly unchanged primitive grants. The imported recipe supplied the incomplete target composition and matched direct conventional access at 100% accuracy; research-only lineage, not independent validation or activation.
+
+- [Cognitive Inheritance](docs/COGNITIVE_INHERITANCE.md)
+- [M6 development report](docs/M6_DEVELOPMENT_REPORT.md)
 - [Augmented LLM Integration](docs/AUGMENTED_LLM_INTEGRATION.md)
 - [M5 development report](docs/M5_DEVELOPMENT_REPORT.md)
 - [Cognitive Plasticity](docs/COGNITIVE_PLASTICITY.md)
