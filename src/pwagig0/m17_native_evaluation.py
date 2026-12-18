@@ -1,6 +1,7 @@
 """Native ARC development ablation; not independent evidence or runtime admission."""
 from dataclasses import dataclass, asdict
 import json
+from time import perf_counter_ns, process_time_ns
 from .cognition.cognitive_families import source_group
 from .cognition.cross_domain_discovery import TrainingView, ArcPair, GridMeter, GridBudgetExceeded, CandidateRejected, MAX_WORK
 from .cognition.skill_graphs import SkillGraph, SkillNode, synthesize, execute_graph, reuse_talent, graph_data, _verify
@@ -17,11 +18,12 @@ class NativeRow:
     evidence: tuple
     anchor: str
 
-def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations=()):
+def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations=(), telemetry=None):
     if type(view) is not TrainingView or type(budget) is not int or not 1<=budget<=MAX_WORK:
         raise ValueError("invalid native evaluation")
     rows=[]
     for arm in ARMS:
+        start,cpu=perf_counter_ns(),process_time_ns()
         records=[]
         Evidence.append(records,"start",{"arm":arm,"view":asdict(view),"budget":budget},True)
         graph=None
@@ -72,6 +74,8 @@ def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations
             Evidence.append(records,"failure",type(exc).__name__,False)
         Evidence.append(records,"predictions",{"predictions":predictions,"work":meter.work},bool(predictions))
         rows.append(NativeRow(arm,predictions,meter.work,tuple(records),records[-1].hash))
+        if telemetry is not None:
+            telemetry.append({"arm":arm,"elapsed_ns":perf_counter_ns()-start,"cpu_ns":process_time_ns()-cpu})
     return tuple(rows)
 
 def score_native(row, answers):
