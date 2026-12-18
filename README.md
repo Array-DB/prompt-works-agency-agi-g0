@@ -32,7 +32,11 @@
 
 **M11 Cross-Domain Discovery:** Bounded M9 source recipe discovery, replay-verified M10 skill snapshots, grid-axis compatibility proof and a pinned subset of 48 original ARC-AGI tasks. The source reversal lifted correctly onto local grid examples, but all five arms solved zero external tasks; the transfer proposal was rejected. No live LLM calls or scientific superiority claimed.
 
+**M12 Object-Centric Cognition:** Typed connected components, relations, object selection/operations and demonstration-ranked bounded program composition. On 24 fresh original ARC development tasks, M12 object arms solved 4 versus M11's 2; on 36 fresh locked tasks all arms abstained and both promotion gates rejected. Local extract-and-mirror composition verified, but no external generalization or cost advantage established.
+
 - [Skill-First Cognitive Architecture](docs/SKILL_FIRST_ARCHITECTURE.md)
+- [M12 development report](docs/M12_DEVELOPMENT_REPORT.md)
+- [Object-centric cognition specification](docs/OBJECT_COGNITION.md)
 - [M11 development report](docs/M11_DEVELOPMENT_REPORT.md)
 - [Cross-domain discovery specification](docs/CROSS_DOMAIN_DISCOVERY.md)
 - [M10 development report](docs/M10_DEVELOPMENT_REPORT.md)

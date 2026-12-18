@@ -173,6 +173,20 @@ candidate. No previous runtime contract or capability permission changes.
 See [M11 contract](CROSS_DOMAIN_DISCOVERY.md) and
 [M11 report](M11_DEVELOPMENT_REPORT.md).
 
+## Object-Centric Cognitive Representation (M12 research module)
+
+M12 lifts grid cells into bounded component objects, mask holes, bounding
+boxes and a relation graph under four explicit segmentation views. Typed
+object selectors and actions combine with an optional M11 post-operation;
+a deterministic diagonal catalogue and development-ranked distinct-behavior
+beam prioritize bounded hypotheses verified against original task examples.
+A fresh, disjoint pinned ARC subset compares object-only and compositional
+search against M11's wide control. M12 improves the development set only;
+all 36 locked tasks are unsolved in every arm, and both gates reject.
+Programs are task-local research artifacts, not autonomous tool authority.
+See [M12 specification](OBJECT_COGNITION.md) and
+[M12 report](M12_DEVELOPMENT_REPORT.md).
+
 ## Next milestones (not delivered in v0.1.0)
 
 1. Real PromptWorks Agency SDK/Ground Zerro protocol integration with authenticated host identities.

@@ -1,0 +1,167 @@
+{
+  "schema": "tcna-m12-object@1",
+  "code_ref": "m12-arc@1",
+  "environment": {
+    "python": "3.12.16",
+    "implementation": "CPython"
+  },
+  "arc_commit": "399030444e0ab0cc8b4e199870fb20b863846f34",
+  "manifest_digest": "23d843ef91bcf39eda2ed5684644c5e9642a0b19ad91088976576f8fd57e7c64",
+  "case_content_digest": "d76f0411f60b4e15ae948d307d15e43f3c1ed4650a7f1f2743aafda93897ad3a",
+  "development_tasks": 24,
+  "locked_tasks": 36,
+  "candidate_ceiling": 320,
+  "prefix": 160,
+  "beam": 6,
+  "work_ceiling_per_task": 2000000,
+  "work_kind": "modeled scene/perception/relation/render/grid visits; M11 and object primitive costs differ, not elapsed time",
+  "provider_calls": 0,
+  "execution_approved": false,
+  "independent_review_completed": false,
+  "superiority_established": false,
+  "gates": {
+    "object_representation": {
+      "verdict": "rejected",
+      "reason": "no-exact-gain-over-m11"
+    },
+    "composition": {
+      "verdict": "rejected",
+      "reason": "no-exact-gain-over-both-controls"
+    }
+  },
+  "paired_locked": {
+    "m11-wide": {
+      "compose_only": 0,
+      "baseline_only": 0,
+      "both": 0,
+      "neither": 36
+    },
+    "object-single": {
+      "compose_only": 0,
+      "baseline_only": 0,
+      "both": 0,
+      "neither": 36
+    }
+  },
+  "evidence_digest": "769cf7954e7df8f20db3b0f19a3ef9d7450581df9353d72a67abb21b1d54cd42",
+  "arms": {
+    "m11-wide": {
+      "candidate_ceiling": 91,
+      "metrics": {
+        "development": {
+          "tasks": 24,
+          "test_pairs": 24,
+          "solved": 2,
+          "task_accuracy": 0.08333333333333333,
+          "correct_test_pairs": 2,
+          "train_fit": 2,
+          "abstained": 22,
+          "execution_failures": 0,
+          "candidate_attempts": 2005,
+          "composition_attempts": 0,
+          "modeled_work": 1596570,
+          "composed_solves": 0,
+          "solved_ids": [
+            "0d3d703e",
+            "1cf80156"
+          ]
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 37,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 3276,
+          "composition_attempts": 0,
+          "modeled_work": 3085856,
+          "composed_solves": 0,
+          "solved_ids": []
+        }
+      }
+    },
+    "object-single": {
+      "candidate_ceiling": 320,
+      "metrics": {
+        "development": {
+          "tasks": 24,
+          "test_pairs": 24,
+          "solved": 4,
+          "task_accuracy": 0.16666666666666666,
+          "correct_test_pairs": 4,
+          "train_fit": 4,
+          "abstained": 20,
+          "execution_failures": 0,
+          "candidate_attempts": 6707,
+          "composition_attempts": 0,
+          "modeled_work": 2714530,
+          "composed_solves": 0,
+          "solved_ids": [
+            "0b148d64",
+            "0d3d703e",
+            "1cf80156",
+            "1e0a9b12"
+          ]
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 37,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 11520,
+          "composition_attempts": 0,
+          "modeled_work": 9826049,
+          "composed_solves": 0,
+          "solved_ids": []
+        }
+      }
+    },
+    "object-compose": {
+      "candidate_ceiling": 320,
+      "metrics": {
+        "development": {
+          "tasks": 24,
+          "test_pairs": 24,
+          "solved": 4,
+          "task_accuracy": 0.16666666666666666,
+          "correct_test_pairs": 4,
+          "train_fit": 4,
+          "abstained": 20,
+          "execution_failures": 0,
+          "candidate_attempts": 6761,
+          "composition_attempts": 1035,
+          "modeled_work": 3674510,
+          "composed_solves": 0,
+          "solved_ids": [
+            "0b148d64",
+            "0d3d703e",
+            "1cf80156",
+            "1e0a9b12"
+          ]
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 37,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 11520,
+          "composition_attempts": 1881,
+          "modeled_work": 12191847,
+          "composed_solves": 0,
+          "solved_ids": []
+        }
+      }
+    }
+  }
+}
