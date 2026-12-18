@@ -31,6 +31,14 @@ The M2 `CognitiveConfiguration` embeds an immutable M1 snapshot, declared capabi
 
 M3 evaluates reproducible M2 proposals offline with group-disjoint partitions, a finite validation-selected shortlist, held-out comparisons against fixed controls, explicit repeat seeds, accuracy/consistency/work-proxy metrics, paired group intervals, and a canonical review-only evidence report. The initial text fixture does not establish superiority over ordinary software. The existing Effecto Motor and runtime approval contracts remain unchanged. See [evaluation specification](EVIDENCE_EVALUATION.md) and [M3 report](M3_DEVELOPMENT_REPORT.md).
 
+## Evidence-Driven Cognitive Plasticity (M4 research module)
+
+M4 observes explicitly scoped edge transport on development groups, computes bounded fixed-point preference updates and freezes an immutable configuration for held-out comparison against the incumbent and a conventional empirical-weight control. A research Talent Genome companion links candidate lineage to experimental evidence; rollback restores original graph content in a new revision. Neither constitutes an activation grant or modifies trained LLM weights. See [plasticity specification](COGNITIVE_PLASTICITY.md) and [M4 report](M4_DEVELOPMENT_REPORT.md).
+
+## Augmented LLM Integration (M5 research module)
+
+M5 joins a frozen M2 pattern route and actual spatial-hop destinations to explicit host-declared prompt capability bindings. A restricted text-only provider receives original inputs and bounded prior answers; direct, conventional, static and candidate workflows share declared limits and record resource traces and review-only comparisons. The concrete live adapter requires explicit opt-in, and development uses a deterministic non-LLM provider only. Rejected M4 weights are not adopted. No runtime permission, model training, or activation changes. See [integration specification](AUGMENTED_LLM_INTEGRATION.md) and [M5 report](M5_DEVELOPMENT_REPORT.md).
+
 ## Effecto Motor
 
 The architecture keeps the four illustrative Rotor experimental phases and three complementary operations pairs:

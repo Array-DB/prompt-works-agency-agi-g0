@@ -28,3 +28,21 @@ __all__.extend([
     "AdapterResult", "EvaluationArm", "EvaluationDataset", "EvaluationPolicy", "EvaluationReport",
     "EvaluationTask", "EvidenceDrivenEvaluator", "Trial", "paired_group_interval", "summarize",
 ])
+
+from .plasticity import (
+    CognitivePlasticity, PlasticityPolicy, PlasticityProposal, PlasticityResult,
+    ResearchTalentRevision, RollbackRecord, WeightChange, rollback_candidate,
+)
+
+__all__.extend([
+    "CognitivePlasticity", "PlasticityPolicy", "PlasticityProposal", "PlasticityResult",
+    "ResearchTalentRevision", "RollbackRecord", "WeightChange", "rollback_candidate",
+])
+
+from .llm_integration import (
+    AugmentedLLMEvaluator, GraphPromptWorkflow, PromptCapability, PromptStage, ProviderBudget, TokenRates,
+)
+
+__all__.extend([
+    "AugmentedLLMEvaluator", "GraphPromptWorkflow", "PromptCapability", "PromptStage", "ProviderBudget", "TokenRates",
+])
