@@ -18,6 +18,10 @@
 
 **M4 Evidence-Driven Cognitive Plasticity:** Bounded graph preferences now derive from development-only edge probe outcomes, with immutable revision lineage, an empirical control, review-only evaluation and non-destructive rollback. In the synthetic transport fixture, the adapted graph matched the conventional empirical control at 100% accuracy and was not eligible for promotion. These are graph preferences, not learned LLM weights.
 
+**M5 Augmented LLM Integration:** Opt-in text-only provider interface, graph-bound prompt composition and a frozen comparison of direct, conventional, static TCNA and M2-recomposed TCNA workflows. The deterministic offline control found equal accuracy with higher prompt overhead; no real API call or LLM improvement has been measured. Live OpenAI Responses API adapter requires explicit host opt-in.
+
+- [Augmented LLM Integration](docs/AUGMENTED_LLM_INTEGRATION.md)
+- [M5 development report](docs/M5_DEVELOPMENT_REPORT.md)
 - [Cognitive Plasticity](docs/COGNITIVE_PLASTICITY.md)
 - [M4 development report](docs/M4_DEVELOPMENT_REPORT.md)
 - [Evidence-Driven Evaluation](docs/EVIDENCE_EVALUATION.md)

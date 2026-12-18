@@ -91,7 +91,9 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M3 update:** Offline grouped development/validation/test evaluation, bounded candidate selection, paired repeat measurements, strong conventional control and review-only evidence gates implemented and locally tested. First synthetic candidate rejected against the direct baseline; independent locked datasets, equal-budget search controls and real model measurements remain outstanding. See [M3 report](M3_DEVELOPMENT_REPORT.md) and [Testing-Framework](EVIDENCE_EVALUATION.md).
 
-**M4 update:** Development-only edge probes, bounded empirical graph preference changes, immutable evidence-linked candidate and research genome revisions, held-out comparisons and non-destructive rollback are implemented and locally tested. Synthetic route improvement over the static cube did not beat the conventional empirical-weight control; no promotion or model training. See [M4 report](M4_DEVELOPMENT_REPORT.md) and [Cognitive Plasticity](COGNITIVE_PLASTICITY.md). M5 is next.
+**M4 update:** Development-only edge probes, bounded empirical graph preference changes, immutable evidence-linked candidate and research genome revisions, held-out comparisons and non-destructive rollback are implemented and locally tested. Synthetic route improvement over the static cube did not beat the conventional empirical-weight control; no promotion or model training. See [M4 report](M4_DEVELOPMENT_REPORT.md) and [Cognitive Plasticity](COGNITIVE_PLASTICITY.md).
+
+**M5 update:** Restricted opt-in text provider interface and OpenAI Responses API adapter, graph-bound three-stage prompt orchestration, frozen model-only analogue/conventional/TCNA comparisons and budget/evidence accounting implemented and locally tested. Offline reference provider matched accuracy at lower overhead; live model and real cost/latency validation remain outstanding. No rejected M4 proposal adopted. See [M5 report](M5_DEVELOPMENT_REPORT.md) and [Augmented LLM Integration](AUGMENTED_LLM_INTEGRATION.md). M6 is next.
 
 ## Finish-Blueprint
 
