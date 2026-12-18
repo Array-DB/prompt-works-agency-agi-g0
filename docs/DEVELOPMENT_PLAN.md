@@ -115,6 +115,8 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M15 Phase II update:** Structural fingerprints, bounded parameter transfer with source/target replay, group-support confidence calibration, exact negative evidence and selective direct/composed arbitration. All M15 arms tied M13/M14 at 4/36 fresh locked tasks. Calibration rejected every adapted proposal; the ungated research reference also found no new transfer solves. All gates reject. Final raw-duplicate correction documented. Next: improve task representation and verified source coverage before scaling search. See [M15 architecture](ADAPTIVE_CAPABILITY_ELIGIBILITY.md) and [M15 report](M15_DEVELOPMENT_REPORT.md).
 
+**M16 Phase II update:** Typed multi-source replication and binary panel-mask family abstraction, source and target replay, distinct-group qualification and bounded family-first transfer. One panel family from fifteen development skills; no family qualified, all fourteen arms solved 0/36 independent public ARC evaluation tasks, and every promotion gate rejected. Separate controlled sequence-encoding transfer verifies three novel parameter cases without an accuracy gain over controls. Next: richer relational decomposition and domain-separated verification, not more agents or unconstrained compute. See [M16 architecture](VERIFIED_COGNITIVE_FAMILIES.md) and [M16 report](M16_DEVELOPMENT_REPORT.md).
+
 ## Finish-Blueprint
 
 | Milestone | Work and exit criterion |
@@ -135,6 +137,7 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 | M13 Relational induction | Typed parameterized rules, conditional logic, CEGIS vs full fitting, reusable verified fragments and fresh held-out evaluation |
 | M14 Compositional skill graphs | Typed DAGs, bounded cross-family and fork/join synthesis, source-verified talent reuse and fresh eight-arm evaluation |
 | M15 Adaptive eligibility and arbitration | Structural fingerprints, parameter-invariant transfer, held-out development calibration, exact negative evidence, selective search and fresh twelve-arm evaluation |
+| M16 Verified cognitive family discovery | Typed multi-source abstraction, invariant/parameter constraints, development-group qualification, representation bridge and fresh fourteen-arm evaluation |
 
 ### Testing-Framework
 

@@ -40,6 +40,10 @@
 
 **M15 Adaptive Capability Eligibility:** Demonstration-only fingerprints, semantic-invariant parameter adaptation, distinct-task confidence calibration, exact target negative evidence and calibrated direct/compose search arbitration. On 36 fresh locked original ARC tasks, every M15 arm tied the M13/M14 best of 4; zero adapted/reused solves (including 307 ungated reference adaptation proposals), all promotion gates rejected. Local parameter adaptation verified; no runtime admission or live LLM calls. The final pinned loader caught and corrected a training-file duplicate before any M15 locked solver execution.
 
+**M16 Verified Cognitive Family Discovery:** Multi-source typed anti-unification of replication and binary panel-mask skills, invariant and parameter constraints, source/target replay, distinct-group qualification and bounded family-first transfer. Fifteen verified skills yielded one binary-panel family; 0/12 independent development qualification successes. All fourteen arms solved 0/36 fresh locked original ARC tasks; no families promoted. A separate controlled matrix-to-sequence probe solved 4/4 with three novel family transfers and lower modeled task work than direct execution; no independent cross-domain or actual cost advantage established. No runtime admission or live LLM calls.
+
+- [M16 development report](docs/M16_DEVELOPMENT_REPORT.md)
+- [Verified cognitive family specification](docs/VERIFIED_COGNITIVE_FAMILIES.md)
 - [M15 development report](docs/M15_DEVELOPMENT_REPORT.md)
 - [Adaptive capability eligibility specification](docs/ADAPTIVE_CAPABILITY_ELIGIBILITY.md)
 - [M14 development report](docs/M14_DEVELOPMENT_REPORT.md)
