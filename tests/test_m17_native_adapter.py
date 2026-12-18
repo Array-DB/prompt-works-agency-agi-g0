@@ -8,7 +8,7 @@ from pwagig0.m17_native_evaluation import evaluate_native, score_native
 
 class NativeAdapterTests(unittest.TestCase):
     def test_adaptive_dispatch_and_metering(self):
-        source_grid=((1,2,3),(4,5,6))
+        source_grid=((1,2,1),(3,4,5))
         query=((8,7,6),(5,4,3))
         source_graph=SkillGraph((SkillNode((0,),GridPlan((GridOp.FLIP_X,),())),))
         target_graph=SkillGraph((SkillNode((0,),GridPlan((GridOp.FLIP_Y,),())),))
