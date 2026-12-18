@@ -19,11 +19,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Historical fixture integration only
+      - name: Historical fixture integration and fresh-process replay
         env:
           PYTHONPATH: src
         run: |
-          python - <<'PY'
+          cat > /tmp/m17_smoke.py <<'PY'
           from pathlib import Path
           import json
           from pwagig0.cognition.family_benchmark import load_subset
@@ -40,3 +40,7 @@ jobs:
           assert report["provider_calls"]==0
           print(json.dumps({"fixture_only":True,"arms":20,"digest":report["evidence_digest"]}))
           PY
+          PYTHONHASHSEED=0 python /tmp/m17_smoke.py > /tmp/m17-first.json
+          PYTHONHASHSEED=1 python /tmp/m17_smoke.py > /tmp/m17-second.json
+          cmp /tmp/m17-first.json /tmp/m17-second.json
+          cat /tmp/m17-first.json
