@@ -15,3 +15,13 @@ Reproduction from a local checkout (Python 3.11+):
     PYTHONPATH=src python -m unittest discover -s tests -p test_m17_decomposition.py -v
 
 Remaining: baseline execution and historical replay; typed relational decomposition discovery; abstraction and constraint propagation; recursive synthesis; counterexample-guided recomposition; selective qualified family inheritance; shared metering including acquisition and verification; six-arm and historical comparisons; independently authored held-out corpus with frozen manifests and solver; deterministic evidence replay. No evaluation or promotion claim is made. Do not merge into main.
+
+
+## Verified integration checkpoint — 2026-12-18
+
+Source checkpoint: 943848f086e87d3997e802ac7f5e8c4650dd2b55.
+Offline regression run 50353529741, job 155336746686: baseline 317 tests (403.530s), M17 45 tests (2.615s), full 362 tests (407.730s), all OK.
+Integration run 50353529892, job 155336746870: success, 20 arms, fixture-only evidence digest 9a37cde33a9b722180689052c9ee21fcf94b4be8f5da59fb46a2af537c11108b.
+Shared acquisition, qualification and conservative standalone modeled cost ledger exercised. Historical fixture is not independent held-out evidence.
+Outstanding: independently authored task acquisition, final solver freeze, native intermediate qualification and recursive transfer completeness, physical resource accounting, provenance entry positive-path validation and fresh-process reproducibility.
+No capability promotion. No merge or live provider calls. M17 remains experimental.
