@@ -25,3 +25,116 @@ Integration run 50353529892, job 155336746870: success, 20 arms, fixture-only ev
 Shared acquisition, qualification and conservative standalone modeled cost ledger exercised. Historical fixture is not independent held-out evidence.
 Outstanding: independently authored task acquisition, final solver freeze, native intermediate qualification and recursive transfer completeness, physical resource accounting, provenance entry positive-path validation and fresh-process reproducibility.
 No capability promotion. No merge or live provider calls. M17 remains experimental.
+
+## Consolidated engineering checkpoint — 2026-12-18
+
+This supersedes prior implementation-status descriptions, but preserves the
+historical record. M17 remains experimental, with admission rejected.
+
+### Implementation
+
+- Preserved M16 baseline `f16fb0e092362d74a2a7c7645f864954f4a51824`.
+  Repository comparison confirms the branch consists exclusively of added M17
+  files; no M0–M16 source, test, fixture, runtime contract or existing CI file
+  was altered.
+- Acceptance tests first: `1a75094229261b7cad1e4f4afdd3059fd17154b6`
+  (five reproduced freeze/provenance/scoring/statistics defects);
+  implementation `ce7d32494206f01b982ecf1583f0f129e7f113d1`.
+- Native residual repair acceptance `6106ee63c3b7aa70b8099b8c8e292dede266b31a`;
+  calibrated M15 adaptation acceptance `16c905f7b62f1a488d6f0d6f624cc3f6714d7181`
+  with fixture correction `faef07220c920bf2c3fcdb4b083c3a0c9ad73a0e` to
+  distinguish spatial adaptation from memorized palettes. Implementation
+  `7732e77138fdbdec7b712b52731c9b6117be9dc0`.
+- Label-free worker and scoring acceptance `d5c62b86789c9a343622491826d9219a0972c01c`;
+  implementation `0a03c049930a251fa81d0651e721dd08deb5602c`. Prediction
+  requests exclude locked labels; pinned entry writes an anchored prediction
+  artifact before external scoring. Historical adapters retain their exact
+  existing contracts; dummy score fields are stripped before real scoring.
+- Native source replay, concrete training counterexample, recursive ancestor
+  extraction, residual discovery and full target-demo verification are now
+  integrated. The adaptive control uses actual calibrated M15 selection;
+  qualification uses M16 observations. Native and historical report records
+  preserve all 20 controls. RSS high-water marks, wall and CPU time are
+  separately reported for acquisition, calibration and evaluation.
+
+### Observed regression results
+
+- CI on `a776304c479b190ba7c2053232b5eb2edf9e562e`: regression
+  [50391950499](https://github.com/Array-DB/prompt-works-agency-agi-g0/actions/runs/50391950499),
+  actual job log: 317 baseline tests (231.653s), 48 focused M17 (1.661s),
+  365 combined (224.985s), all OK. Contracts/transfer matrix
+  [50391950514](https://github.com/Array-DB/prompt-works-agency-agi-g0/actions/runs/50391950514)
+  passed Python 3.11/3.12/3.13, architecture doctor, Node and transfer smoke.
+  Historical benchmark [50391950558](https://github.com/Array-DB/prompt-works-agency-agi-g0/actions/runs/50391950558)
+  passed fresh-process replay.
+- Local source checkpoint before this turn: 365/365 in 172.983s.
+- Local native repair+adapter checkpoint: 373/373 in 179.640s.
+- Latest source checkpoint: focused 58/58 in 1.942s; full 375/375 in
+  181.207s (Python 3.12.16). Local architecture doctor, Node bridge and
+  illustrative transfer smoke also passed. No live provider calls.
+- Validated SHA-256 and canonical parser acceptance for all 348 historical
+  manifest task files; historical named tasks no longer fail provenance.
+
+### Measured 20-arm historical fixture replay (not independent evidence)
+
+Source: `0a03c049930a251fa81d0651e721dd08deb5602c`. 24 M16 development
+tasks, 36 locked M16 tasks, 20 arms, 720 locked arm-task outcomes.
+All 20 arms solved **0/36**. All 19 paired comparisons report zero exclusive
+wins, zero ties of solved tasks, 36 neither, exact two-sided p=1.0.
+No qualified families. No live provider calls. No net-benefit claim.
+
+| Native arm | Exact / 36 | Task work | Setup work | Net modeled work |
+|---|---:|---:|---:|---:|
+| direct | 0 | 1,779,167 | 0 | 1,779,167 |
+| flat | 0 | 23,600,829 | 0 | 23,600,829 |
+| adaptive | 0 | 24,839,967 | 66,251,566 | 91,091,533 |
+| family | 0 | 23,600,829 | 66,251,566 | 89,852,395 |
+| hierarchical | 0 | 26,322,227 | 0 | 26,322,227 |
+| hierarchical_reuse | 0 | 46,019,443 | 66,251,566 | 112,271,009 |
+
+
+Hierarchy with reuse consumed 4.27× the
+net modeled work of hierarchy without reuse, with no accuracy improvement.
+The conservative setup ledger charges full shared setup to each warm arm.
+This is not a physical-cost comparison.
+
+Two independent fresh processes with PYTHONHASHSEED=0 and 1 produced
+byte-identical 2,150,643-byte pre-score artifacts and identical deterministic
+summaries. The complete 20-arm measured summary is committed at
+`research/results/m17-historical-fixture-summary.json`.
+
+- Prediction chain anchor: `75cb9e19192ae60e476b18b47d11126858cb90ac559116a1d01db3b9055c7a98`
+- Scored evidence digest: `f9f0029192f3e9375f1907124ca6691105d5001d0846c9e8f8d5c43dc3c8435e`
+- Prediction file SHA-256: `867bb285100df947586b7e9ef015f125ea3d22ea9e9a5ba1f43f5ca159c2fee9`
+- Summary file SHA-256: `b3b59cf22a81d3d8a4f57338c00f983e8b80ffd719a46cb244b0936070e675a9`
+
+Reproduce using the historical fixture integration recipe in
+`.github/workflows/m17-benchmark-smoke.yml`. Physical measurements are
+excluded from equality checks.
+
+### Source CI status at documentation snapshot
+
+Latest source commit `0a03c049930a251fa81d0651e721dd08deb5602c` triggered
+[50394122222](https://github.com/Array-DB/prompt-works-agency-agi-g0/actions/runs/50394122222)
+(offline regression),
+[50394122422](https://github.com/Array-DB/prompt-works-agency-agi-g0/actions/runs/50394122422)
+(two-process fixture replay), and
+[50394122467](https://github.com/Array-DB/prompt-works-agency-agi-g0/actions/runs/50394122467)
+(contracts matrix). All were in progress at the documentation snapshot:
+local evidence is complete, but these remote results must not be inferred.
+
+The proposed solver content pin including the v2 protocol is
+`d280de0dfbd8182e3721179c92db270f09dcbf75670f8273fdd8307541949ea8`.
+This is a candidate freeze, not evidence that an external custodian or locked
+manifest has been supplied.
+
+### Remaining gates
+
+Independent author/custodian and fresh independently authored 24/36+ corpus
+are absent. No external generalization or resource advantage is demonstrated.
+Process separation is not filesystem isolation; intermediate outputs are not
+independent labels, transformed semantic duplicates need independent review,
+and RSS is a process-lifetime peak, not a per-arm isolated peak. Modeled grid
+work is not uniform physical compute; hashing/serialization/control overhead
+is not fully modeled. Stratum and multiple-comparison preregistration remain
+custodian requirements. Do not promote, merge or relax admission.

@@ -1,0 +1,413 @@
+{
+  "evidence_digest": "f9f0029192f3e9375f1907124ca6691105d5001d0846c9e8f8d5c43dc3c8435e",
+  "fixture": "pinned M16 ARC development/locked replay",
+  "fixture_only": true,
+  "gate": "rejected",
+  "hash_seeds": [
+    0,
+    1
+  ],
+  "independent_m17_evidence": false,
+  "paired_summary": {
+    "adaptive": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "direct": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "family": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "flat": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "hierarchical": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m11-wide": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m12-compose": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m12-single": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m13-cegis": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m13-full": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m14-compose": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m14-direct": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m14-reuse": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m15-adaptive": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m15-selective": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m15-static": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m15-ungated-reference": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m16-qualified-family": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    },
+    "m16-ungated-family": {
+      "baseline_only": 0,
+      "baseline_solved": 0,
+      "both": 0,
+      "candidate_only": 0,
+      "candidate_solved": 0,
+      "exact_two_sided_p": 1.0,
+      "neither": 36,
+      "net_solves": 0,
+      "tasks": 36
+    }
+  },
+  "prediction_anchor": "75cb9e19192ae60e476b18b47d11126858cb90ac559116a1d01db3b9055c7a98",
+  "prediction_file_sha256": "867bb285100df947586b7e9ef015f125ea3d22ea9e9a5ba1f43f5ca159c2fee9",
+  "prediction_files_byte_identical": true,
+  "provider_calls": 0,
+  "solve_counts": {
+    "adaptive": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "direct": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "family": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "flat": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "hierarchical": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "hierarchical_reuse": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m11-wide": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m12-compose": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m12-single": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m13-cegis": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m13-full": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m14-compose": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m14-direct": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m14-reuse": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m15-adaptive": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m15-selective": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m15-static": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m15-ungated-reference": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m16-qualified-family": {
+      "solved": 0,
+      "tasks": 36
+    },
+    "m16-ungated-family": {
+      "solved": 0,
+      "tasks": 36
+    }
+  },
+  "source_commit": "0a03c049930a251fa81d0651e721dd08deb5602c",
+  "standalone_costs": {
+    "adaptive": {
+      "net_work": 91091533,
+      "setup_work": 66251566,
+      "task_work": 24839967
+    },
+    "direct": {
+      "net_work": 1779167,
+      "setup_work": 0,
+      "task_work": 1779167
+    },
+    "family": {
+      "net_work": 89852395,
+      "setup_work": 66251566,
+      "task_work": 23600829
+    },
+    "flat": {
+      "net_work": 23600829,
+      "setup_work": 0,
+      "task_work": 23600829
+    },
+    "hierarchical": {
+      "net_work": 26322227,
+      "setup_work": 0,
+      "task_work": 26322227
+    },
+    "hierarchical_reuse": {
+      "net_work": 112271009,
+      "setup_work": 66251566,
+      "task_work": 46019443
+    },
+    "m11-wide": {
+      "net_work": 2454379,
+      "setup_work": 0,
+      "task_work": 2454379
+    },
+    "m12-compose": {
+      "net_work": 11855488,
+      "setup_work": 0,
+      "task_work": 11855488
+    },
+    "m12-single": {
+      "net_work": 9007620,
+      "setup_work": 0,
+      "task_work": 9007620
+    },
+    "m13-cegis": {
+      "net_work": 5759770,
+      "setup_work": 0,
+      "task_work": 5759770
+    },
+    "m13-full": {
+      "net_work": 5705824,
+      "setup_work": 0,
+      "task_work": 5705824
+    },
+    "m14-compose": {
+      "net_work": 26322227,
+      "setup_work": 0,
+      "task_work": 26322227
+    },
+    "m14-direct": {
+      "net_work": 23600829,
+      "setup_work": 0,
+      "task_work": 23600829
+    },
+    "m14-reuse": {
+      "net_work": 92800483,
+      "setup_work": 66251566,
+      "task_work": 26548917
+    },
+    "m15-adaptive": {
+      "net_work": 91091533,
+      "setup_work": 66251566,
+      "task_work": 24839967
+    },
+    "m15-selective": {
+      "net_work": 91091533,
+      "setup_work": 66251566,
+      "task_work": 24839967
+    },
+    "m15-static": {
+      "net_work": 91091533,
+      "setup_work": 66251566,
+      "task_work": 24839967
+    },
+    "m15-ungated-reference": {
+      "net_work": 94749968,
+      "setup_work": 66251566,
+      "task_work": 28498402
+    },
+    "m16-qualified-family": {
+      "net_work": 91091533,
+      "setup_work": 66251566,
+      "task_work": 24839967
+    },
+    "m16-ungated-family": {
+      "net_work": 91142015,
+      "setup_work": 66251566,
+      "task_work": 24890449
+    }
+  },
+  "summary_file_sha256": "b3b59cf22a81d3d8a4f57338c00f983e8b80ffd719a46cb244b0936070e675a9",
+  "summary_files_byte_identical": true
+}
