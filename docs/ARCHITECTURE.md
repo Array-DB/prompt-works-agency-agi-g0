@@ -220,3 +220,48 @@ solved where earlier controls abstained; the CEGIS-specific gate rejects
 the tie. The original runtime, provider, skill library and graph
 contracts remain unchanged. See [M13 specification](RELATIONAL_INDUCTION.md)
 and [M13 report](M13_DEVELOPMENT_REPORT.md).
+
+## Compositional Skill Graphs (M14 research module)
+
+M14 exposes a finite typed DAG over the unchanged M11 spatial,
+M12 object and M13 relational program languages. Binary joins enable
+fork/join graphs; bounded demonstration-ranked synthesis and mandatory
+replay arbitrate composite talent candidates. Content-addressed talent
+artifacts and M13 fragment adapters preserve explicit source evidence;
+new target demonstrations must separately verify any reuse. This
+research portfolio does not mutate or replace existing runtime/G0
+contracts. Controlled composite and reuse fixtures succeed, but all
+fresh held-out promotion gates reject a tie with M13. See
+[M14 specification](COMPOSITIONAL_SKILL_GRAPHS.md) and
+[M14 report](M14_DEVELOPMENT_REPORT.md).
+
+## Adaptive Capability Eligibility (M15 research module)
+
+M15 ranks existing verified graph talents by demonstration-only
+structural fingerprints, preserves semantic invariants during bounded
+final-node parameter adaptation, and replays both source and target
+evidence. Group-support calibration may abstain from adaptation;
+exact task-local negative evidence avoids repeated rejected hypotheses.
+A separately calibrated route policy chooses direct or composed
+discovery under the remaining common budget. The local parameter
+transfer mechanism is verified, but all fresh locked gates rejected
+a tie with M13/M14, including an offline ungated research reference.
+The research selector does not alter existing G0/runtime or live
+provider contracts. See [M15 specification](ADAPTIVE_CAPABILITY_ELIGIBILITY.md)
+and [M15 report](M15_DEVELOPMENT_REPORT.md).
+
+
+## Verified Cognitive Families (M16 research module)
+
+M16 anti-unifies verified members into typed replication and binary
+panel-mask skeletons with constrained parameter slots. Multiple distinct
+source groups must replay their normalized source demonstrations; family
+and target certificates preserve separate content-addressed lineage.
+Development-group qualification may reject otherwise valid structures.
+Family-first transfer uses a bounded portion of the common budget, retains
+exact negative evidence, and falls back to M15 with the residual budget.
+All fourteen arms solved zero independent public ARC evaluation tasks and
+all promotion gates rejected; a separate controlled matrix-to-sequence
+representation probe verifies the local mechanism only. Existing runtime
+and live-provider contracts remain unchanged. See [M16 specification](VERIFIED_COGNITIVE_FAMILIES.md)
+and [M16 report](M16_DEVELOPMENT_REPORT.md).
