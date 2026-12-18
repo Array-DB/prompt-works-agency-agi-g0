@@ -6,6 +6,7 @@ from .m17_arc_bridge import admission
 from .cognition.family_benchmark import (_calibration, ACQUISITION_TASKS, ARM_NAMES, _episode, candidate_order, _object_episode, _relational_episode, _graph_episode, _adaptive_episode, Mode, _family_episode, graph_data, _family_record)
 from .m17_decomposition import digest
 from .m17_accounting import account
+from .m17_telemetry import measure
 from .cognition.family_benchmark import acquire, family_calibration
 from .cognition.cognitive_families import FamilyObservation, source_group
 from .cognition.cross_domain_discovery import MAX_WORK
@@ -32,7 +33,8 @@ def compare(development, locked, *, root):
     acquired=acquire(development,root)
     acquisition_timing={"elapsed_ns":perf_counter_ns()-start,"cpu_ns":process_time_ns()-cpu}
     bank,families,acquisition,induction,status=acquired
-    old,details=_shared_historical(development,locked,acquired=acquired)
+    historical_timing=[]
+    old,details=_shared_historical(development,locked,acquired=acquired,telemetry=historical_timing)
     qualified,probes=details['qualified_families'],details['family_calibration']
     observations=tuple(FamilyObservation(p["family_digest"],source_group(next(t.view.demonstrations for t in development if t.view.task_id==p["task_id"])),p["success"]) for p in probes)
     rows={a:[] for a in ARMS}
@@ -55,30 +57,32 @@ def compare(development, locked, *, root):
     report["standalone_costs"]=account(details,work,warm)
     report["cost_policy"]="Full shared setup charged to each warm arm independently; modeled work only"
     report["evidence_digest"]=digest({k:v for k,v in report.items() if k not in ("elapsed_ns","cpu_ns")})
-    report["physical_telemetry"]={"acquisition":acquisition_timing,"native":telemetry}
+    report["physical_telemetry"]={"acquisition":acquisition_timing,"native":telemetry,"historical":historical_timing}
     return report
 
 
 # Historical arm dispatch preserved from pinned M16; only acquisition injection differs.
-def _shared_historical(development,locked,*,acquired):
+def _shared_historical(development,locked,*,acquired,telemetry=None):
+    if telemetry is None:
+        telemetry=[]
     bank,families,acquisition,induction_work,induction_status=acquired
-    cal,arb,m15probes,m15costs=_calibration(development,bank)
-    qualified,probes=family_calibration(development[ACQUISITION_TASKS:],families)
+    cal,arb,m15probes,m15costs=measure(telemetry,"m15-calibration",lambda:_calibration(development,bank))
+    qualified,probes=measure(telemetry,"m16-calibration",lambda:family_calibration(development[ACQUISITION_TASKS:],families))
     rows={name:[] for name in ARM_NAMES}
     for task in development+locked:
         group=source_group(task.view.demonstrations)
         eligible=tuple(t for t in bank if t.source_task_id!=task.view.task_id and source_group(t.source_demonstrations)!=group)
         candidates=tuple(f for f in families if task.view.task_id not in {t.source_task_id for t in f.sources} and group not in f.source_groups)
         qualified_here=tuple(f.evidence_digest for f in candidates if f.evidence_digest in qualified)
-        rows["m11-wide"].append(_episode(task,candidate_order("cold",task.view.task_id),91))
-        rows["m12-single"].append(_object_episode(task,False));rows["m12-compose"].append(_object_episode(task,True))
-        rows["m13-full"].append(_relational_episode(task,False));rows["m13-cegis"].append(_relational_episode(task,True))
-        rows["m14-direct"].append(_graph_episode(task,compose=False)[0]);rows["m14-compose"].append(_graph_episode(task,compose=True)[0])
-        rows["m14-reuse"].append(_graph_episode(task,compose=True,bank=eligible)[0])
+        rows["m11-wide"].append(measure(telemetry,"m11-wide",lambda:_episode(task,candidate_order("cold",task.view.task_id),91),task_id=task.view.task_id))
+        rows["m12-single"].append(measure(telemetry,"m12-single",lambda:_object_episode(task,False),task_id=task.view.task_id));rows["m12-compose"].append(measure(telemetry,"m12-compose",lambda:_object_episode(task,True),task_id=task.view.task_id))
+        rows["m13-full"].append(measure(telemetry,"m13-full",lambda:_relational_episode(task,False),task_id=task.view.task_id));rows["m13-cegis"].append(measure(telemetry,"m13-cegis",lambda:_relational_episode(task,True),task_id=task.view.task_id))
+        rows["m14-direct"].append(measure(telemetry,"m14-direct",lambda:_graph_episode(task,compose=False)[0],task_id=task.view.task_id));rows["m14-compose"].append(measure(telemetry,"m14-compose",lambda:_graph_episode(task,compose=True)[0],task_id=task.view.task_id))
+        rows["m14-reuse"].append(measure(telemetry,"m14-reuse",lambda:_graph_episode(task,compose=True,bank=eligible)[0],task_id=task.view.task_id))
         for name,mode in (("m15-static",Mode.STATIC),("m15-adaptive",Mode.ADAPTIVE),("m15-selective",Mode.SELECTIVE),("m15-ungated-reference",Mode.UNGATED_REFERENCE)):
-            rows[name].append(_adaptive_episode(task,eligible,mode,cal,arb))
-        rows["m16-qualified-family"].append(_family_episode(task,eligible,candidates,qualified_here,cal,arb))
-        rows["m16-ungated-family"].append(_family_episode(task,eligible,candidates,tuple(f.evidence_digest for f in candidates),cal,arb))
+            rows[name].append(measure(telemetry,name,lambda:_adaptive_episode(task,eligible,mode,cal,arb),task_id=task.view.task_id))
+        rows["m16-qualified-family"].append(measure(telemetry,"m16-qualified-family",lambda:_family_episode(task,eligible,candidates,qualified_here,cal,arb),task_id=task.view.task_id))
+        rows["m16-ungated-family"].append(measure(telemetry,"m16-ungated-family",lambda:_family_episode(task,eligible,candidates,tuple(f.evidence_digest for f in candidates),cal,arb),task_id=task.view.task_id))
     return rows,{"acquisition":acquisition,"acquisition_work":sum(r["work"] for r in acquisition),
                  "bank":[{"task_id":t.source_task_id,"evidence_digest":t.evidence_digest,"graph":graph_data(t.graph)} for t in bank],
                  "family_induction_work":induction_work,"family_induction_status":induction_status,
