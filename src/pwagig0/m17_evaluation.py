@@ -1,5 +1,9 @@
 """Development-only ablation. Work is modeled, not wall-clock equivalence."""
 from dataclasses import dataclass, asdict
+import json
+import subprocess
+import sys
+from .m17_isolation import Predictions, score_locked, subproblems
 from .m17_discovery import ATOMS, candidates, size
 from .m17_constraints import checked_predict
 from .m17_recomposition import search, qualify, repair
@@ -56,26 +60,36 @@ def evaluate(train, heldout, *, budget=20000, source=(), qualification=(), seed=
         else:
             from itertools import chain
             proposals=chain(prefix,*(candidates(d) for d in (1,2,3)))
-        result=search(train,budget=available-spent,proposals=proposals)
-        spent+=result.work
+        result=None
+        if arm=="hierarchical_reuse" and prefix:
+            attempt=repair(prefix[0],train,budget=available-spent)
+            spent+=attempt.work
+            for event in attempt.evidence:
+                Evidence.append(records,"repair",asdict(event),event.accepted)
+            if attempt.expression is not None:
+                result=attempt
+        if result is None:
+            result=search(train,budget=available-spent,proposals=proposals)
+            spent+=result.work
+        # Repair work was already charged above.
         for event in result.evidence:
             Evidence.append(records,"search",asdict(event),event.accepted)
         expr=result.expression
         solved=expr is not None
         if expr is not None:
-            for x,y in heldout:
-                cost=2*size(expr)+1
-                if spent+cost>budget:
-                    solved=False
-                    break
-                spent+=cost
-                try:
-                    actual=checked_predict(expr,x)
-                except ValueError:
-                    actual=None
-                accepted=actual==y
-                solved=solved and accepted
-                Evidence.append(records,"locked-score",{"x":x,"expected":y,"actual":actual},accepted)
+            Evidence.append(records,"extracted",subproblems(expr),True)
+            request=json.dumps({"expression":expr,"inputs":tuple(x for x,y in heldout),"budget":budget-spent})
+            proc=subprocess.run([sys.executable,"-m","pwagig0.m17_pipeline"],input=request,text=True,capture_output=True,timeout=10,check=True)
+            response=json.loads(proc.stdout)
+            solved=False
+            if response is not None:
+                prediction=Predictions(tuple(tuple(p) for p in response["pairs"]),response["work"],response["anchor"])
+                if not 0<=prediction.work<=budget-spent:
+                    raise ValueError("worker budget violation")
+                spent+=prediction.work
+                Evidence.append(records,"prediction-anchor",asdict(prediction),True)
+                solved=score_locked(prediction,heldout)
+                Evidence.append(records,"locked-score",{"expected":heldout,"actual":prediction.pairs},solved)
         Evidence.append(records,"end",{"work":spent,"solved":solved,"expression":expr},solved)
         rows.append(Row(arm,expr,spent,solved,tuple(records),records[-1].hash))
     return tuple(rows)
