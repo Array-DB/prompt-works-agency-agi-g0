@@ -1,0 +1,480 @@
+{
+  "schema": "tcna-m10-semantic-benchmark@1",
+  "code_ref": "m10-fixture@1",
+  "dataset_digest": "08d8d5f92955150ffb2390a1d071169e416d52b2f9d39801ee77f397e8f53601",
+  "dataset_provenance": "Local hand-specified fixture; labels and expected outputs authored separately from the executable recipe/verifier; not independently reviewed or externally sourced.",
+  "environment": {
+    "python": "3.12.16",
+    "implementation": "CPython"
+  },
+  "calibration_cases": 24,
+  "locked_cases": 35,
+  "calibration": {
+    "lexical": {
+      "threshold": 101,
+      "accepted": 0,
+      "errors": 0,
+      "tasks": 24,
+      "trials": [
+        [
+          20,
+          18,
+          11
+        ],
+        [
+          40,
+          13,
+          6
+        ],
+        [
+          60,
+          7,
+          1
+        ],
+        [
+          85,
+          6,
+          1
+        ],
+        [
+          100,
+          6,
+          1
+        ],
+        [
+          101,
+          0,
+          0
+        ]
+      ],
+      "evidence_digest": "bfda21b542310f943f303a23180d9e3a4529f56cfa482f5fbc7946cf9c557bef"
+    },
+    "semantic": {
+      "threshold": 85,
+      "accepted": 14,
+      "errors": 0,
+      "tasks": 24,
+      "trials": [
+        [
+          20,
+          16,
+          2
+        ],
+        [
+          40,
+          16,
+          2
+        ],
+        [
+          60,
+          16,
+          2
+        ],
+        [
+          85,
+          14,
+          0
+        ],
+        [
+          100,
+          10,
+          0
+        ],
+        [
+          101,
+          0,
+          0
+        ]
+      ],
+      "evidence_digest": "f3e09e722337b9cc3b36c4ff1efc942c103aea4f072cff180c9c7b051c61cf7f"
+    },
+    "nearest_example_leave_group_out": {
+      "threshold": 101,
+      "accepted": 0,
+      "errors": 0,
+      "tasks": 24,
+      "trials": [
+        [
+          20,
+          14,
+          14
+        ],
+        [
+          40,
+          6,
+          6
+        ],
+        [
+          60,
+          1,
+          1
+        ],
+        [
+          85,
+          1,
+          1
+        ],
+        [
+          100,
+          0,
+          0
+        ],
+        [
+          101,
+          0,
+          0
+        ]
+      ],
+      "evidence_digest": "24bead6c888985726f5d96fb81a764c34c830bc18f69bdae1810fa28bf52edfc"
+    }
+  },
+  "case_content_digest": "d86f8eb6a8e52a588569501787e5f00cdc1a1fe9be0b33e453c3bb521b479081",
+  "snapshot_digest": "842efc676109197b066ad91784ef14b9cd858d661a97309d6f966b3b4798e155",
+  "library_digest": "013f48765e55f3823ec9d153d1b128afe95f769e639267f5f12b48f3a2d38945",
+  "library_frozen": true,
+  "library_size": 4,
+  "execution_approved": false,
+  "independent_review_completed": false,
+  "superiority_established": false,
+  "provider_calls": 0,
+  "provider_spec": null,
+  "provider_usage_kind": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "provider_elapsed_ms": null,
+  "confirmed_call_ceiling": 0,
+  "request_byte_ceiling": 4096,
+  "output_token_ceiling_per_call": 64,
+  "work_kind": "M9 modeled execution/routing only; excludes matching, snapshot replay and provider computation",
+  "evidence_digest": "fb5346be3115eb689b739f029e484156c6fc0439f0ae0d3256b44dde3ceedfd2",
+  "arms": {
+    "lexical-forced": {
+      "tasks": 35,
+      "supported": 21,
+      "unsupported": 14,
+      "confusion": {
+        "normalize": {
+          "unique-sort": 2,
+          "normalize": 1
+        },
+        "unique-sort": {
+          "unique-sort": 3
+        },
+        "canonical": {
+          "unique-sort": 1,
+          "canonical-reverse": 1,
+          "normalize": 1
+        },
+        "reverse": {
+          "unique-sort": 3
+        },
+        "canonical-reverse": {
+          "canonical-reverse": 1,
+          "unique-sort": 1,
+          "reverse": 1
+        },
+        "normalize-reverse": {
+          "unique-sort": 3
+        },
+        "sort-reverse": {
+          "unique-sort": 1,
+          "canonical-reverse": 2
+        },
+        "abstain": {
+          "unique-sort": 5,
+          "reverse": 2,
+          "normalize": 3,
+          "sort-reverse": 2,
+          "canonical-reverse": 1,
+          "normalize-reverse": 1
+        }
+      },
+      "accepted": 35,
+      "correct_accepts": 5,
+      "wrong_accepts": 30,
+      "coverage": 1.0,
+      "selective_precision": 0.14285714285714285,
+      "precision_wilson_95_descriptive": [
+        0.062602,
+        0.293756
+      ],
+      "correct_decisions": 5,
+      "decision_accuracy": 0.14285714285714285,
+      "false_accept_unsupported": 14,
+      "unsupported_false_accept_rate": 1.0,
+      "verified_executions": 5,
+      "supported_execution_rate": 0.23809523809523808,
+      "execution_mismatches": 0,
+      "failures": 0,
+      "modeled_local_work": 524,
+      "routes": {
+        "A-direct-skill": 27,
+        "B-compose": 8
+      }
+    },
+    "lexical-calibrated": {
+      "tasks": 35,
+      "supported": 21,
+      "unsupported": 14,
+      "confusion": {
+        "normalize": {
+          "abstain": 3
+        },
+        "unique-sort": {
+          "abstain": 3
+        },
+        "canonical": {
+          "abstain": 3
+        },
+        "reverse": {
+          "abstain": 3
+        },
+        "canonical-reverse": {
+          "abstain": 3
+        },
+        "normalize-reverse": {
+          "abstain": 3
+        },
+        "sort-reverse": {
+          "abstain": 3
+        },
+        "abstain": {
+          "abstain": 14
+        }
+      },
+      "accepted": 0,
+      "correct_accepts": 0,
+      "wrong_accepts": 0,
+      "coverage": 0.0,
+      "selective_precision": null,
+      "precision_wilson_95_descriptive": null,
+      "correct_decisions": 14,
+      "decision_accuracy": 0.4,
+      "false_accept_unsupported": 0,
+      "unsupported_false_accept_rate": 0.0,
+      "verified_executions": 0,
+      "supported_execution_rate": 0.0,
+      "execution_mismatches": 0,
+      "failures": 0,
+      "modeled_local_work": 0,
+      "routes": {}
+    },
+    "example-calibrated": {
+      "tasks": 35,
+      "supported": 21,
+      "unsupported": 14,
+      "confusion": {
+        "normalize": {
+          "abstain": 3
+        },
+        "unique-sort": {
+          "abstain": 3
+        },
+        "canonical": {
+          "abstain": 3
+        },
+        "reverse": {
+          "abstain": 3
+        },
+        "canonical-reverse": {
+          "abstain": 3
+        },
+        "normalize-reverse": {
+          "abstain": 3
+        },
+        "sort-reverse": {
+          "abstain": 3
+        },
+        "abstain": {
+          "abstain": 14
+        }
+      },
+      "accepted": 0,
+      "correct_accepts": 0,
+      "wrong_accepts": 0,
+      "coverage": 0.0,
+      "selective_precision": null,
+      "precision_wilson_95_descriptive": null,
+      "correct_decisions": 14,
+      "decision_accuracy": 0.4,
+      "false_accept_unsupported": 0,
+      "unsupported_false_accept_rate": 0.0,
+      "verified_executions": 0,
+      "supported_execution_rate": 0.0,
+      "execution_mismatches": 0,
+      "failures": 0,
+      "modeled_local_work": 0,
+      "routes": {}
+    },
+    "semantic-uncalibrated": {
+      "tasks": 35,
+      "supported": 21,
+      "unsupported": 14,
+      "confusion": {
+        "normalize": {
+          "normalize": 2,
+          "abstain": 1
+        },
+        "unique-sort": {
+          "abstain": 1,
+          "unique-sort": 2
+        },
+        "canonical": {
+          "canonical": 3
+        },
+        "reverse": {
+          "reverse": 2,
+          "abstain": 1
+        },
+        "canonical-reverse": {
+          "canonical-reverse": 2,
+          "abstain": 1
+        },
+        "normalize-reverse": {
+          "normalize-reverse": 2,
+          "abstain": 1
+        },
+        "sort-reverse": {
+          "sort-reverse": 3
+        },
+        "abstain": {
+          "normalize": 2,
+          "abstain": 12
+        }
+      },
+      "accepted": 18,
+      "correct_accepts": 16,
+      "wrong_accepts": 2,
+      "coverage": 0.5142857142857142,
+      "selective_precision": 0.8888888888888888,
+      "precision_wilson_95_descriptive": [
+        0.672002,
+        0.96898
+      ],
+      "correct_decisions": 28,
+      "decision_accuracy": 0.8,
+      "false_accept_unsupported": 2,
+      "unsupported_false_accept_rate": 0.14285714285714285,
+      "verified_executions": 16,
+      "supported_execution_rate": 0.7619047619047619,
+      "execution_mismatches": 0,
+      "failures": 0,
+      "modeled_local_work": 352,
+      "routes": {
+        "A-direct-skill": 11,
+        "B-compose": 7
+      }
+    },
+    "semantic-calibrated": {
+      "tasks": 35,
+      "supported": 21,
+      "unsupported": 14,
+      "confusion": {
+        "normalize": {
+          "normalize": 2,
+          "abstain": 1
+        },
+        "unique-sort": {
+          "abstain": 1,
+          "unique-sort": 2
+        },
+        "canonical": {
+          "canonical": 3
+        },
+        "reverse": {
+          "reverse": 2,
+          "abstain": 1
+        },
+        "canonical-reverse": {
+          "canonical-reverse": 2,
+          "abstain": 1
+        },
+        "normalize-reverse": {
+          "normalize-reverse": 2,
+          "abstain": 1
+        },
+        "sort-reverse": {
+          "sort-reverse": 3
+        },
+        "abstain": {
+          "abstain": 14
+        }
+      },
+      "accepted": 16,
+      "correct_accepts": 16,
+      "wrong_accepts": 0,
+      "coverage": 0.45714285714285713,
+      "selective_precision": 1.0,
+      "precision_wilson_95_descriptive": [
+        0.806392,
+        1
+      ],
+      "correct_decisions": 30,
+      "decision_accuracy": 0.8571428571428571,
+      "false_accept_unsupported": 0,
+      "unsupported_false_accept_rate": 0.0,
+      "verified_executions": 16,
+      "supported_execution_rate": 0.7619047619047619,
+      "execution_mismatches": 0,
+      "failures": 0,
+      "modeled_local_work": 330,
+      "routes": {
+        "A-direct-skill": 9,
+        "B-compose": 7
+      }
+    },
+    "typed-goal-control": {
+      "tasks": 35,
+      "supported": 21,
+      "unsupported": 14,
+      "confusion": {
+        "normalize": {
+          "normalize": 3
+        },
+        "unique-sort": {
+          "unique-sort": 3
+        },
+        "canonical": {
+          "canonical": 3
+        },
+        "reverse": {
+          "reverse": 3
+        },
+        "canonical-reverse": {
+          "canonical-reverse": 3
+        },
+        "normalize-reverse": {
+          "normalize-reverse": 3
+        },
+        "sort-reverse": {
+          "sort-reverse": 3
+        },
+        "abstain": {
+          "abstain": 14
+        }
+      },
+      "accepted": 21,
+      "correct_accepts": 21,
+      "wrong_accepts": 0,
+      "coverage": 0.6,
+      "selective_precision": 1.0,
+      "precision_wilson_95_descriptive": [
+        0.845361,
+        1
+      ],
+      "correct_decisions": 35,
+      "decision_accuracy": 1.0,
+      "false_accept_unsupported": 0,
+      "unsupported_false_accept_rate": 0.0,
+      "verified_executions": 21,
+      "supported_execution_rate": 1.0,
+      "execution_mismatches": 0,
+      "failures": 0,
+      "modeled_local_work": 427,
+      "routes": {
+        "A-direct-skill": 12,
+        "B-compose": 9
+      }
+    }
+  }
+}

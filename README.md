@@ -28,7 +28,11 @@
 
 **M9 Skill-First Tri-Path Capability Selector:** Isolated research-only G0 direct/compose/discover routing, versioned audited recipe library, governed verifier DSL and six-arm episodic comparison. All six offline arms solved 100/100 synthetic tasks; VSCI used 3 simulated provider calls vs 8 conventional acquisition and 100 direct-provider calls, with higher charged local work than the conventional router. No live LLM performance or general superiority claimed.
 
+**M10 Semantic Capability Selection:** Closed-world natural-language intent proposals, calibration-only abstention, immutable replay-checked skill snapshots, and a pinned hand-labeled semantic benchmark. On 35 locked local tasks, the calibrated grammar correctly accepted 16 supported requests, abstained on all 14 unsupported requests, and missed five supported requests. No live LLM calls or independent third-party validation.
+
 - [Skill-First Cognitive Architecture](docs/SKILL_FIRST_ARCHITECTURE.md)
+- [M10 development report](docs/M10_DEVELOPMENT_REPORT.md)
+- [Semantic capability selection](docs/SEMANTIC_CAPABILITIES.md)
 - [M9 development report](docs/M9_DEVELOPMENT_REPORT.md)
 - [Research Validation and Reproducibility](docs/RESEARCH_VALIDATION.md)
 - [M8 development report](docs/M8_DEVELOPMENT_REPORT.md)

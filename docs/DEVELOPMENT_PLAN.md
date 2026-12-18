@@ -103,6 +103,8 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M9 Phase II update:** G0 typed skill-first tri-path selection, audited data-only VSCI, governed verifier DSL synthesis, versioned prefix lineage and six-arm 100-episode offline benchmark are implemented. Direct reference and conventional acquisition controls are retained. The candidate uses fewer simulated provider calls but more local work than conventional acquisition; actual LLM superiority, semantic matching and independent external task evaluation remain unestablished. See [M9 architecture](SKILL_FIRST_ARCHITECTURE.md) and [M9 report](M9_DEVELOPMENT_REPORT.md).
 
+**M10 Phase II update:** Closed-domain semantic recognition, calibration-only confidence thresholding, immutable persistent M9 library snapshots and six-arm local evaluation implemented. Separately specified labels, external suite pinning and opt-in live classifier are supported; no independently reviewed dataset, real provider measurements or production authorization. The calibrated grammar correctly accepted 16/21 supported locked requests and rejected all 14 unsupported ones; five supported requests were missed. See [M10 architecture](SEMANTIC_CAPABILITIES.md) and [M10 report](M10_DEVELOPMENT_REPORT.md).
+
 ## Finish-Blueprint
 
 | Milestone | Work and exit criterion |
@@ -117,6 +119,7 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 | M7 Recursive multimodal assemblies | Bounded synchronization and selective subcube expansion; measure coordination overhead |
 | M8 Independent research validation | Reproducible experiments, limitations, failures and review |
 | M9 Phase II: skill-first episodic benchmark | Bounded audited reuse, equal-ceiling ablation, explicit live opt-in |
+| M10 Semantic selection and persistent skill library | Calibrated abstention, independent-label schema, immutable skill replay, controlled optional provider arm |
 
 ### Testing-Framework
 

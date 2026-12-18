@@ -147,6 +147,19 @@ No M0–M8 runtime contract or production registry is changed.
 See [skill-first specification](SKILL_FIRST_ARCHITECTURE.md) and
 [M9 report](M9_DEVELOPMENT_REPORT.md).
 
+## Semantic Capability Selection (M10 research module)
+
+M10 adds a closed-domain intent proposal and calibrated abstention before
+M9 typed G0 routing. The proposed goal never confers execution authority.
+Ordinal grammar scores are selected on calibration only; frozen skill
+snapshots are canonical, SHA-256 pinned and re-admitted via M9 audit replay.
+Separately specified output labels and unsupported requests test correctness,
+coverage and selective precision against lexical and typed-goal controls.
+An optional explicitly consented M5 provider classifier receives only
+the query and public contracts. No live provider runs by default and no
+previous runtime is changed. See [M10 architecture](SEMANTIC_CAPABILITIES.md)
+and [M10 report](M10_DEVELOPMENT_REPORT.md).
+
 ## Next milestones (not delivered in v0.1.0)
 
 1. Real PromptWorks Agency SDK/Ground Zerro protocol integration with authenticated host identities.
