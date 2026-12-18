@@ -1,0 +1,255 @@
+{
+  "schema": "tcna-m13-relational@1",
+  "code_ref": "m13-relational@1",
+  "environment": {
+    "python": "3.12.16",
+    "implementation": "CPython"
+  },
+  "arc_commit": "399030444e0ab0cc8b4e199870fb20b863846f34",
+  "manifest_digest": "a678cfa2a538b68b5db05ef9db1531623452ccdaa6c1ccd7799796766ab520d7",
+  "case_content_digest": "4cc56e82672120da02a45952398c56490f64ae67bc0ebc380c605ae8f35aa0b8",
+  "development_tasks": 24,
+  "locked_tasks": 36,
+  "candidate_ceiling": 320,
+  "catalogue_ceiling": 2048,
+  "work_ceiling_per_task": 2000000,
+  "solver_sha256": "666b84b65a1130cbf75b92a7919ba7ad81a3628b9be312f10d540b9f62313c76",
+  "work_kind": "modeled primitive visits; different grammars/cost counters, not elapsed time or provider cost",
+  "provider_calls": 0,
+  "execution_approved": false,
+  "independent_review_completed": false,
+  "superiority_established": false,
+  "paired_locked": {
+    "m11-wide": {
+      "cegis_only": 2,
+      "baseline_only": 0,
+      "both": 0,
+      "neither": 34
+    },
+    "m12-single": {
+      "cegis_only": 2,
+      "baseline_only": 0,
+      "both": 0,
+      "neither": 34
+    },
+    "m12-compose": {
+      "cegis_only": 2,
+      "baseline_only": 0,
+      "both": 0,
+      "neither": 34
+    },
+    "relational-full": {
+      "cegis_only": 0,
+      "baseline_only": 0,
+      "both": 2,
+      "neither": 34
+    }
+  },
+  "gates": {
+    "relational": {
+      "verdict": "review-only",
+      "reason": "more-exact-solves-than-prior-arms"
+    },
+    "cegis": {
+      "verdict": "rejected",
+      "reason": "no-exact-gain-over-full-fit"
+    }
+  },
+  "evidence_digest": "c5a3232e89bde9b3823ce5b2ddfb88b4dc037dd70c2a8831576574408e9fc149",
+  "arms": {
+    "m11-wide": {
+      "candidate_ceiling": 91,
+      "metrics": {
+        "development": {
+          "tasks": 24,
+          "test_pairs": 28,
+          "solved": 1,
+          "task_accuracy": 0.041666666666666664,
+          "correct_test_pairs": 1,
+          "train_fit": 1,
+          "abstained": 23,
+          "execution_failures": 0,
+          "candidate_attempts": 2108,
+          "counterexamples": 0,
+          "verified_fragments": 0,
+          "modeled_work": 1265410,
+          "solved_ids": [
+            "28bf18c6"
+          ]
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 38,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 3276,
+          "counterexamples": 0,
+          "verified_fragments": 0,
+          "modeled_work": 2994974,
+          "solved_ids": []
+        }
+      }
+    },
+    "m12-single": {
+      "candidate_ceiling": 320,
+      "metrics": {
+        "development": {
+          "tasks": 24,
+          "test_pairs": 28,
+          "solved": 2,
+          "task_accuracy": 0.08333333333333333,
+          "correct_test_pairs": 2,
+          "train_fit": 3,
+          "abstained": 21,
+          "execution_failures": 1,
+          "candidate_attempts": 6820,
+          "counterexamples": 0,
+          "verified_fragments": 0,
+          "modeled_work": 2969569,
+          "solved_ids": [
+            "22168020",
+            "23b5c85d"
+          ]
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 38,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 11520,
+          "counterexamples": 0,
+          "verified_fragments": 0,
+          "modeled_work": 9624302,
+          "solved_ids": []
+        }
+      }
+    },
+    "m12-compose": {
+      "candidate_ceiling": 320,
+      "metrics": {
+        "development": {
+          "tasks": 24,
+          "test_pairs": 28,
+          "solved": 3,
+          "task_accuracy": 0.125,
+          "correct_test_pairs": 3,
+          "train_fit": 4,
+          "abstained": 20,
+          "execution_failures": 1,
+          "candidate_attempts": 6665,
+          "counterexamples": 0,
+          "verified_fragments": 0,
+          "modeled_work": 3720325,
+          "solved_ids": [
+            "22168020",
+            "23b5c85d",
+            "28bf18c6"
+          ]
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 38,
+          "solved": 0,
+          "task_accuracy": 0.0,
+          "correct_test_pairs": 0,
+          "train_fit": 0,
+          "abstained": 36,
+          "execution_failures": 0,
+          "candidate_attempts": 11520,
+          "counterexamples": 0,
+          "verified_fragments": 0,
+          "modeled_work": 11952335,
+          "solved_ids": []
+        }
+      }
+    },
+    "relational-full": {
+      "candidate_ceiling": 320,
+      "metrics": {
+        "development": {
+          "tasks": 24,
+          "test_pairs": 28,
+          "solved": 1,
+          "task_accuracy": 0.041666666666666664,
+          "correct_test_pairs": 2,
+          "train_fit": 2,
+          "abstained": 22,
+          "execution_failures": 1,
+          "candidate_attempts": 4487,
+          "counterexamples": 0,
+          "verified_fragments": 2,
+          "modeled_work": 2816919,
+          "solved_ids": [
+            "25ff71a9"
+          ]
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 38,
+          "solved": 2,
+          "task_accuracy": 0.05555555555555555,
+          "correct_test_pairs": 3,
+          "train_fit": 2,
+          "abstained": 34,
+          "execution_failures": 0,
+          "candidate_attempts": 6616,
+          "counterexamples": 0,
+          "verified_fragments": 2,
+          "modeled_work": 6450981,
+          "solved_ids": [
+            "31d5ba1a",
+            "34b99a2b"
+          ]
+        }
+      }
+    },
+    "relational-cegis": {
+      "candidate_ceiling": 320,
+      "metrics": {
+        "development": {
+          "tasks": 24,
+          "test_pairs": 28,
+          "solved": 1,
+          "task_accuracy": 0.041666666666666664,
+          "correct_test_pairs": 2,
+          "train_fit": 2,
+          "abstained": 22,
+          "execution_failures": 1,
+          "candidate_attempts": 4487,
+          "counterexamples": 39,
+          "verified_fragments": 2,
+          "modeled_work": 2823568,
+          "solved_ids": [
+            "25ff71a9"
+          ]
+        },
+        "locked": {
+          "tasks": 36,
+          "test_pairs": 38,
+          "solved": 2,
+          "task_accuracy": 0.05555555555555555,
+          "correct_test_pairs": 3,
+          "train_fit": 2,
+          "abstained": 34,
+          "execution_failures": 0,
+          "candidate_attempts": 6616,
+          "counterexamples": 49,
+          "verified_fragments": 2,
+          "modeled_work": 6461779,
+          "solved_ids": [
+            "31d5ba1a",
+            "34b99a2b"
+          ]
+        }
+      }
+    }
+  }
+}
