@@ -36,6 +36,10 @@
 
 **M13 Relational Rule Induction:** Bounded parameterized programs, conditional branch palettes, relational geometry, counterexample-guided fitting and replay-verified reusable fragments. On 36 fresh original ARC evaluation tasks, M13 full and CEGIS each solved 2 versus zero for all M11/M12 controls; both solves were panel XOR rules. Relational gate review-only, CEGIS gain rejected. No broad transfer, live LLM calls or production approval.
 
+**M14 Compositional Skill Graphs:** Typed bounded DAGs over M11–M13 programs, demonstration-ranked cross-family and fork/join composition, persistent replay-verified talents and development-only reuse bank. M14 direct/compose/reuse each solved 3/24 development and 2/36 fresh locked tasks; the held-out solves tied M13, with no composed or reused exact gain. All research promotion gates rejected. Local composition and compatible reuse verified; no runtime admission or live LLM calls.
+
+- [M14 development report](docs/M14_DEVELOPMENT_REPORT.md)
+- [Compositional skill graphs specification](docs/COMPOSITIONAL_SKILL_GRAPHS.md)
 - [M13 development report](docs/M13_DEVELOPMENT_REPORT.md)
 - [Relational induction specification](docs/RELATIONAL_INDUCTION.md)
 - [Skill-First Cognitive Architecture](docs/SKILL_FIRST_ARCHITECTURE.md)

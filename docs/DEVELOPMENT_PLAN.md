@@ -111,6 +111,8 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M13 Phase II update:** Relational rule induction, dimension/offset parameters, conditional predicates, active-constraint counterexample loop and replay-verified data-only fragments. On fresh ARC evaluation, M13 full and CEGIS solved 2/36 vs zero for M11/M12; both used panel XOR. CEGIS offered no extra exact solves and higher modeled work. Review-only relational proposal; no admission. Next: governed skill-first portfolio and cross-family composition with fresh evaluation. See [M13 architecture](RELATIONAL_INDUCTION.md) and [M13 report](M13_DEVELOPMENT_REPORT.md).
 
+**M14 Phase II update:** Typed bounded skill graphs compose M11–M13 templates via linear and fork/join operators; data-only replay-verified talents can be restored and separately re-verified on new task demonstrations. M14 consolidated three distinct development solves; matched direct, composite and frozen-bank arms all tied M13 at 2/36 fresh locked tasks. No external composition/reuse gain; all promotion gates rejected. Next: evidence-conditioned eligibility and search arbitration on new tasks. See [M14 architecture](COMPOSITIONAL_SKILL_GRAPHS.md) and [M14 report](M14_DEVELOPMENT_REPORT.md).
+
 ## Finish-Blueprint
 
 | Milestone | Work and exit criterion |
@@ -129,6 +131,7 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 | M11 Cross-domain discovery | Checked source-to-target mapping, pinned external evaluation, retain rejections and compare equal ceilings |
 | M12 Object-centric synthesis | Bounded scene graph, typed selector/action/post-operation composition, fresh external evaluation |
 | M13 Relational induction | Typed parameterized rules, conditional logic, CEGIS vs full fitting, reusable verified fragments and fresh held-out evaluation |
+| M14 Compositional skill graphs | Typed DAGs, bounded cross-family and fork/join synthesis, source-verified talent reuse and fresh eight-arm evaluation |
 
 ### Testing-Framework
 

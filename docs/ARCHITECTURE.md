@@ -220,3 +220,17 @@ solved where earlier controls abstained; the CEGIS-specific gate rejects
 the tie. The original runtime, provider, skill library and graph
 contracts remain unchanged. See [M13 specification](RELATIONAL_INDUCTION.md)
 and [M13 report](M13_DEVELOPMENT_REPORT.md).
+
+## Compositional Skill Graphs (M14 research module)
+
+M14 exposes a finite typed DAG over the unchanged M11 spatial,
+M12 object and M13 relational program languages. Binary joins enable
+fork/join graphs; bounded demonstration-ranked synthesis and mandatory
+replay arbitrate composite talent candidates. Content-addressed talent
+artifacts and M13 fragment adapters preserve explicit source evidence;
+new target demonstrations must separately verify any reuse. This
+research portfolio does not mutate or replace existing runtime/G0
+contracts. Controlled composite and reuse fixtures succeed, but all
+fresh held-out promotion gates reject a tie with M13. See
+[M14 specification](COMPOSITIONAL_SKILL_GRAPHS.md) and
+[M14 report](M14_DEVELOPMENT_REPORT.md).
