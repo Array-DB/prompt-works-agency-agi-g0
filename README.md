@@ -26,6 +26,10 @@
 
 **M8 Independent Research Validation:** Offline M3–M7 evidence replay, a pinned public-domain tzdb input corpus with 624 derived tasks, fixed Rotor vs conventional controls, and a hash-bound reproducibility bundle. All eight artifacts replayed exactly; the frozen Rotor tied direct accuracy (100%) at 3× measured field visits. The independent reviewer handoff is documented; genuinely independent validation and architecture superiority remain unestablished.
 
+**M9 Skill-First Tri-Path Capability Selector:** Isolated research-only G0 direct/compose/discover routing, versioned audited recipe library, governed verifier DSL and six-arm episodic comparison. All six offline arms solved 100/100 synthetic tasks; VSCI used 3 simulated provider calls vs 8 conventional acquisition and 100 direct-provider calls, with higher charged local work than the conventional router. No live LLM performance or general superiority claimed.
+
+- [Skill-First Cognitive Architecture](docs/SKILL_FIRST_ARCHITECTURE.md)
+- [M9 development report](docs/M9_DEVELOPMENT_REPORT.md)
 - [Research Validation and Reproducibility](docs/RESEARCH_VALIDATION.md)
 - [M8 development report](docs/M8_DEVELOPMENT_REPORT.md)
 - [Recursive Multimodal Cognitive Assemblies](docs/RECURSIVE_MULTIMODAL_ASSEMBLIES.md)

@@ -101,6 +101,8 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M8 update:** Implemented internal evidence replication of M3–M7, a pinned externally sourced tzdb dataset with derived tasks (62 held-out groups), a fixed candidate/direct/static comparison, canonical evidence bundle and separate-process replay verification. All eight artifacts matched; frozen Rotor tied direct accuracy at 3× work. This completes the planned software scaffolding but not independent scientific validation. Independent task/label design, external review, live-provider evidence and production assurance remain outstanding. See the [M8 research protocol](RESEARCH_VALIDATION.md) and [M8 report](M8_DEVELOPMENT_REPORT.md).
 
+**M9 Phase II update:** G0 typed skill-first tri-path selection, audited data-only VSCI, governed verifier DSL synthesis, versioned prefix lineage and six-arm 100-episode offline benchmark are implemented. Direct reference and conventional acquisition controls are retained. The candidate uses fewer simulated provider calls but more local work than conventional acquisition; actual LLM superiority, semantic matching and independent external task evaluation remain unestablished. See [M9 architecture](SKILL_FIRST_ARCHITECTURE.md) and [M9 report](M9_DEVELOPMENT_REPORT.md).
+
 ## Finish-Blueprint
 
 | Milestone | Work and exit criterion |
@@ -114,6 +116,7 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 | M6 Cognitive inheritance | Governed transfer with independent target evaluation |
 | M7 Recursive multimodal assemblies | Bounded synchronization and selective subcube expansion; measure coordination overhead |
 | M8 Independent research validation | Reproducible experiments, limitations, failures and review |
+| M9 Phase II: skill-first episodic benchmark | Bounded audited reuse, equal-ceiling ablation, explicit live opt-in |
 
 ### Testing-Framework
 

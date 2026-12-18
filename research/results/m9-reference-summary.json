@@ -1,0 +1,451 @@
+{
+  "evidence_digest": "c202618165beef01d6909268bd96960e5a41389730bfbbd4c1e28eaae37eec31",
+  "report": {
+    "comparisons_vs_vsci": {
+      "all": {
+        "conventional-router": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 1.0023705552089832,
+          "provider_calls_ratio": 0.375,
+          "provider_usage_ratio": 0.3649025069637883
+        },
+        "direct-model": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 6.411811652035116,
+          "provider_calls_ratio": 0.03,
+          "provider_usage_ratio": 0.05084581298314843
+        },
+        "direct-reference": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 4.113671274961598,
+          "provider_calls_ratio": null,
+          "provider_usage_ratio": null
+        },
+        "full-rotor": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 0.8071127185051236,
+          "provider_calls_ratio": 0.01,
+          "provider_usage_ratio": 0.009921361220857579
+        },
+        "gated-rotor": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 1.840549828178694,
+          "provider_calls_ratio": 0.025,
+          "provider_usage_ratio": 0.02450697638163536
+        }
+      },
+      "locked": {
+        "conventional-router": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 1.0130486358244366,
+          "provider_calls_ratio": 0.0,
+          "provider_usage_ratio": 0.0
+        },
+        "direct-model": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 3.388888888888889,
+          "provider_calls_ratio": 0.0,
+          "provider_usage_ratio": 0.0
+        },
+        "direct-reference": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 2.1785714285714284,
+          "provider_calls_ratio": null,
+          "provider_usage_ratio": null
+        },
+        "full-rotor": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 0.42131228416378885,
+          "provider_calls_ratio": 0.0,
+          "provider_usage_ratio": 0.0
+        },
+        "gated-rotor": {
+          "accuracy_gain": 0.0,
+          "local_work_ratio": 0.9964994165694282,
+          "provider_calls_ratio": 0.0,
+          "provider_usage_ratio": 0.0
+        }
+      }
+    },
+    "execution_approved": false,
+    "independent_review_completed": false,
+    "live_provider": false,
+    "protocol": {
+      "budget": {
+        "max_calls": 3,
+        "max_output_units": 256,
+        "max_request_bytes": 4096,
+        "max_work": 4096
+      },
+      "code_ref": "m9-fixture@1",
+      "dataset_digest": "2ebb57cb3b8522400e5da153e79ea01b8c189ec98e9e94eb04fff386be8ee847",
+      "environment": {
+        "implementation": "CPython",
+        "python": "3.12.16"
+      },
+      "episodes": 100,
+      "g0_coordinate": [
+        1,
+        1,
+        1
+      ],
+      "holdout_feedback": "for current output only; no library updates",
+      "learning": 80,
+      "locked": 20,
+      "planned_call_ceiling": 1300,
+      "provider": {
+        "model_id": "m9-typed-sequence-surrogate@1",
+        "provider_id": "offline-fixture",
+        "usage_kind": "utf8_byte_proxy"
+      },
+      "review": "declared-local-fixture-only",
+      "seed": 369,
+      "skill_schema": "bounded-ascii-string-tuple@1"
+    },
+    "schema": "tcna-m9-episodic@1",
+    "superiority_established": false,
+    "timing_measured": false,
+    "usage_kind": "utf8_byte_proxy",
+    "work_kind": "modeled local field visits/checks; failed episodes charged full local allowance",
+    "arms": {
+      "conventional-router": {
+        "reference_only": false,
+        "metrics": {
+          "all": {
+            "accuracy": 1.0,
+            "actual_local_work": 8015,
+            "admissions": 6,
+            "calls": 8,
+            "charged_work": 8015,
+            "correct": 100,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 4078,
+            "output_units": 230,
+            "routes": {
+              "A-direct-skill": 93,
+              "conventional-proposal": 7
+            },
+            "tasks": 100
+          },
+          "learning": {
+            "accuracy": 1.0,
+            "actual_local_work": 7172,
+            "admissions": 6,
+            "calls": 7,
+            "charged_work": 7172,
+            "correct": 80,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 3550,
+            "output_units": 203,
+            "routes": {
+              "A-direct-skill": 74,
+              "conventional-proposal": 6
+            },
+            "tasks": 80
+          },
+          "locked": {
+            "accuracy": 1.0,
+            "actual_local_work": 843,
+            "admissions": 0,
+            "calls": 1,
+            "charged_work": 843,
+            "correct": 20,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 528,
+            "output_units": 27,
+            "routes": {
+              "A-direct-skill": 19,
+              "conventional-proposal": 1
+            },
+            "tasks": 20
+          }
+        },
+        "final_library_digest": "3553630b3b5d1ea3b609869f2a6232e5114938fef24ce102911992c96a4a27d1",
+        "library_size": 6
+      },
+      "direct-model": {
+        "reference_only": false,
+        "metrics": {
+          "all": {
+            "accuracy": 1.0,
+            "actual_local_work": 1253,
+            "admissions": 0,
+            "calls": 100,
+            "charged_work": 1253,
+            "correct": 100,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 27271,
+            "output_units": 3646,
+            "routes": {
+              "direct-provider": 100
+            },
+            "tasks": 100
+          },
+          "learning": {
+            "accuracy": 1.0,
+            "actual_local_work": 1001,
+            "admissions": 0,
+            "calls": 80,
+            "charged_work": 1001,
+            "correct": 80,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 21812,
+            "output_units": 2910,
+            "routes": {
+              "direct-provider": 80
+            },
+            "tasks": 80
+          },
+          "locked": {
+            "accuracy": 1.0,
+            "actual_local_work": 252,
+            "admissions": 0,
+            "calls": 20,
+            "charged_work": 252,
+            "correct": 20,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 5459,
+            "output_units": 736,
+            "routes": {
+              "direct-provider": 20
+            },
+            "tasks": 20
+          }
+        },
+        "final_library_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "library_size": 0
+      },
+      "direct-reference": {
+        "reference_only": true,
+        "metrics": {
+          "all": {
+            "accuracy": 1.0,
+            "actual_local_work": 1953,
+            "admissions": 0,
+            "calls": 0,
+            "charged_work": 1953,
+            "correct": 100,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 0,
+            "output_units": 0,
+            "routes": {
+              "prebuilt-reference": 100
+            },
+            "tasks": 100
+          },
+          "learning": {
+            "accuracy": 1.0,
+            "actual_local_work": 1561,
+            "admissions": 0,
+            "calls": 0,
+            "charged_work": 1561,
+            "correct": 80,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 0,
+            "output_units": 0,
+            "routes": {
+              "prebuilt-reference": 80
+            },
+            "tasks": 80
+          },
+          "locked": {
+            "accuracy": 1.0,
+            "actual_local_work": 392,
+            "admissions": 0,
+            "calls": 0,
+            "charged_work": 392,
+            "correct": 20,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 0,
+            "output_units": 0,
+            "routes": {
+              "prebuilt-reference": 20
+            },
+            "tasks": 20
+          }
+        },
+        "final_library_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "library_size": 0
+      },
+      "full-rotor": {
+        "reference_only": false,
+        "metrics": {
+          "all": {
+            "accuracy": 1.0,
+            "actual_local_work": 9954,
+            "admissions": 0,
+            "calls": 300,
+            "charged_work": 9954,
+            "correct": 100,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 151713,
+            "output_units": 6733,
+            "routes": {
+              "C-discover": 100
+            },
+            "tasks": 100
+          },
+          "learning": {
+            "accuracy": 1.0,
+            "actual_local_work": 7927,
+            "admissions": 0,
+            "calls": 240,
+            "charged_work": 7927,
+            "correct": 80,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 121356,
+            "output_units": 5331,
+            "routes": {
+              "C-discover": 80
+            },
+            "tasks": 80
+          },
+          "locked": {
+            "accuracy": 1.0,
+            "actual_local_work": 2027,
+            "admissions": 0,
+            "calls": 60,
+            "charged_work": 2027,
+            "correct": 20,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 30357,
+            "output_units": 1402,
+            "routes": {
+              "C-discover": 20
+            },
+            "tasks": 20
+          }
+        },
+        "final_library_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "library_size": 0
+      },
+      "gated-rotor": {
+        "reference_only": false,
+        "metrics": {
+          "all": {
+            "accuracy": 1.0,
+            "actual_local_work": 4365,
+            "admissions": 0,
+            "calls": 120,
+            "charged_work": 4365,
+            "correct": 100,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 60760,
+            "output_units": 3385,
+            "routes": {
+              "C-discover": 100
+            },
+            "tasks": 100
+          },
+          "learning": {
+            "accuracy": 1.0,
+            "actual_local_work": 3508,
+            "admissions": 0,
+            "calls": 97,
+            "charged_work": 3508,
+            "correct": 80,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 49143,
+            "output_units": 2706,
+            "routes": {
+              "C-discover": 80
+            },
+            "tasks": 80
+          },
+          "locked": {
+            "accuracy": 1.0,
+            "actual_local_work": 857,
+            "admissions": 0,
+            "calls": 23,
+            "charged_work": 857,
+            "correct": 20,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 11617,
+            "output_units": 679,
+            "routes": {
+              "C-discover": 20
+            },
+            "tasks": 20
+          }
+        },
+        "final_library_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "library_size": 0
+      },
+      "gated-rotor-vsci": {
+        "reference_only": false,
+        "metrics": {
+          "all": {
+            "accuracy": 1.0,
+            "actual_local_work": 8034,
+            "admissions": 6,
+            "calls": 3,
+            "charged_work": 8034,
+            "correct": 100,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 1516,
+            "output_units": 56,
+            "routes": {
+              "A-direct-skill": 93,
+              "B-compose": 4,
+              "C-discover": 3
+            },
+            "tasks": 100
+          },
+          "learning": {
+            "accuracy": 1.0,
+            "actual_local_work": 7180,
+            "admissions": 6,
+            "calls": 3,
+            "charged_work": 7180,
+            "correct": 80,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 1516,
+            "output_units": 56,
+            "routes": {
+              "A-direct-skill": 74,
+              "B-compose": 3,
+              "C-discover": 3
+            },
+            "tasks": 80
+          },
+          "locked": {
+            "accuracy": 1.0,
+            "actual_local_work": 854,
+            "admissions": 0,
+            "calls": 0,
+            "charged_work": 854,
+            "correct": 20,
+            "elapsed_ms": null,
+            "failures": 0,
+            "input_units": 0,
+            "output_units": 0,
+            "routes": {
+              "A-direct-skill": 19,
+              "B-compose": 1
+            },
+            "tasks": 20
+          }
+        },
+        "final_library_digest": "3553630b3b5d1ea3b609869f2a6232e5114938fef24ce102911992c96a4a27d1",
+        "library_size": 6
+      }
+    }
+  }
+}

@@ -134,6 +134,19 @@ cost units remain separate. No runtime contract changes, real model
 execution, automatic promotion or asserted independent review.
 See [research protocol](RESEARCH_VALIDATION.md) and [M8 report](M8_DEVELOPMENT_REPORT.md).
 
+## Skill-First Tri-Path Capability Selection (M9 research module)
+
+M9 introduces a research-only direct skill, compatible composition, or
+bounded recipe-proposal path. A closed typed DSL, independent host-owned
+verifier checks, mutation challenges, replay-gated local fixture review,
+prefix lineage and frozen test library constrain acquisition. A six-arm
+episodic comparison preserves separate provider usage / local work units;
+the deterministic surrogate is not an LLM. The existing M5 provider contract
+can be used with explicit live-call opt-in and an exact call ceiling.
+No M0–M8 runtime contract or production registry is changed.
+See [skill-first specification](SKILL_FIRST_ARCHITECTURE.md) and
+[M9 report](M9_DEVELOPMENT_REPORT.md).
+
 ## Next milestones (not delivered in v0.1.0)
 
 1. Real PromptWorks Agency SDK/Ground Zerro protocol integration with authenticated host identities.
