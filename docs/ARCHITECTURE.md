@@ -23,6 +23,10 @@ See [Mathematical foundations](MATHEMATICAL_FOUNDATIONS.md), [Development plan](
 
 The isolated offline `WeightedCapabilityMatrix` creates immutable snapshots with typed local spatial links and descriptive relationships. Explicit topology flags add face/body diagonals; candidate planning is constrained by caller scope, hop/cost/state budgets, and G0 by default. Declared preferences are not learned weights. The original matrix, execution and bridge contracts remain authoritative. See [matrix specification](NEURAL_CAPABILITY_MATRIX.md) and [M1 report](M1_DEVELOPMENT_REPORT.md).
 
+## Rotor Dynamics (M2 research module)
+
+The M2 `CognitiveConfiguration` embeds an immutable M1 snapshot, declared capability slots, canonical pattern route, fixed task scope and budgets. The experimental `RotorDynamics` proposes geometry, reassignment and recomposition candidates, enforcing declared compatibility and preserving source/lineage. A compatible structure is not an evidence-verified or execution-authorized capability. See [Rotor Dynamics](ROTOR_DYNAMICS.md) and [M2 report](M2_DEVELOPMENT_REPORT.md).
+
 ## Effecto Motor
 
 The architecture keeps the four illustrative Rotor experimental phases and three complementary operations pairs:

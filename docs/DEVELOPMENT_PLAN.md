@@ -85,7 +85,9 @@ Existing runtime implements 27 typed positions, recursive addresses, axis-adjace
 
 M0 adds signed-permutation and opposition definitions and checks, without changing runtime functions. The 23 existing tests plus 14 M0 tests pass locally. See [M0 report](M0_DEVELOPMENT_REPORT.md).
 
-**M1 update:** Isolated typed weighted matrix, versioned immutable revisions and bounded candidate planning implemented and locally tested. Weights are declared, not learned; diagonal links are optional offline research links only. See [M1 report](M1_DEVELOPMENT_REPORT.md). M2 is next.
+**M1 update:** Isolated typed weighted matrix, versioned immutable revisions and bounded candidate planning implemented and locally tested. Weights are declared, not learned; diagonal links are optional offline research links only. See [M1 report](M1_DEVELOPMENT_REPORT.md).
+
+**M2 update:** Immutable configuration proposals, declared role compatibility, bounded deterministic transformation exploration and rejection records implemented and locally tested. No candidate activation or scientific performance validation. See [M2 report](M2_DEVELOPMENT_REPORT.md). M3 is next.
 
 ## Finish-Blueprint
 

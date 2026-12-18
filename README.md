@@ -12,6 +12,10 @@
 
 **M1 Neural Capability Matrix v2:** The isolated offline `pwagig0.cognition` planner supports typed geometric links, explicit optional diagonals, declared preferences, versioned immutable snapshots and bounded G0 route proposals. No candidate is authorized for execution; the original runtime router is unchanged.
 
+**M2 Rotor Dynamics:** The isolated research engine composes immutable candidates with explicit geometric, assignment and pattern constraints, seed-bounded exploration, lineage, and rejection records; it never activates candidates.
+
+- [Rotor Dynamics](docs/ROTOR_DYNAMICS.md)
+- [M2 development report](docs/M2_DEVELOPMENT_REPORT.md)
 - [Neural Capability Matrix v2](docs/NEURAL_CAPABILITY_MATRIX.md)
 - [M1 development report](docs/M1_DEVELOPMENT_REPORT.md)
 - [Mathematical foundations](docs/MATHEMATICAL_FOUNDATIONS.md)
