@@ -10,6 +10,10 @@
 
 **M0 mathematical foundations:** The isolated `pwagig0.transforms` package defines 48 whole-cube symmetries (24 proper rotations), central opposition, separate axial anchors, and conservative role-preservation checks. The current axis-adjacent runtime and permission contracts remain unchanged.
 
+**M1 Neural Capability Matrix v2:** The isolated offline `pwagig0.cognition` planner supports typed geometric links, explicit optional diagonals, declared preferences, versioned immutable snapshots and bounded G0 route proposals. No candidate is authorized for execution; the original runtime router is unchanged.
+
+- [Neural Capability Matrix v2](docs/NEURAL_CAPABILITY_MATRIX.md)
+- [M1 development report](docs/M1_DEVELOPMENT_REPORT.md)
 - [Mathematical foundations](docs/MATHEMATICAL_FOUNDATIONS.md)
 - [Development plan](docs/DEVELOPMENT_PLAN.md)
 - [Master development prompt](docs/MASTER_DEVELOPMENT_PROMPT.md)
