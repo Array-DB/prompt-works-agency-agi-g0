@@ -1,5 +1,7 @@
 """Native ARC development ablation; not independent evidence or runtime admission."""
 from dataclasses import dataclass, asdict
+import json
+from .cognition.cognitive_families import source_group
 from .cognition.cross_domain_discovery import TrainingView, ArcPair, GridMeter, GridBudgetExceeded, CandidateRejected, MAX_WORK
 from .cognition.skill_graphs import SkillGraph, SkillNode, synthesize, execute_graph, reuse_talent, graph_data, _verify
 from .m17_arc_bridge import fit_native, prefixes
@@ -34,7 +36,7 @@ def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations
                     graph=fit.talent.graph
             if graph is None and arm=="hierarchical_reuse":
                 for talent in bank:
-                    if talent.source_task_id==view.task_id:
+                    if talent.source_task_id==view.task_id or source_group(talent.source_demonstrations)==source_group(view.demonstrations):
                         continue
                     _verify(talent,meter)
                     for prefix in prefixes(talent.graph):
@@ -59,7 +61,7 @@ def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations
                     if graph is not None:
                         break
             if graph is None and budget>meter.work:
-                eligible=tuple(t for t in bank if t.source_task_id!=view.task_id) if arm=="adaptive" else ()
+                eligible=tuple(t for t in bank if t.source_task_id!=view.task_id and source_group(t.source_demonstrations)!=source_group(view.demonstrations)) if arm=="adaptive" else ()
                 result=synthesize(view,compose=arm in ("adaptive","hierarchical","hierarchical_reuse"),bank=eligible,max_work=budget-meter.work,ceiling=1 if arm=="direct" else 320)
                 meter.charge(result.work)
                 graph=result.graph
@@ -73,4 +75,13 @@ def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations
     return tuple(rows)
 
 def score_native(row, answers):
-    return bool(row.predictions) and Evidence.verify(row.evidence) and row.anchor==row.evidence[-1].hash and row.predictions==tuple(answers)
+    if type(row) is not NativeRow or not row.predictions or not Evidence.verify(row.evidence):
+        return False
+    first,last=row.evidence[0],row.evidence[-1]
+    if first.event!="start" or last.event!="predictions" or not first.accepted or not last.accepted or row.anchor!=last.hash:
+        return False
+    start=json.loads(first.payload)
+    return (row.arm in ARMS and start.get("arm")==row.arm
+            and type(row.work) is int and 0<=row.work<=start.get("budget",-1)
+            and digest(json.loads(last.payload))==digest({"predictions":row.predictions,"work":row.work})
+            and row.predictions==tuple(answers))
