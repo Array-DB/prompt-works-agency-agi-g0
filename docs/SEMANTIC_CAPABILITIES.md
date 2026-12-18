@@ -1,0 +1,174 @@
+# M10 — Semantic capability selection & persistent verified skills
+
+**AGI-G0 / TRINOESIS-369 — By PromptWorks**
+
+## Contract
+
+M10 is an isolated research layer above M9 and the unchanged M5 provider
+interface. A query is not an authorization. The classifier receives a bounded
+ASCII `SemanticRequest(request_id, query, values)` without a goal field and
+returns an ordinal-score proposal or abstains. No base model parameters, M0–M9
+runtime contracts, production tool grants or registries are modified.
+
+The domain is deliberately limited to M9's seven sequence contracts:
+
+| Goal | Exact contract |
+|---|---|
+| normalize | trim whitespace, lowercase ASCII and drop blank strings |
+| unique-sort | remove exact repeats and sort ascending |
+| canonical | normalize, then deduplicate and sort ascending |
+| reverse | reverse the sequence, preserving fields |
+| canonical-reverse | canonicalize, then reverse |
+| normalize-reverse | normalize, then reverse |
+| sort-reverse | deduplicate and sort descending |
+
+The phrase parser recognizes a fixed set of synonyms, extracts semantic
+operation signatures, checks completion, rejects incompatible order,
+duplicated operators, explicit unsupported constraints and unexplained
+language. It is not a neural embedding model or general natural-language
+understanding. A complete explicit signature scores 100, a known shortcut
+85, and a weak "clean"/"tidy" shortcut 60. These scores are **ordinal,
+not predicted probabilities**. Unknown or partially supported requests
+must not automatically become execution authority.
+
+## Confidence and evidence gates
+
+Let the calibration cases be `(q_i, g_i)`, with gold goal or abstain
+`g_i`. For an ordinal threshold `t`, accept a proposed goal only when
+its score is at least `t`. The prespecified candidate grid is
+20, 40, 60, 85, 100, 101; 101 forces abstention. Choose the threshold
+maximizing accepted calibration examples subject to zero observed wrong
+acceptances, breaking ties in favor of a stricter threshold.
+
+Report coverage = accepted / total, selective precision = correct accepted /
+accepted (undefined when none accepted), unsupported false acceptance,
+verified executions, correct decisions including correct abstentions, and
+a descriptive Wilson 95% interval for selective precision. The interval
+assumes independent trials; this tiny correlated fixture does not establish
+population precision. The threshold is chosen on calibration only and
+does not adapt on locked tasks. This is selective classification, not
+probabilistic calibration.
+
+The benchmark invokes the existing G0 selector for each accepted goal in
+a frozen, restricted research library. M9's direct reuse and compatible
+composition execute with bounded data-only recipes. A missing recipe
+produces a failure, not locked acquisition. The evaluation label and
+explicit expected tuple are read only to score decisions and outputs
+after routing/execution; the typed-goal control is intentionally privileged.
+Wrong-intent acceptance counts as an error even if output coincides.
+No production authorization is created.
+
+## Persistent verified skill library
+
+`SkillSnapshotStore(directory)` consumes a trusted local directory. Saving
+publishes an immutable canonical JSON object under its full SHA-256 digest
+using a flushed temporary file and an exclusive atomic hard link. Existing
+objects are never overwritten. The caller retains the pin outside the store;
+there is no mutable HEAD, implicit "latest" lookup, database or executable
+deserialization. Reads check file type, size bound, expected digest, canonical
+encoding, schema, per-record order, exact review links and M9 audit replay.
+Development checkout is explicit and possible only from a snapshot originally
+saved unsealed. A normal load is always frozen. To add or roll back skill
+records in development, use the existing M9 admission/rollback methods on an
+explicitly reopened unsealed snapshot and publish a new pin.
+
+```python
+from pwagig0.cognition.semantic_benchmark import fixture_library
+from pwagig0.cognition.skill_snapshots import SkillSnapshotStore
+
+store = SkillSnapshotStore("./research-skills")
+library = fixture_library()  # locally reviewed demonstration only
+revision = store.save(library)
+frozen = store.load(revision)
+assert frozen.sealed and frozen.digest == library.digest
+working = store.load(revision, for_development=True)
+assert not working.sealed
+```
+
+This protects integrity relative to a trusted external pin and replayable
+specifications; it is **not** authenticated reviewer identity, a multiwriter
+transactional registry, power-loss guarantees on every filesystem, malicious
+host containment or a signed authorization. Hashes cannot certify truth or
+prevent a privileged author from publishing a different object.
+
+## Independent-label evaluation
+
+`research/data/m10-semantic-tasks.json` contains hand-specified queries,
+goal labels and output tuples, not outputs generated by the recipe/runtime.
+The shipped file is explicitly **locally authored and not independently
+reviewed**. Its raw SHA-256 is fixed in source. Custom externally authored
+suites are accepted with an explicit external SHA-256. File load rejects
+duplicate JSON keys, invalid schema, duplicate case IDs, missing positive
+or abstain labels, calibration/locked group overlap, exact normalized query
+or input overlap across splits, and M9's known verifier-bank inputs.
+Near-duplicate paraphrases and shared domain vocabulary remain limitations.
+A content digest over parsed cases is recorded separately from the file pin.
+
+Schema (each case requires all fields; use null for abstention):
+
+```json
+{
+  "schema": "tcna-m10-semantic-suite@1",
+  "provenance": "Describe dataset author, source, and review status",
+  "cases": [
+    {
+      "id": "cal-example",
+      "group": "calibration-family",
+      "split": "calibration",
+      "query": "reverse the input order",
+      "values": ["red", "green"],
+      "goal": "reverse",
+      "expected": ["green", "red"]
+    }
+  ]
+}
+```
+
+This is a schema illustration, not a complete suite. Both partitions must
+contain positive and abstain labels, with disjoint groups, queries and inputs.
+Do not place secrets or personal data in a provider-bound dataset.
+
+## Offline / live boundary
+
+Run the offline six-arm semantic benchmark (not M9's episodic discovery
+ablation) using the existing Python package:
+
+```sh
+PYTHONPATH=src python examples/semantic-capabilities-demo.py \
+  --snapshot-dir ./m10-skills --report ./m10-evidence.json
+```
+
+Reproduce from a retained snapshot pin without new acquisition:
+
+```sh
+PYTHONPATH=src python examples/semantic-capabilities-demo.py \
+  --snapshot-dir ./m10-skills \
+  --snapshot-pin 842efc676109197b066ad91784ef14b9cd858d661a97309d6f966b3b4798e155 \
+  --report ./m10-evidence-replay.json
+```
+
+The optional additional provider classifier is not a calibrated semantic
+model. It receives only the query and public goal definitions, never values,
+case IDs, labels, expected outputs, private verification bank or tool access.
+It runs once per locked task, no retries, with explicit opt-in, exact model ID,
+local `OPENAI_API_KEY`, exact total call confirmation, and explicit query
+disclosure. Each request is limited to 4,096 UTF-8 bytes and 64 requested output
+tokens; actual reported input/output tokens and elapsed provider time are
+recorded. The adapter can exceed or fail to report requested usage, in which
+case the run aborts rather than guessing or retrying. Requests may incur charges
+even on an aborted run; the current protocol does not guarantee monetary cost.
+Malformed/incomplete/refused labels count as failures, not successful abstention.
+For the shipped suite the ceiling is 35 calls and 2,240 requested output tokens
+in total, plus provider-reported input usage. No provider arm runs by default.
+
+To use the optional live arm locally, set the API key securely in your local
+environment, then explicitly supply the desired exact model ID, `--live`,
+`--confirm-max-calls 35`, and `--confirm-query-disclosure`. Model availability
+and pricing must be checked before approval. An external dataset can be
+specified via `--dataset PATH --dataset-sha256 SHA256`. No live execution was
+performed during development.
+
+The final deliverable compares correctness and selective coverage, not
+total runtime cost. M9 local work counts exclude parsing, matching, snapshot
+replay and external inference. Offline latency, actual tokens and actual
+money were not measured.
