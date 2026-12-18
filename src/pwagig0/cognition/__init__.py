@@ -28,3 +28,13 @@ __all__.extend([
     "AdapterResult", "EvaluationArm", "EvaluationDataset", "EvaluationPolicy", "EvaluationReport",
     "EvaluationTask", "EvidenceDrivenEvaluator", "Trial", "paired_group_interval", "summarize",
 ])
+
+from .plasticity import (
+    CognitivePlasticity, PlasticityPolicy, PlasticityProposal, PlasticityResult,
+    ResearchTalentRevision, RollbackRecord, WeightChange, rollback_candidate,
+)
+
+__all__.extend([
+    "CognitivePlasticity", "PlasticityPolicy", "PlasticityProposal", "PlasticityResult",
+    "ResearchTalentRevision", "RollbackRecord", "WeightChange", "rollback_candidate",
+])

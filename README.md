@@ -16,6 +16,10 @@
 
 **M3 Evidence-Driven Evaluation:** The offline Testing-Framework compares bounded M2 proposals with an incumbent and a conventional baseline using group-separated development, validation and held-out tasks. The first synthetic experiment rejected the proposed promotion: the strongest conventional solution matched accuracy at lower counted work. No model or runtime activation.
 
+**M4 Evidence-Driven Cognitive Plasticity:** Bounded graph preferences now derive from development-only edge probe outcomes, with immutable revision lineage, an empirical control, review-only evaluation and non-destructive rollback. In the synthetic transport fixture, the adapted graph matched the conventional empirical control at 100% accuracy and was not eligible for promotion. These are graph preferences, not learned LLM weights.
+
+- [Cognitive Plasticity](docs/COGNITIVE_PLASTICITY.md)
+- [M4 development report](docs/M4_DEVELOPMENT_REPORT.md)
 - [Evidence-Driven Evaluation](docs/EVIDENCE_EVALUATION.md)
 - [M3 development report](docs/M3_DEVELOPMENT_REPORT.md)
 - [Rotor Dynamics](docs/ROTOR_DYNAMICS.md)

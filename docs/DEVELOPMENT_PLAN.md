@@ -89,7 +89,9 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M2 update:** Immutable configuration proposals, declared role compatibility, bounded deterministic transformation exploration and rejection records implemented and locally tested. No candidate activation or scientific performance validation. See [M2 report](M2_DEVELOPMENT_REPORT.md).
 
-**M3 update:** Offline grouped development/validation/test evaluation, bounded candidate selection, paired repeat measurements, strong conventional control and review-only evidence gates implemented and locally tested. First synthetic candidate rejected against the direct baseline; independent locked datasets, equal-budget search controls and real model measurements remain outstanding. See [M3 report](M3_DEVELOPMENT_REPORT.md) and [Testing-Framework](EVIDENCE_EVALUATION.md). M4 is next.
+**M3 update:** Offline grouped development/validation/test evaluation, bounded candidate selection, paired repeat measurements, strong conventional control and review-only evidence gates implemented and locally tested. First synthetic candidate rejected against the direct baseline; independent locked datasets, equal-budget search controls and real model measurements remain outstanding. See [M3 report](M3_DEVELOPMENT_REPORT.md) and [Testing-Framework](EVIDENCE_EVALUATION.md).
+
+**M4 update:** Development-only edge probes, bounded empirical graph preference changes, immutable evidence-linked candidate and research genome revisions, held-out comparisons and non-destructive rollback are implemented and locally tested. Synthetic route improvement over the static cube did not beat the conventional empirical-weight control; no promotion or model training. See [M4 report](M4_DEVELOPMENT_REPORT.md) and [Cognitive Plasticity](COGNITIVE_PLASTICITY.md). M5 is next.
 
 ## Finish-Blueprint
 
