@@ -34,6 +34,10 @@
 
 **M12 Object-Centric Cognition:** Typed connected components, relations, object selection/operations and demonstration-ranked bounded program composition. On 24 fresh original ARC development tasks, M12 object arms solved 4 versus M11's 2; on 36 fresh locked tasks all arms abstained and both promotion gates rejected. Local extract-and-mirror composition verified, but no external generalization or cost advantage established.
 
+**M13 Relational Rule Induction:** Bounded parameterized programs, conditional branch palettes, relational geometry, counterexample-guided fitting and replay-verified reusable fragments. On 36 fresh original ARC evaluation tasks, M13 full and CEGIS each solved 2 versus zero for all M11/M12 controls; both solves were panel XOR rules. Relational gate review-only, CEGIS gain rejected. No broad transfer, live LLM calls or production approval.
+
+- [M13 development report](docs/M13_DEVELOPMENT_REPORT.md)
+- [Relational induction specification](docs/RELATIONAL_INDUCTION.md)
 - [Skill-First Cognitive Architecture](docs/SKILL_FIRST_ARCHITECTURE.md)
 - [M12 development report](docs/M12_DEVELOPMENT_REPORT.md)
 - [Object-centric cognition specification](docs/OBJECT_COGNITION.md)

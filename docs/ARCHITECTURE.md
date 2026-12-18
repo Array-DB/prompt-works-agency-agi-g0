@@ -206,3 +206,17 @@ See [M12 specification](OBJECT_COGNITION.md) and
 - `inspect_agi_g0_module(...)` — reads the Python AGI-G0 `.agimodule` four required metadata members, verifies 3/6/9 routes and returns **candidate-only** information. It does not import executable code, credentials or permissions.
 
 These adapters make actual upstream artifact compatibility possible without merging runtimes or silently promoting upstream data to trusted capability status. Connecting real missions and independent evaluations remains the next integration milestone.
+
+## Relational Cognitive Rule Induction (M13 research module)
+
+M13 extends the object representation with typed panel logic, dimension
+expressions, conditional predicates, relative placement and periodic
+completion. The bounded interpreter can replay-certify a data-only
+program fragment and re-verify it on compatible target demonstrations
+without automatic runtime admission. Compare full constraint fitting
+against demonstration-driven counterexample refinement on the same
+catalogue and resource ceiling. Two fresh locked panel XOR tasks were
+solved where earlier controls abstained; the CEGIS-specific gate rejects
+the tie. The original runtime, provider, skill library and graph
+contracts remain unchanged. See [M13 specification](RELATIONAL_INDUCTION.md)
+and [M13 report](M13_DEVELOPMENT_REPORT.md).

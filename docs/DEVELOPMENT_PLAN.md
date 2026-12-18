@@ -109,6 +109,8 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M12 Phase II update:** Object segmentation, geometric properties, relation graph, typed object selector/action/post-operation grammar and bounded demonstration-ranked program synthesis implemented and evaluated on fresh ARC-AGI tasks. Object arms solved 4/24 development vs M11 2/24. All three arms abstained on 36 locked tasks; both promotion gates reject. Need richer conditional relational and constructive program induction on new development examples, with fresh held-out evaluation. See [M12 architecture](OBJECT_COGNITION.md) and [M12 report](M12_DEVELOPMENT_REPORT.md).
 
+**M13 Phase II update:** Relational rule induction, dimension/offset parameters, conditional predicates, active-constraint counterexample loop and replay-verified data-only fragments. On fresh ARC evaluation, M13 full and CEGIS solved 2/36 vs zero for M11/M12; both used panel XOR. CEGIS offered no extra exact solves and higher modeled work. Review-only relational proposal; no admission. Next: governed skill-first portfolio and cross-family composition with fresh evaluation. See [M13 architecture](RELATIONAL_INDUCTION.md) and [M13 report](M13_DEVELOPMENT_REPORT.md).
+
 ## Finish-Blueprint
 
 | Milestone | Work and exit criterion |
@@ -126,6 +128,7 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 | M10 Semantic selection and persistent skill library | Calibrated abstention, independent-label schema, immutable skill replay, controlled optional provider arm |
 | M11 Cross-domain discovery | Checked source-to-target mapping, pinned external evaluation, retain rejections and compare equal ceilings |
 | M12 Object-centric synthesis | Bounded scene graph, typed selector/action/post-operation composition, fresh external evaluation |
+| M13 Relational induction | Typed parameterized rules, conditional logic, CEGIS vs full fitting, reusable verified fragments and fresh held-out evaluation |
 
 ### Testing-Framework
 
