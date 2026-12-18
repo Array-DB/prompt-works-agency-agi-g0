@@ -1,0 +1,42 @@
+name: M17 benchmark integration smoke
+on:
+  workflow_dispatch:
+  push:
+    branches: [develop/m17-relational-decomposition]
+    paths:
+      - 'src/pwagig0/m17*.py'
+      - '.github/workflows/m17-benchmark-smoke.yml'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Historical fixture integration only
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          from pwagig0.cognition.family_benchmark import load_subset
+          from pwagig0.cognition.family_manifest import M16_MANIFEST_SHA256
+          from pwagig0.m17_comparison import compare
+          root=Path("research/data/arc-agi-m16")
+          suite=load_subset(root,M16_MANIFEST_SHA256)
+          report=compare(suite.development,suite.locked,root=root)
+          assert len(report["native"])==6
+          assert len(report["historical"])==14
+          assert len(report["paired"])==19
+          assert len(report["standalone_costs"])==20
+          assert report["gate"]["verdict"]=="rejected"
+          assert report["provider_calls"]==0
+          print(json.dumps({"fixture_only":True,"arms":20,"digest":report["evidence_digest"]}))
+          PY
