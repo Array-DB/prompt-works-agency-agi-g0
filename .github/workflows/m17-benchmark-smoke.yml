@@ -25,24 +25,25 @@ jobs:
         run: |
           cat > /tmp/m17_smoke.py <<'PY'
           from pathlib import Path
-          import json
+          import json, sys
           from pwagig0.cognition.family_benchmark import load_subset
           from pwagig0.cognition.family_manifest import M16_MANIFEST_SHA256
-          from pwagig0.m17_comparison import compare
+          from pwagig0.m17_blind_scoring import run_blind
           root=Path("research/data/arc-agi-m16")
           suite=load_subset(root,M16_MANIFEST_SHA256)
-          report=compare(suite.development,suite.locked,root=root)
+          report=run_blind(suite.development,suite.locked,repo=Path.cwd(),predictions_path=Path(sys.argv[1]))
           assert len(report["native"])==6
           assert len(report["historical"])==14
           assert len(report["paired"])==19
           assert len(report["standalone_costs"])==20
           assert report["gate"]["verdict"]=="rejected"
           assert report["provider_calls"]==0
-          print(json.dumps({"fixture_only":True,"arms":20,"digest":report["evidence_digest"],
+          print(json.dumps({"fixture_only":True,"arms":20,"digest":report["evidence_digest"],"prediction_anchor":report["prediction_anchor"],
                             "solve_counts":report["solve_counts"],"paired_summary":report["paired_summary"],
                             "standalone_costs":report["standalone_costs"]},sort_keys=True))
           PY
-          PYTHONHASHSEED=0 python /tmp/m17_smoke.py > /tmp/m17-first.json
-          PYTHONHASHSEED=1 python /tmp/m17_smoke.py > /tmp/m17-second.json
+          PYTHONHASHSEED=0 python /tmp/m17_smoke.py /tmp/m17-first-predictions.json > /tmp/m17-first.json
+          PYTHONHASHSEED=1 python /tmp/m17_smoke.py /tmp/m17-second-predictions.json > /tmp/m17-second.json
           cmp /tmp/m17-first.json /tmp/m17-second.json
+          cmp /tmp/m17-first-predictions.json /tmp/m17-second-predictions.json
           cat /tmp/m17-first.json
