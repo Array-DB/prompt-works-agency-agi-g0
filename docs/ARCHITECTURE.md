@@ -19,6 +19,10 @@ The pure `pwagig0.transforms` package enumerates signed permutation matrices and
 
 See [Mathematical foundations](MATHEMATICAL_FOUNDATIONS.md), [Development plan](DEVELOPMENT_PLAN.md), and [M0 development report](M0_DEVELOPMENT_REPORT.md). Adaptive edge weights, diagonal runtime routing, learned search, Lazy Eight scheduling and independently measured cognitive benefit are not delivered by M0.
 
+## Neural Capability Matrix v2 (M1 research module)
+
+The isolated offline `WeightedCapabilityMatrix` creates immutable snapshots with typed local spatial links and descriptive relationships. Explicit topology flags add face/body diagonals; candidate planning is constrained by caller scope, hop/cost/state budgets, and G0 by default. Declared preferences are not learned weights. The original matrix, execution and bridge contracts remain authoritative. See [matrix specification](NEURAL_CAPABILITY_MATRIX.md) and [M1 report](M1_DEVELOPMENT_REPORT.md).
+
 ## Effecto Motor
 
 The architecture keeps the four illustrative Rotor experimental phases and three complementary operations pairs:
