@@ -5,6 +5,7 @@ from .m17_native_evaluation import evaluate_native, score_native, ARMS
 from .m17_arc_bridge import admission
 from .cognition.family_benchmark import (_calibration, ACQUISITION_TASKS, ARM_NAMES, _episode, candidate_order, _object_episode, _relational_episode, _graph_episode, _adaptive_episode, Mode, _family_episode, graph_data, _family_record)
 from .m17_decomposition import digest
+from .m17_accounting import account
 from .cognition.family_benchmark import acquire, family_calibration
 from .cognition.cognitive_families import FamilyObservation, source_group
 from .cognition.cross_domain_discovery import MAX_WORK
@@ -44,6 +45,11 @@ def compare(development, locked, *, root):
             "native_induction_work":induction,"native_induction_status":status,"qualification":probes,
             "qualified":qualified,"paired":comparisons,"gate":admission(),"provider_calls":0,
             "elapsed_ns":perf_counter_ns()-start,"cpu_ns":process_time_ns()-cpu}
+    work={a:sum(r["result"]["work"] for r in rr) for a,rr in rows.items()}
+    work.update({a:sum(r["work"] for r in rr if r["split"]=="locked") for a,rr in old.items()})
+    warm={"adaptive","family","hierarchical_reuse","m14-reuse"} | {a for a in old if a.startswith(("m15-","m16-"))}
+    report["standalone_costs"]=account(details,work,warm)
+    report["cost_policy"]="Full shared setup charged to each warm arm independently; modeled work only"
     report["evidence_digest"]=digest({k:v for k,v in report.items() if k not in ("elapsed_ns","cpu_ns")})
     return report
 
