@@ -110,6 +110,18 @@ This is a **software-level consistency gate**, not cryptographically authenticat
 
 ![Combined Rotor and Matrix](assets/combined-rotor-matrix.webp)
 
+## Recursive Multimodal Cognitive Assemblies (M7 research module)
+
+M7 uses existing recursive cube coordinates for sparse, fixed-depth typed
+text, grayscale-raster and PCM-waveform feature composition. Local logical
+epoch barriers enforce exact producer, task, plan, modality and completion
+constraints. The offline evaluator compares direct flat, shallow and
+recursive arms using identical primitives and group-separated held-out
+tasks; coordination is explicitly charged. This module never executes or
+modifies the production runtime, calls an LLM, updates model weights, or
+grants capability authority. See [specification](RECURSIVE_MULTIMODAL_ASSEMBLIES.md)
+and [M7 report](M7_DEVELOPMENT_REPORT.md).
+
 ## Next milestones (not delivered in v0.1.0)
 
 1. Real PromptWorks Agency SDK/Ground Zerro protocol integration with authenticated host identities.

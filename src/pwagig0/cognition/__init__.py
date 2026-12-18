@@ -58,3 +58,16 @@ __all__.extend([
     "Recipe", "ResearchInheritanceRevision", "ResearchTargetHost", "SourceCorpus", "SourceDiscovery", "SourceReview",
     "TargetApproval", "TaskPartition", "discover_source", "freeze_source", "source_review_scope",
 ])
+
+from .assemblies import (
+    AssemblyArm, AssemblyEnvelope, AssemblyLimits, AssemblyNode, AssemblyOutcome,
+    AssemblyPlan, AudioSamples, Barrier, Feature, GrayImage, MediaPacket,
+    Modality, NodeKind, execute_assembly,
+)
+from .assembly_evaluation import evaluate_assemblies, packet_inputs
+
+__all__.extend([
+    "AssemblyArm", "AssemblyEnvelope", "AssemblyLimits", "AssemblyNode", "AssemblyOutcome",
+    "AssemblyPlan", "AudioSamples", "Barrier", "Feature", "GrayImage", "MediaPacket",
+    "Modality", "NodeKind", "execute_assembly", "evaluate_assemblies", "packet_inputs",
+])

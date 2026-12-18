@@ -22,6 +22,10 @@
 
 **M6 Cognitive Inheritance:** A development-selected and separately reviewed data-only recipe is replayed, frozen, integrity checked, then evaluated on distinct synthetic target groups under explicitly unchanged primitive grants. The imported recipe supplied the incomplete target composition and matched direct conventional access at 100% accuracy; research-only lineage, not independent validation or activation.
 
+**M7 Recursive Multimodal Cognitive Assemblies:** Bounded, selectively expanded cube-addressed text, grayscale-raster and PCM-waveform features synchronize through typed epoch barriers. The fixed synthetic held-out comparison found equal accuracy (100%) and higher recursive coordination work (1.75× flat); no promotion, real multimodal model or production execution.
+
+- [Recursive Multimodal Cognitive Assemblies](docs/RECURSIVE_MULTIMODAL_ASSEMBLIES.md)
+- [M7 development report](docs/M7_DEVELOPMENT_REPORT.md)
 - [Cognitive Inheritance](docs/COGNITIVE_INHERITANCE.md)
 - [M6 development report](docs/M6_DEVELOPMENT_REPORT.md)
 - [Augmented LLM Integration](docs/AUGMENTED_LLM_INTEGRATION.md)
