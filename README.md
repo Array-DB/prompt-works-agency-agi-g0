@@ -30,7 +30,11 @@
 
 **M10 Semantic Capability Selection:** Closed-world natural-language intent proposals, calibration-only abstention, immutable replay-checked skill snapshots, and a pinned hand-labeled semantic benchmark. On 35 locked local tasks, the calibrated grammar correctly accepted 16 supported requests, abstained on all 14 unsupported requests, and missed five supported requests. No live LLM calls or independent third-party validation.
 
+**M11 Cross-Domain Discovery:** Bounded M9 source recipe discovery, replay-verified M10 skill snapshots, grid-axis compatibility proof and a pinned subset of 48 original ARC-AGI tasks. The source reversal lifted correctly onto local grid examples, but all five arms solved zero external tasks; the transfer proposal was rejected. No live LLM calls or scientific superiority claimed.
+
 - [Skill-First Cognitive Architecture](docs/SKILL_FIRST_ARCHITECTURE.md)
+- [M11 development report](docs/M11_DEVELOPMENT_REPORT.md)
+- [Cross-domain discovery specification](docs/CROSS_DOMAIN_DISCOVERY.md)
 - [M10 development report](docs/M10_DEVELOPMENT_REPORT.md)
 - [Semantic capability selection](docs/SEMANTIC_CAPABILITIES.md)
 - [M9 development report](docs/M9_DEVELOPMENT_REPORT.md)

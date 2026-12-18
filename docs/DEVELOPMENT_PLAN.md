@@ -105,6 +105,8 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 
 **M10 Phase II update:** Closed-domain semantic recognition, calibration-only confidence thresholding, immutable persistent M9 library snapshots and six-arm local evaluation implemented. Separately specified labels, external suite pinning and opt-in live classifier are supported; no independently reviewed dataset, real provider measurements or production authorization. The calibrated grammar correctly accepted 16/21 supported locked requests and rejected all 14 unsupported ones; five supported requests were missed. See [M10 architecture](SEMANTIC_CAPABILITIES.md) and [M10 report](M10_DEVELOPMENT_REPORT.md).
 
+**M11 Phase II update:** Bounded source recipe discovery and replayed persistent skill transfer as a grid-axis search prior; independently authored pinned ARC-AGI subset; direct/cold/random/transfer/wide controls. All external tasks unsolved across every arm; explicit transfer rejection, local axis sanity only. Broader object-centric compositional capabilities on new development tasks remain outstanding. See [M11 architecture](CROSS_DOMAIN_DISCOVERY.md) and [M11 report](M11_DEVELOPMENT_REPORT.md).
+
 ## Finish-Blueprint
 
 | Milestone | Work and exit criterion |
@@ -120,6 +122,7 @@ M0 adds signed-permutation and opposition definitions and checks, without changi
 | M8 Independent research validation | Reproducible experiments, limitations, failures and review |
 | M9 Phase II: skill-first episodic benchmark | Bounded audited reuse, equal-ceiling ablation, explicit live opt-in |
 | M10 Semantic selection and persistent skill library | Calibrated abstention, independent-label schema, immutable skill replay, controlled optional provider arm |
+| M11 Cross-domain discovery | Checked source-to-target mapping, pinned external evaluation, retain rejections and compare equal ceilings |
 
 ### Testing-Framework
 
