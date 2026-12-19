@@ -62,6 +62,7 @@ def main():
     parser.add_argument("--manifest-pin",required=True)
     parser.add_argument("--report",type=Path,required=True)
     parser.add_argument("--predictions",type=Path,help="new pre-score prediction artifact")
+    parser.add_argument("--isolated-physical",action="store_true",help="fresh child per arm-task with common wall/CPU ceilings")
     args=parser.parse_args()
     if args.report.exists():
         parser.error("report must be a new file")
@@ -69,7 +70,7 @@ def main():
     prediction_path=args.predictions or args.report.with_suffix(args.report.suffix+".predictions.json")
     if prediction_path.resolve()==args.report.resolve():
         parser.error("prediction and report paths must differ")
-    report=run_blind(dev,locked,repo=args.repo,predictions_path=prediction_path)
+    report=run_blind(dev,locked,repo=args.repo,predictions_path=prediction_path,isolated_physical=args.isolated_physical,strict_prefixes=True)
     report["solver_pin"]=args.solver_pin
     report["manifest_pin"]=args.manifest_pin
     report["pinned_evidence_digest"]=digest({

@@ -13,10 +13,10 @@ from .m17_comparison import compare, paired, paired_summary
 from .m17_decomposition import Evidence, digest
 from .m17_native_evaluation import ARMS, NativeRow, score_native
 
-def worker_request(development,locked,*,root):
+def worker_request(development,locked,*,root,isolated_physical=False,strict_prefixes=False):
     """Only development answers cross the worker boundary."""
     return {"root":str(root),"development":[asdict(t) for t in development],
-            "locked":[asdict(t.view) for t in locked]}
+            "locked":[asdict(t.view) for t in locked],"isolated_physical":isolated_physical,"strict_prefixes":strict_prefixes}
 
 def _tuples(value):
     return tuple(map(_tuples,value)) if isinstance(value,list) else value
@@ -47,7 +47,7 @@ def _predict(request):
     # one-cell answer permits execution, but its derived scores are discarded.
     locked=tuple(ArcTask("locked",view,tuple(((0,),) for _ in view.queries))
                  for view in map(_view,request["locked"]))
-    report=compare(development,locked,root=Path(request["root"]))
+    report=compare(development,locked,root=Path(request["root"]),isolated_physical=request.get("isolated_physical",False),strict_prefixes=request.get("strict_prefixes",False))
     return {"predictions":strip_scores(report),
             "telemetry":{k:report[k] for k in ("elapsed_ns","cpu_ns","physical_telemetry")}}
 
@@ -97,7 +97,7 @@ def score_predictions(predictions,locked,*,anchor):
     result["evidence_digest"]=digest(result)
     return result
 
-def run_blind(development,locked,*,repo,predictions_path):
+def run_blind(development,locked,*,repo,predictions_path,isolated_physical=False,strict_prefixes=False):
     """Run predictor with a label-free request, seal predictions, then score.
 
     The caller must put the data in independent custody for an audited run;
@@ -107,7 +107,7 @@ def run_blind(development,locked,*,repo,predictions_path):
     predictions_path=Path(predictions_path)
     if predictions_path.exists():
         raise ValueError("prediction artifact already exists")
-    request=worker_request(development,locked,root=repo/"research/data/arc-agi-m16")
+    request=worker_request(development,locked,root=repo/"research/data/arc-agi-m16",isolated_physical=isolated_physical,strict_prefixes=strict_prefixes)
     env=dict(os.environ,PYTHONPATH=str(repo/"src"))
     proc=subprocess.run([sys.executable,"-m","pwagig0.m17_blind_scoring"],cwd=repo,
                         input=json.dumps(request),text=True,capture_output=True,check=True,

@@ -31,13 +31,18 @@ jobs:
           from pwagig0.m17_blind_scoring import run_blind
           root=Path("research/data/arc-agi-m16")
           suite=load_subset(root,M16_MANIFEST_SHA256)
-          report=run_blind(suite.development,suite.locked,repo=Path.cwd(),predictions_path=Path(sys.argv[1]))
+          report=run_blind(suite.development,suite.locked,repo=Path.cwd(),predictions_path=Path(sys.argv[1]),isolated_physical=True)
           assert len(report["native"])==6
           assert len(report["historical"])==14
           assert len(report["paired"])==19
           assert len(report["standalone_costs"])==20
           assert report["gate"]["verdict"]=="rejected"
           assert report["provider_calls"]==0
+          physical=report["physical_telemetry"]
+          assert len(physical["locked_arms"])==20
+          assert all(r["episodes"]==36 for r in physical["locked_arms"].values())
+          print(json.dumps({"physical_telemetry":physical["locked_arms"],
+                            "acquisition":physical["acquisition"]},sort_keys=True),file=sys.stderr)
           print(json.dumps({"fixture_only":True,"arms":20,"digest":report["evidence_digest"],"prediction_anchor":report["prediction_anchor"],
                             "solve_counts":report["solve_counts"],"paired_summary":report["paired_summary"],
                             "standalone_costs":report["standalone_costs"]},sort_keys=True))

@@ -9,6 +9,7 @@ from .m17_arc_bridge import fit_native, prefixes
 from .cognition.adaptive_eligibility import Mode, select, calibrate, calibrate_arbitration
 from .m17_decomposition import Evidence, digest
 from .m17_telemetry import peak_rss_bytes
+from .m17_prefix_qualification import PrefixCertificate, verify_prefix_certificate
 
 ARMS=("direct","flat","adaptive","family","hierarchical","hierarchical_reuse")
 
@@ -20,7 +21,7 @@ class NativeRow:
     evidence: tuple
     anchor: str
 
-def repair_native(talent, view, meter, records):
+def repair_native(talent, view, meter, records, *, prefix_certificates=None):
     """Replay the source, locate a target counterexample, then replace only a
     failed suffix while preserving a certified ancestor closure. Intermediate
     values are source-derived hypotheses, not separately labeled ground truth.
@@ -53,9 +54,21 @@ def repair_native(talent, view, meter, records):
 
     # Try the largest ancestor closure first; residual discovery sees only
     # transformed training examples, never the locked query answers.
+    if prefix_certificates is not None and type(prefix_certificates) is not tuple:
+        raise ValueError("invalid prefix certificate collection")
     for prefix in reversed(prefixes(talent.graph)):
         lineage={"source":talent.evidence_digest,"prefix":graph_data(prefix)}
         try:
+            if prefix_certificates is not None:
+                qualification_start=meter.work
+                certificate=next((c for c in prefix_certificates
+                                  if type(c) is PrefixCertificate and c.prefix==prefix
+                                  and verify_prefix_certificate(c,talent,view,meter)),None)
+                if certificate is None:
+                    Evidence.append(records,"prefix-unqualified",lineage,False)
+                    continue
+                Evidence.append(records,"prefix-qualified",dict(lineage,certificate=certificate.anchor,
+                                qualification_work=meter.work-qualification_start),True)
             pairs=tuple(ArcPair(execute_graph(prefix,p.inputs,meter),p.outputs)
                         for p in view.demonstrations)
             lineage["intermediate_digest"]=digest([asdict(p) for p in pairs])
@@ -83,13 +96,15 @@ def repair_native(talent, view, meter, records):
             Evidence.append(records,"prefix-rejected",lineage,False)
     return None
 
-def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations=(), telemetry=None, calibration=None, arbitration=None):
+def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations=(), telemetry=None, calibration=None, arbitration=None, arms=ARMS, prefix_certificates=None):
     if type(view) is not TrainingView or type(budget) is not int or not 1<=budget<=MAX_WORK:
         raise ValueError("invalid native evaluation")
+    if type(arms) is not tuple or not arms or len(set(arms))!=len(arms) or any(a not in ARMS for a in arms):
+        raise ValueError("invalid arm selection")
     rows=[]
     calibration=calibrate(()) if calibration is None else calibration
     arbitration=calibrate_arbitration(()) if arbitration is None else arbitration
-    for arm in ARMS:
+    for arm in arms:
         start,cpu=perf_counter_ns(),process_time_ns()
         records=[]
         Evidence.append(records,"start",{"arm":arm,"view":asdict(view),"budget":budget},True)
@@ -114,7 +129,7 @@ def evaluate_native(view, *, budget=MAX_WORK, bank=(), families=(), observations
                 for talent in bank:
                     if talent.source_task_id==view.task_id or source_group(talent.source_demonstrations)==source_group(view.demonstrations):
                         continue
-                    graph=repair_native(talent,view,meter,records)
+                    graph=repair_native(talent,view,meter,records,prefix_certificates=prefix_certificates)
                     if graph is not None:
                         break
             if graph is None and arm!="adaptive" and budget>meter.work:
