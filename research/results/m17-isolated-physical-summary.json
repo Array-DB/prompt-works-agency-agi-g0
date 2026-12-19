@@ -1,0 +1,443 @@
+{
+  "architecture": "x86_64",
+  "evidence_digest": "f9f0029192f3e9375f1907124ca6691105d5001d0846c9e8f8d5c43dc3c8435e",
+  "fixture_only": true,
+  "gate": "rejected",
+  "independent_m17_evidence": false,
+  "note": "Local measurements; inherited-memory RSS; child CPU snapshot excludes result serialization; exploratory historical prefix policy.",
+  "physical_runs": [
+    {
+      "completed_episode_count": 1059,
+      "hash_seed": 0,
+      "locked_arms": {
+        "adaptive": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2522908757,
+          "elapsed_ns": 2662240819,
+          "episodes": 36,
+          "max_episode_rss_bytes": 30244864,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "direct": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 292959232,
+          "elapsed_ns": 424568972,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28360704,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "family": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2205595288,
+          "elapsed_ns": 2348891351,
+          "episodes": 36,
+          "max_episode_rss_bytes": 30244864,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "flat": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2190649065,
+          "elapsed_ns": 2325301978,
+          "episodes": 36,
+          "max_episode_rss_bytes": 30244864,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "hierarchical": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 3248197388,
+          "elapsed_ns": 3392339677,
+          "episodes": 36,
+          "max_episode_rss_bytes": 33447936,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "hierarchical_reuse": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 5355516181,
+          "elapsed_ns": 5513662157,
+          "episodes": 36,
+          "max_episode_rss_bytes": 32567296,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m11-wide": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 29877072,
+          "elapsed_ns": 142419495,
+          "episodes": 36,
+          "max_episode_rss_bytes": 24293376,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m12-compose": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 1267514131,
+          "elapsed_ns": 1391184864,
+          "episodes": 36,
+          "max_episode_rss_bytes": 25907200,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m12-single": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 1033680926,
+          "elapsed_ns": 1160069518,
+          "episodes": 36,
+          "max_episode_rss_bytes": 25636864,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m13-cegis": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 451562254,
+          "elapsed_ns": 556294187,
+          "episodes": 36,
+          "max_episode_rss_bytes": 26058752,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m13-full": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 421048889,
+          "elapsed_ns": 526400659,
+          "episodes": 36,
+          "max_episode_rss_bytes": 26058752,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m14-compose": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 3125342912,
+          "elapsed_ns": 3258340739,
+          "episodes": 36,
+          "max_episode_rss_bytes": 31670272,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m14-direct": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2237503761,
+          "elapsed_ns": 2379503024,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28143616,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m14-reuse": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 3330824406,
+          "elapsed_ns": 3469285161,
+          "episodes": 36,
+          "max_episode_rss_bytes": 31412224,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m15-adaptive": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2342629366,
+          "elapsed_ns": 2472201185,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28160000,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m15-selective": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2341010272,
+          "elapsed_ns": 2486338610,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28033024,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m15-static": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2347800080,
+          "elapsed_ns": 2486465997,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28028928,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m15-ungated-reference": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 3052718075,
+          "elapsed_ns": 3178475856,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28033024,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m16-qualified-family": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2422198052,
+          "elapsed_ns": 2552716758,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28168192,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m16-ungated-family": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2334233383,
+          "elapsed_ns": 2471421311,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28168192,
+          "wall_limit_seconds_per_episode": 60
+        }
+      },
+      "locked_episode_count": 720,
+      "setup": [
+        {
+          "arm": "acquisition",
+          "cpu_limit_seconds": 240,
+          "cpu_ns": 7302589531,
+          "elapsed_ns": 7308212660,
+          "isolated": true,
+          "process_peak_rss_bytes": 35467264,
+          "status": "completed",
+          "task_id": null,
+          "wall_limit_seconds": 300,
+          "worker_elapsed_ns": 7304514056,
+          "worker_pid": 7
+        },
+        {
+          "arm": "m15-calibration",
+          "cpu_limit_seconds": 240,
+          "cpu_ns": 1172454218,
+          "elapsed_ns": 1177647823,
+          "isolated": true,
+          "process_peak_rss_bytes": 27070464,
+          "status": "completed",
+          "task_id": null,
+          "wall_limit_seconds": 300,
+          "worker_elapsed_ns": 1175490736,
+          "worker_pid": 8
+        },
+        {
+          "arm": "m16-calibration",
+          "cpu_limit_seconds": 240,
+          "cpu_ns": 6776655,
+          "elapsed_ns": 11436464,
+          "isolated": true,
+          "process_peak_rss_bytes": 21749760,
+          "status": "completed",
+          "task_id": null,
+          "wall_limit_seconds": 300,
+          "worker_elapsed_ns": 10021147,
+          "worker_pid": 9
+        }
+      ],
+      "setup_cpu_ns": 8481820404,
+      "setup_elapsed_ns": 8497296947
+    },
+    {
+      "completed_episode_count": 1059,
+      "hash_seed": 1,
+      "locked_arms": {
+        "adaptive": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2407649450,
+          "elapsed_ns": 2563568029,
+          "episodes": 36,
+          "max_episode_rss_bytes": 30253056,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "direct": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 298804767,
+          "elapsed_ns": 425020252,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28368896,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "family": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2129358963,
+          "elapsed_ns": 2284616632,
+          "episodes": 36,
+          "max_episode_rss_bytes": 30253056,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "flat": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2183608925,
+          "elapsed_ns": 2325326268,
+          "episodes": 36,
+          "max_episode_rss_bytes": 30253056,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "hierarchical": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 3164078510,
+          "elapsed_ns": 3309063960,
+          "episodes": 36,
+          "max_episode_rss_bytes": 33456128,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "hierarchical_reuse": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 5165880318,
+          "elapsed_ns": 5341506533,
+          "episodes": 36,
+          "max_episode_rss_bytes": 32575488,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m11-wide": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 30322372,
+          "elapsed_ns": 136865068,
+          "episodes": 36,
+          "max_episode_rss_bytes": 24305664,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m12-compose": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 1257651928,
+          "elapsed_ns": 1387544023,
+          "episodes": 36,
+          "max_episode_rss_bytes": 25915392,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m12-single": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 1038964074,
+          "elapsed_ns": 1170241558,
+          "episodes": 36,
+          "max_episode_rss_bytes": 25645056,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m13-cegis": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 407908170,
+          "elapsed_ns": 510618114,
+          "episodes": 36,
+          "max_episode_rss_bytes": 26066944,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m13-full": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 414029992,
+          "elapsed_ns": 516264323,
+          "episodes": 36,
+          "max_episode_rss_bytes": 26066944,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m14-compose": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 3112323507,
+          "elapsed_ns": 3248086876,
+          "episodes": 36,
+          "max_episode_rss_bytes": 31678464,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m14-direct": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2097873601,
+          "elapsed_ns": 2223350857,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28151808,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m14-reuse": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 3310619922,
+          "elapsed_ns": 3453630591,
+          "episodes": 36,
+          "max_episode_rss_bytes": 31420416,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m15-adaptive": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2337437540,
+          "elapsed_ns": 2467362808,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28168192,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m15-selective": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2373394659,
+          "elapsed_ns": 2509288738,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28041216,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m15-static": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2372123562,
+          "elapsed_ns": 2498471657,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28164096,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m15-ungated-reference": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 3053951252,
+          "elapsed_ns": 3201095691,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28041216,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m16-qualified-family": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2364961990,
+          "elapsed_ns": 2499776418,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28176384,
+          "wall_limit_seconds_per_episode": 60
+        },
+        "m16-ungated-family": {
+          "cpu_limit_seconds_per_episode": 30,
+          "cpu_ns": 2321945414,
+          "elapsed_ns": 2460366612,
+          "episodes": 36,
+          "max_episode_rss_bytes": 28176384,
+          "wall_limit_seconds_per_episode": 60
+        }
+      },
+      "locked_episode_count": 720,
+      "setup": [
+        {
+          "arm": "acquisition",
+          "cpu_limit_seconds": 240,
+          "cpu_ns": 7707062347,
+          "elapsed_ns": 7720234307,
+          "isolated": true,
+          "process_peak_rss_bytes": 35336192,
+          "status": "completed",
+          "task_id": null,
+          "wall_limit_seconds": 300,
+          "worker_elapsed_ns": 7715211890,
+          "worker_pid": 1068
+        },
+        {
+          "arm": "m15-calibration",
+          "cpu_limit_seconds": 240,
+          "cpu_ns": 1328245613,
+          "elapsed_ns": 1335303706,
+          "isolated": true,
+          "process_peak_rss_bytes": 27070464,
+          "status": "completed",
+          "task_id": null,
+          "wall_limit_seconds": 300,
+          "worker_elapsed_ns": 1332687618,
+          "worker_pid": 1069
+        },
+        {
+          "arm": "m16-calibration",
+          "cpu_limit_seconds": 240,
+          "cpu_ns": 7495818,
+          "elapsed_ns": 12828556,
+          "isolated": true,
+          "process_peak_rss_bytes": 21753856,
+          "status": "completed",
+          "task_id": null,
+          "wall_limit_seconds": 300,
+          "worker_elapsed_ns": 10664012,
+          "worker_pid": 1070
+        }
+      ],
+      "setup_cpu_ns": 9042803778,
+      "setup_elapsed_ns": 9068366569
+    }
+  ],
+  "platform": "Linux",
+  "prediction_anchor": "75cb9e19192ae60e476b18b47d11126858cb90ac559116a1d01db3b9055c7a98",
+  "prediction_artifacts_byte_identical": true,
+  "provider_calls": 0,
+  "python": "3.12.16",
+  "source_checkpoint": "d78c5272b732b50c8f91c86b7be45e2c9433f1dc",
+  "strict_fixture": {
+    "all_20_arms_solved": 0,
+    "evidence_digest": "769b0531bae2a2e44812387c9a56100c6596dff0706bb98b5cfe2bf9b1fc40ca",
+    "hierarchical_reuse_net_work": 93830433,
+    "tasks_per_arm": 36
+  },
+  "summaries_byte_identical": true
+}
