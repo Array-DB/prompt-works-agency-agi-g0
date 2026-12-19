@@ -4,7 +4,8 @@ import json
 from hashlib import sha256
 from pathlib import Path
 from .m17_provenance import solver_pin, task_pin, validate_pins
-from .m17_comparison import compare
+from .m17_blind_scoring import run_blind
+from .m17_decomposition import digest
 from .cognition.family_benchmark import PINS
 from .cognition.family_manifest import M16_MANIFEST_SHA256
 from .cognition.object_benchmark import parse_task
@@ -60,13 +61,21 @@ def main():
     parser.add_argument("--solver-pin",required=True)
     parser.add_argument("--manifest-pin",required=True)
     parser.add_argument("--report",type=Path,required=True)
+    parser.add_argument("--predictions",type=Path,help="new pre-score prediction artifact")
+    parser.add_argument("--isolated-physical",action="store_true",help="fresh child per arm-task with common wall/CPU ceilings")
     args=parser.parse_args()
     if args.report.exists():
         parser.error("report must be a new file")
     dev,locked=load_pinned(args.repo,args.dataset,args.solver_pin,args.manifest_pin)
-    report=compare(dev,locked,root=args.repo/"research/data/arc-agi-m16")
+    prediction_path=args.predictions or args.report.with_suffix(args.report.suffix+".predictions.json")
+    if prediction_path.resolve()==args.report.resolve():
+        parser.error("prediction and report paths must differ")
+    report=run_blind(dev,locked,repo=args.repo,predictions_path=prediction_path,isolated_physical=args.isolated_physical,strict_prefixes=True)
     report["solver_pin"]=args.solver_pin
     report["manifest_pin"]=args.manifest_pin
+    report["pinned_evidence_digest"]=digest({
+        "evidence_digest":report["evidence_digest"],"solver_pin":args.solver_pin,
+        "manifest_pin":args.manifest_pin})
     with args.report.open("x",encoding="utf-8") as f:
         json.dump(report,f,sort_keys=True,allow_nan=False)
     return 0
