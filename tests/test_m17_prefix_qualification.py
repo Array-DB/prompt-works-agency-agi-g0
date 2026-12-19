@@ -46,3 +46,17 @@ class PrefixQualificationTests(unittest.TestCase):
             records=[]
             self.assertIsNone(repair_native(self.talent,self.target,GridMeter(100000),records,prefix_certificates=certs))
             self.assertIn("prefix-unqualified",[r.event for r in records])
+
+    def test_pinned_cli_enforces_strict_prefix_policy(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from pwagig0.m17_benchmark_entry import main
+        with TemporaryDirectory() as d:
+            root=Path(d)
+            args=["m17", "--repo",d,"--dataset",d,"--solver-pin","solver",
+                  "--manifest-pin","manifest","--report",str(root/"report.json")]
+            with patch("sys.argv",args), patch("pwagig0.m17_benchmark_entry.load_pinned",return_value=((),())), \
+                 patch("pwagig0.m17_benchmark_entry.run_blind",return_value={"evidence_digest":"test"}) as run:
+                self.assertEqual(main(),0)
+                self.assertIs(run.call_args.kwargs["strict_prefixes"],True)
